@@ -17,6 +17,26 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
   * Ejecución en Linux (desde consola)
   * Ejecución en el laboratorio Linux
 
+* **Probando el "Hola mundo"**. [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V#probando-un-programa-hola-mundo)
+
+```asm
+#-- Programa hola mundo en RISC-V
+#-- Esto son comentarios
+	.data
+str:	.asciz "Hola mundo en RISC-V!\n"
+	
+	.text
+	
+main:	
+	
+	la a0, str
+	li a7, 4   
+	ecall
+	
+	li a7, 10
+	ecall
+```
+
 * Mi primera instrucción
 
 * Mi primer programa a bajo nivel
