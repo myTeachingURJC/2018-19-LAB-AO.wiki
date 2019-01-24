@@ -41,6 +41,15 @@ main:
 
 * **Instrucción de suma: ADD** ([add.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/add.asm))
 
+```
+    .text
+    #-- t0 = x0 + 1  (x0 es un registro que siempre está a 0)
+    addi t0, zero, 1
+	
+    #--- Al llegar aquí el simulador se detiene pero....
+    #--- ¡¡¡¡el procesador real NO!!!
+``` 
+
 * Mi primer programa a bajo nivel
 
 * Haciendo un contador
