@@ -24,7 +24,7 @@ El simulador RARS es **libre** y **multiplataforma** (Linux, Max, Windows). Sól
 
 En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el **entorno RARS**. Sólo tienes que entrar en tu cuenta, pinchar en la parte superior en **Activities**, teclear rars y ejecutarlo:
 
-(animación)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
 
 (Screenshot del entorno recién abierto)
 
