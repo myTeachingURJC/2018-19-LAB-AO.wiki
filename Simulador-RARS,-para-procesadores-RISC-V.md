@@ -86,7 +86,7 @@ main:
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-7.gif)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-05.gif)
 
 * **Paso 3**: Ensamblamos el programa
 
