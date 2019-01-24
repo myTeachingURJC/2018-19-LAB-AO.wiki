@@ -59,22 +59,27 @@ java -jar rars.jar
 
 Arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador MIPS**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y familiarizarnos un poco con el entorno
 
-* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
 
 El **programa** es este:
 
-```
-# Mi programa hola mundo
-# Esto son comentarios
-.data
-str:
-.asciiz "Hola Mundo en MIPS32\n"
-.text
-main: la $a0, str
-li $v0, 4
-syscall
-li $v0, 10
-syscall
+```asm
+#-- Programa hola mundo en RISC-V
+#-- Esto son comentarios
+		.data
+str:	.asciz "Hola mundo en RISC-V!\n"
+	
+	.text
+	
+main:	
+	
+	la a0, str
+	li a7, 4   
+	ecall
+	
+	li a7, 10
+	ecall
+	
 ```
 
 * **Paso 2**: Abrir el fichero desde el entorno
