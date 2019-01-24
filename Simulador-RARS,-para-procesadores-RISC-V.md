@@ -66,7 +66,7 @@ El **programa** es este:
 ```asm
 #-- Programa hola mundo en RISC-V
 #-- Esto son comentarios
-		.data
+	.data
 str:	.asciz "Hola mundo en RISC-V!\n"
 	
 	.text
