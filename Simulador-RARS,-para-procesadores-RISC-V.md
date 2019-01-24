@@ -16,9 +16,18 @@ En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.
 
 Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThirdOne/rars), que es **libre** y **multiplataforma**
 
-# Instalación del MARS en Ubuntu GNU/Linux 18.04
+# Arrancando el simulador RARS
 
-En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el entorno MARS. Si estás haciendo las prácticas en este laboratorios pasa al [siguiente apartado](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS#probando-un-programa-hola-mundo)
+El simulador RARS es **libre** y **multiplataforma** (Linux, Max, Windows). Sólo hay que instalar la máquina virtual de Java 10, descargar el RARS y ejecutarlo
+
+# Ejecución en los laboratorios LINUX de la ETSI de Telecomunicación de la URJC
+
+En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el **entorno RARS**. Sólo tienes que entrar en tu cuenta, pinchar en la parte superior en **Activities**, teclear rars y ejecutarlo:
+
+(animación)
+
+(Screenshot del entorno recién abierto)
+
 
 Si por el contrario estás con **tu ordenador** y quieres instalar MARS en **ubuntu**, continúa leyendo
 
