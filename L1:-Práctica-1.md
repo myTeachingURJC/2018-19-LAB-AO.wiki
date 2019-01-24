@@ -50,6 +50,9 @@ main:
     #--- ¡¡¡¡el procesador real NO!!!
 ``` 
 
+El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo! 
+
+
 * Mi primer programa a bajo nivel
 
 * Haciendo un contador
