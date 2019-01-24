@@ -12,9 +12,9 @@
 
 # Introducción
 
-En esta asignatura trabajaremos con el [procesador MIPS](https://es.wikipedia.org/wiki/MIPS_(procesador)), aprendiendo a programarlo en **ensamblador** para comprender su **arquitectura interna**
+En esta asignatura trabajaremos con el [procesador RISC-V](https://es.wikipedia.org/wiki/RISC-V), aprendiendo a programarlo en **ensamblador** para comprender su **arquitectura interna**
 
-Los programas los ejecutaremos en el [simulador MARS](http://courses.missouristate.edu/KenVollmar/mars/), que es **libre** y **multiplataforma**
+Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThirdOne/rars), que es **libre** y **multiplataforma**
 
 # Instalación del MARS en Ubuntu GNU/Linux 18.04
 
