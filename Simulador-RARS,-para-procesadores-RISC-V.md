@@ -106,14 +106,14 @@ Assemble: operation completed successfully.
 
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-9.gif)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-07.gif)
 
 Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena: 
 
 ```
-Hola Mundo en MIPS32
+Hola mundo en RISC-V!
 ```
-**¡Hemos ejecutado nuestro primer programa en el procesador MIPS!**
+**¡Hemos ejecutado nuestro primer programa en el procesador RISC-V!**
 
 * **Paso 5**: Volver a ejecutar el programa
 
