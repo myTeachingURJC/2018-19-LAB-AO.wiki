@@ -43,44 +43,17 @@ sudo apt-get install default-jdk
 ```
 * **Descarga el fichero** [rars.jar](https://github.com/TheThirdOne/rars/releases/download/v1.1/rars.jar), que tiene la versión 1.1 del RARS
 
-* **Dar permisos de ejecución** al fichero rars.jar y hacer doble click:
+* **Dar permisos de ejecución** al fichero rars.jar y hacer doble click. Aparecerá la ventana principal del simulador
 
-(animación)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-04.gif)
 
-* **Configución**: 
-
-Es necesario editar el fichero **/etc/java-11-openjdk/accessibility.properties**. Lo podemos hacer ejecutando desde el terminal con este comando:
+* Otra posibilidad es ejecutarlo desde la **terminal**, mediante este comando:
 
 ```
-sudo gedit /etc/java-11-openjdk/accessibility.properties
+java -jar rars.jar
 ```
 
-Y añadimos el **carácter #** delante de la siguiente línea para comentarlo
-
-```
-assistive_technologies=org.GNOME.Accessibility.AtkWrapper
-```
-Grabamos el ficheros pinchando en **SAVE**
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-03.gif)
-
-* **Descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), que tiene la versión 4.5 de MARS, que será el que usemos en el laboratorio
-
-* **Abrir un terminal y arrancarlo**
-
-Abrimos un **terminal dentro** de la carpeta donde tenemos el simulador descargado y ejecutamos el **siguiente comando** para lanzarlo:
-
-```
-java -jar Mars4.5.jar
-```
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-5.gif)
-
-A los pocos segundos nos aparecerá una **pantalla** como esta:
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-04.png)
-
-¡Ya tenemos el entorno listo para aprender MIPS! :-)
+¡Ya tenemos el entorno listo para aprender **RISC-V**! :-)
 
 # Probando un programa hola mundo
 
