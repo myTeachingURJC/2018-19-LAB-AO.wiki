@@ -119,7 +119,7 @@ Hola mundo en RISC-V!
 
 Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET MIPS**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-10.gif)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-08.gif)
 
 # Reto 1: Modificar el texto a imprimir
 
@@ -140,8 +140,8 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 # Enlaces
 
-* [Simulador MARS](http://courses.missouristate.edu/KenVollmar/mars/)
-* [Procesador MIPS (Wikipedia)](https://es.wikipedia.org/wiki/MIPS_(procesador))
+* [Simulador RARS](https://github.com/TheThirdOne/rars)
+* [Procesador RISC-V](https://es.wikipedia.org/wiki/RISC-V)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 * [Laboratorios de Linux de la URJC](https://labs.gsyc.urjc.es/)
