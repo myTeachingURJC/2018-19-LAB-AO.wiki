@@ -31,16 +31,16 @@ Nos aparecerá una **pantalla** como la siguiente
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
 
+## Ejecución en Ubuntu 18.04
 
-Si por el contrario estás con **tu ordenador** y quieres instalar MARS en **ubuntu**, continúa leyendo
+Sigue los siguientes pasos:
 
-Los pasos para instalar MARS en máquinas **Ubuntu 18.04** son los siguientes:
-
-* **Instalar Java 10**
+* Instala **Java 10**. Desde un terminal ejecuta:
 
 ```
 sudo apt-get install default-jdk
 ```
+* **Descarga el fichero** [Mars4_5.jar](), que tiene la versión 1.15 de MARS
 
 * **Configución**: 
 
