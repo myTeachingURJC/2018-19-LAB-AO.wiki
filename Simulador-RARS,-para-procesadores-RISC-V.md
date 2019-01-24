@@ -3,7 +3,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Instalación del MARS en ubuntu GNU/Linux 18.04](#instalaci%C3%B3n-del-mars-en-ubuntu-gnulinux-1804)
+* [Arrancando el simulador RARS](#arrancando-el-simulador-rars)
 * [Probando un programa hola mundo](#probando-un-programa-hola-mundo)
 * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
 * [Autores](#autores)
