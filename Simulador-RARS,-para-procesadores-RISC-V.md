@@ -43,6 +43,10 @@ sudo apt-get install default-jdk
 ```
 * **Descarga el fichero** [rars.jar](https://github.com/TheThirdOne/rars/releases/download/v1.1/rars.jar), que tiene la versión 1.1 del RARS
 
+* **Dar permisos de ejecución** al fichero rars.jar y hacer doble click:
+
+(animación)
+
 * **Configución**: 
 
 Es necesario editar el fichero **/etc/java-11-openjdk/accessibility.properties**. Lo podemos hacer ejecutando desde el terminal con este comando:
