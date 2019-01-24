@@ -5,6 +5,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Arrancando el simulador RARS](#arrancando-el-simulador-rars)
   * [Ejecución en los latoratorios Linux de la ETSIT de la URJC](#ejecuci%C3%B3n-en-los-laboratorios-linux-de-la-etsi-de-telecomunicaci%C3%B3n-de-la-urjc)
+  * []()
 * [Probando un programa hola mundo](#probando-un-programa-hola-mundo)
 * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
 * [Autores](#autores)
@@ -31,7 +32,7 @@ Nos aparecerá una **pantalla** como la siguiente
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
 
-## Ejecución en Ubuntu 18.04
+## Instalación en Ubuntu 18.04
 
 Sigue los siguientes pasos:
 
