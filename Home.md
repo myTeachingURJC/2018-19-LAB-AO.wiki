@@ -5,7 +5,7 @@
 * **Grado**: [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software)
 * **Curso**: 1
 * **Cuatrimestre**: 2Q
-* **Laboratorio**: 
+* **Laboratorio**: L3.202
 * **Créditos**: 6
 * **Descripción**: Comprender la estructura, funcionamiento y diseño de los computadores, así como su programación a nivel de sistemas. Utilizaremos la arquitectura más moderna: [RISC-V](https://es.wikipedia.org/wiki/RISC-V)
 
