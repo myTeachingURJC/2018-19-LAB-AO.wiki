@@ -12,7 +12,7 @@
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**
 
-* Puesta en marcha del simulador RARS. [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
+* **Puesta en marcha del simulador RARS**. [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
   * Ejecucicón en Linux (Interfaz gráfica)
   * Ejecución en Linux (desde consola)
   * Ejecución en el laboratorio Linux
