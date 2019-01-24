@@ -2,7 +2,7 @@
 
 # Información
 
-* **Grado**: 
+* **Grado**: [Ingeniería de Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software)
 * **Curso**: 1
 * **Cuatrimestre**: 2Q
 * **Laboratorio**: 
