@@ -20,7 +20,7 @@ Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThir
 
 El simulador RARS es **libre** y **multiplataforma** (Linux, Max, Windows). Sólo hay que instalar la máquina virtual de Java 10, descargar el RARS y ejecutarlo
 
-# Ejecución en los laboratorios LINUX de la ETSI de Telecomunicación de la URJC
+## Ejecución en los laboratorios LINUX de la ETSI de Telecomunicación de la URJC
 
 En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el **entorno RARS**. Sólo tienes que entrar en tu cuenta, pinchar en la parte superior en **Activities**, teclear rars y ejecutarlo:
 
