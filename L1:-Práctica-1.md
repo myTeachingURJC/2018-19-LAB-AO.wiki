@@ -37,7 +37,7 @@ main:
 	ecall
 ```
 
-* Mi primera instrucción
+* **Instrucción de suma: ADD**
 
 * Mi primer programa a bajo nivel
 
