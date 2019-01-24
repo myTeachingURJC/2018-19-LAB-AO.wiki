@@ -41,7 +41,7 @@ Sigue los siguientes pasos:
 ```
 sudo apt-get install default-jdk
 ```
-* **Descarga el fichero** [Mars4_5.jar](), que tiene la versión 1.15 de MARS
+* **Descarga el fichero** [rars.jar](https://github.com/TheThirdOne/rars/releases/download/v1.1/rars.jar), que tiene la versión 1.1 del RARS
 
 * **Configución**: 
 
