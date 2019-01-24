@@ -6,7 +6,22 @@
   * Ejecutar y depurar los programas "hola mundo"
   * Comprender cómo está organizada la memoria
 
-## Actividades
+## Actividades guiadas
+
+* Puesta en marcha del simulador RARS
+  * Ejecucicón en Linux (Interfaz gráfica)
+  * Ejecución en Linux (desde consola)
+  * Ejecución en el laboratorio Linux
+
+* Mi primera instrucción
+
+* Mi primer programa a bajo nivel
+
+* Haciendo un contador
+
+* Mi primer programa a nivel de sistema
+
+## Actividades NO guiadas
 
 (TODO)
 
