@@ -27,7 +27,9 @@ En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
 
-(Screenshot del entorno recién abierto)
+Nos aparecerá una **pantalla** como la siguiente
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
 
 
 Si por el contrario estás con **tu ordenador** y quieres instalar MARS en **ubuntu**, continúa leyendo
