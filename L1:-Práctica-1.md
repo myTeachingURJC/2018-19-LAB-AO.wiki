@@ -2,10 +2,9 @@
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**:
-  * Toma de contacto con el simulador RARS
+  * Toma de contacto con el simulador [RARS](https://github.com/TheThirdOne/rars), para el procesador **RISC-V**
   * Ejecutar y depurar los programas "hola mundo"
   * Comprender cómo está organizada la memoria
-
 
 ## Actividades
 
