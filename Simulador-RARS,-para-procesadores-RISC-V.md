@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/RISC-V-Logo-2.jpg)
+
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-01.png)
 
 # Contenido
