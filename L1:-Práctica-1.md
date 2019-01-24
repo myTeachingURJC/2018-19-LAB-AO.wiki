@@ -17,7 +17,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
   * Ejecución en Linux (desde consola)
   * Ejecución en el laboratorio Linux
 
-* **Probando el "Hola mundo"** ((hola_mundo.asm)[https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/downloads/hola_mundo.asm]) [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V#probando-un-programa-hola-mundo)
+* **Probando el "Hola mundo"** ([hola_mundo.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/downloads/hola_mundo.asm)) [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V#probando-un-programa-hola-mundo)
 
 ```asm
 #-- Programa hola mundo en RISC-V
