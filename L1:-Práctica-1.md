@@ -10,6 +10,8 @@
 
 ## Actividades guiadas
 
+Estas actividades se realizan en vivo. Sigue las **indicaciones del profesor**
+
 * Puesta en marcha del simulador RARS
   * Ejecucicón en Linux (Interfaz gráfica)
   * Ejecución en Linux (desde consola)
