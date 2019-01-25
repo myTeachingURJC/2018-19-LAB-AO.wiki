@@ -13,6 +13,7 @@
 * [Actividades guiadas](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#actividades-guiadas)
   * [Puesta en marcha del simulador RARS](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1#puesta-en-marcha-del-simulador-rars)
   * [Probando el hola mundo](#probando-el-hola-mundo)
+  * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
 
 ## Actividades guiadas
 
