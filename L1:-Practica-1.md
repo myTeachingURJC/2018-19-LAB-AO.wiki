@@ -68,9 +68,25 @@ stop:	j stop
 	#-- terminarlo
 ```
 
-* Haciendo un contador
+* Haciendo un contador ([contador.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.asm))
 
-* Mi primer programa a nivel de sistema
+```asm
+	.text
+	
+	#-- Inicializar t0 (t0 = 1)
+	addi t0, zero, 1
+	
+bucle:
+	#-- Incrementar el registro t0 en una unidad
+	addi t0, t0, 1  #-- t0 = t0 + 1
+	
+	#-- Repetir indefinidamente		
+	j bucle
+```
+
+* Volvemos al "Hola Mundo"
+
+TODO
 
 ## Actividades NO guiadas
 
