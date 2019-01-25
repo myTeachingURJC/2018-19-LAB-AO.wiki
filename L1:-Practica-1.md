@@ -66,11 +66,12 @@ El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a compro
 
 * [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
 
-* Mi primer programa a bajo nivel ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
+### Un programa a bajo nivel
+
+* ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
 
 ```asm
-.text
-	
+       .text
 	#-- t0 = x0 + 1
 	addi t0, zero, 1
 	
@@ -82,7 +83,9 @@ stop:	j stop
 	#-- terminarlo
 ```
 
-* Haciendo un contador ([contador.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.asm))
+### Haciendo un contador
+
+* ([contador.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.asm))
 
 ```asm
 	.text
@@ -100,8 +103,10 @@ bucle:
 
 Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
 
+### Volvemos a programa "Hola Mundo" del sistema
 
-* Volvemos al "Hola Mundo". Es un programa del sistema. Hay un sistema operativo por debajo
+* Hay un sistema operativo por debajo
+* **Mapa de memoria**: código del sistema operativo, zona de instrucciónes y zona de datos
 
 ## Actividades NO guiadas
 
