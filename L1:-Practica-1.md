@@ -39,7 +39,7 @@ main:
 	ecall
 ```
 
-* **Instrucción de suma: ADDi** ([add.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/add.asm))
+* **Instrucción de suma: addi** ([add.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
 
 ```asm
     .text
