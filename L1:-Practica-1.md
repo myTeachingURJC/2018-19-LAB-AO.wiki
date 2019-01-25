@@ -15,6 +15,7 @@
   * [Probando el hola mundo](#probando-el-hola-mundo)
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
+  * [Haciendo un contador](#haciendo-un-contador)
 
 ## Actividades guiadas
 
