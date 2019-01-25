@@ -16,7 +16,7 @@
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
   * [Haciendo un contador](#haciendo-un-contador)
-  * [Volvemos al programa hola mundo del sistema](#volvemos-a-programa-hola-mundo-del-sistema)
+  * [Volvemos al programa hola mundo del sistema](#volvemos-al-programa-hola-mundo-del-sistema)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -110,7 +110,7 @@ bucle:
 
 Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
 
-### Volvemos a programa "Hola Mundo" del sistema
+### Volvemos al programa "Hola Mundo" del sistema
 
 * Hay un sistema operativo por debajo
 * **Mapa de memoria**: código del sistema operativo, zona de instrucciónes y zona de datos
