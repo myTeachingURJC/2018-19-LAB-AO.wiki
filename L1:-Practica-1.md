@@ -21,7 +21,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 ### Puesta en marcha del simulador RARS
 
 *  [Hay más información en este enlace](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
-  * Ejecucicón en Linux (Interfaz gráfica)
+  * Ejecución en Linux (Interfaz gráfica)
   * Ejecución en Linux (desde consola)
   * Ejecución en el laboratorio Linux
 
@@ -48,7 +48,9 @@ main:
 	ecall
 ```
 
-* **Instrucción de suma: addi** ([add.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
+### Instrucción de suma: addi
+
+* ([addi.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/addi.asm))
 
 ```asm
     .text
@@ -59,7 +61,9 @@ main:
     #--- ¡¡¡¡el procesador real NO!!!
 ``` 
 
-El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo!.  [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
+El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo!
+
+* [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
 
 * Mi primer programa a bajo nivel ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
 
