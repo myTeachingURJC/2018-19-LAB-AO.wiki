@@ -52,7 +52,21 @@ main:
 
 El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo!.  [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
 
-* Mi primer programa a bajo nivel
+* Mi primer programa a bajo nivel ([init-t0.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/init-t0.asm))
+
+```asm
+.text
+	
+	#-- t0 = x0 + 1
+	addi t0, zero, 1
+	
+	#-- Bucle infinito: no queremos que el procesador
+	#-- haga nada más
+stop:	j stop
+
+	#-- Hay que forzar la parada en el simulador para
+	#-- terminarlo
+```
 
 * Haciendo un contador
 
