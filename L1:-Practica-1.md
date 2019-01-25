@@ -16,6 +16,7 @@
   * [Instrucción de suma addi](#instrucci%C3%B3n-de-suma-addi)
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
   * [Haciendo un contador](#haciendo-un-contador)
+  * [Volvemos al programa hola mundo del sistema](#volvemos-a-programa-hola-mundo-del-sistema)
 
 ## Actividades guiadas
 
