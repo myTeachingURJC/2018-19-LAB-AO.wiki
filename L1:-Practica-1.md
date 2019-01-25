@@ -110,6 +110,16 @@ bucle:
 
 Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
 
+* ¿Cual es el programa en código máquina?: [contador.hex](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/contador.hex). Este fichero lo obtenemos con la opción "Dump memory" del simulador, volcamos el segmento de código (.text)
+
+```
+00100293
+00128293
+ffdff06f
+```
+
+Estos tres números de 32 bits representan el **verdadero programa** que el microprocesador entiende. Están almacenados en **memoria**, y el procesador los lee de uno en uno, **secuencialmente**
+
 ### Volvemos al programa "Hola Mundo" del sistema
 
 * Hay un sistema operativo por debajo
