@@ -52,6 +52,7 @@ main:
 
 El **código máquina** de esa instrucción es: **0x00100293**. ¡Vamos a comprobarlo! 
 
+  * [Consultar la chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
 
 * Mi primer programa a bajo nivel
 
