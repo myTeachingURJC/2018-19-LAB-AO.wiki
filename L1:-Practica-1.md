@@ -84,9 +84,10 @@ bucle:
 	j bucle
 ```
 
-* Volvemos al "Hola Mundo"
+Para probar este programa, hay que **bajar la velocidad** de ejecución. Por ejemplo, ponemos una velocidad de una instrucción/segundo
 
-TODO
+
+* Volvemos al "Hola Mundo". Es un programa del sistema. Hay un sistema operativo por debajo
 
 ## Actividades NO guiadas
 
