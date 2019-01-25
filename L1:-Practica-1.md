@@ -91,6 +91,10 @@ Para probar este programa, hay que **bajar la velocidad** de ejecución. Por eje
 
 ## Actividades NO guiadas
 
+Estas actividades están pensadas para que las **hagas por tu cuenta**, sin guía del profesor. Queremos que **pienses**. Habrá muchas cosas que no sepas, o que no entiendas: Investiga, lee, prueba, practica
+
+**Recuerda**: El objetivo es que aprendas. No tienes que entregar nada
+
 * **Guión práctica 1**: [PDF](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/guion/practica1.pdf)
 
 # Autores
