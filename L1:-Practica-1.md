@@ -91,7 +91,7 @@ Para probar este programa, hay que **bajar la velocidad** de ejecución. Por eje
 
 ## Actividades NO guiadas
 
-(TODO)
+* **Guión práctica 1**: [PDF](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/guion/practica1.pdf)
 
 # Autores
 
