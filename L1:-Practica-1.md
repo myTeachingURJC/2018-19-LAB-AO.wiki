@@ -18,6 +18,7 @@
   * [Haciendo un contador](#haciendo-un-contador)
   * [Volvemos al programa hola mundo del sistema](#volvemos-a-programa-hola-mundo-del-sistema)
 * [Actividades NO guiadas](#actividades-no-guiadas)
+* [Autores](#autores)
 
 ## Actividades guiadas
 
