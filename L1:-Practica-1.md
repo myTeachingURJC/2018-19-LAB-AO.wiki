@@ -113,7 +113,7 @@ Para probar este programa, hay que **bajar la velocidad** de ejecución. Por eje
 ### Volvemos al programa "Hola Mundo" del sistema
 
 * Hay un sistema operativo por debajo
-* **Mapa de memoria**: código del sistema operativo, zona de instrucciónes y zona de datos
+* **Mapa de memoria**: código del sistema operativo, zona de instrucciones y zona de datos
 
 ## Actividades NO guiadas
 
