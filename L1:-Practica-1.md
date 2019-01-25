@@ -17,6 +17,7 @@
   * [Un programa a bajo nivel](#un-programa-a-bajo-nivel)
   * [Haciendo un contador](#haciendo-un-contador)
   * [Volvemos al programa hola mundo del sistema](#volvemos-a-programa-hola-mundo-del-sistema)
+* [Actividades NO guiadas](#actividades-no-guiadas)
 
 ## Actividades guiadas
 
