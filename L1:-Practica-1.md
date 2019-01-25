@@ -8,6 +8,8 @@
   * Ejecutar y depurar los programas "hola mundo"
   * Comprender cómo está organizada la memoria
 
+## Contenido
+
 ## Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**
