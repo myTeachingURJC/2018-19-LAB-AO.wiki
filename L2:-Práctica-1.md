@@ -34,7 +34,7 @@
 
 ### Reto 2
 
-* Con lo poco que sabes hasta ahora... ¿Serías capaz de hacer un programa en ensamblador del RISC-V que calcule en el registro t3 la sucesión de fibonacci? (1,1,2,3,5,8,13,21...)
+* Con lo poco que sabes hasta ahora... ¿Serías capaz de hacer un programa en ensamblador del RISC-V que calcule en el registro t3 la sucesión de fibonacci? (1,1,2,3,5,8,13,21...). Usa **sólo** las instrucciones **addi** (para inicializar registros), **add** (para sumar y mover información entre registros) y **j** para hacer el bucle principal
 
 ### Guión práctica 1
 
