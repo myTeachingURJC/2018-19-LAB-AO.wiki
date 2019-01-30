@@ -11,6 +11,7 @@
 ## Contenido
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
+* [Desarrollo del guión](#desarrollo-del-gui%C3%B3n-en-construcci%C3%B3n)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Reto 2](#reto-2)
   * [Continuar con el guión de la práctica 1](#continuar-con-el-gui%C3%B3n-de-la-pr%C3%A1ctica-1)
