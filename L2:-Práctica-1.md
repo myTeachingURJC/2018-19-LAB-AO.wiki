@@ -36,6 +36,8 @@
 
 * Con lo poco que sabes hasta ahora... ¿Serías capaz de hacer un programa en ensamblador del RISC-V que calcule en el registro t3 la sucesión de fibonacci? (1,1,2,3,5,8,13,21...). Usa **sólo** las instrucciones **addi** (para inicializar registros), **add** (para sumar y mover información entre registros) y **j** para hacer el bucle principal
 
+Simula el programa y comprueba que en el resitro t3 aparecen los valores de la sucesión de fibonacci. Como hicimos con el contador, puedes bajar la velocidad de ejecutación (por ejemplo a 5 instrucciones/segundo) para ver cómo t3 va cambiando
+
 ### Guión práctica 1
 
 Continúa experimentando con el simulador RARS. Intenta responder a las cuestiones indicadas en el guión. Hay muchas cosas que todavía no entenderás. ¡No te preocupes! Pero es importante que pienses sobre ellas e intentes comprenderlas por tu cuenta. Así, cuando te lo contemos en la teoría te resultará mucho más fácil
