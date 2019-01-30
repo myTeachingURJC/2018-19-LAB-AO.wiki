@@ -24,11 +24,11 @@
 
 * Las **instrucciones** son números (binarios) almacenados en una **memoria**. Un programa es una sucesión de números almacenados en la memoria. Estas instrucciones-números, que entiende el procesador, se denomina **código máquina**
 
-* En nuestro procesador **RISC-V**, estas instrucciones son de **32 bits**. ¿Recuerdas el programa contador de la sesión pasada?: Para el procesador es este: x,x,x
+* En nuestro procesador **RISC-V**, estas instrucciones son de **32 bits**. ¿Recuerdas el programa contador de la sesión pasada?: Para el procesador es este: 00100293, 00128293, ffdff06f
 
 * Simulación en pizarra del funcionamiento
 
-* Lenguaje ensamblador. Traducción de "humano" a código máquina
+* **Lenguaje ensamblador**. Traducción de "humano" a código máquina
 
 ## Actividades NO guiadas
 
