@@ -3,6 +3,7 @@
 # Sesión Laboratorio 2: Práctica 1-2
 
 * **Tiempo**: 2h
+* **Fecha**: Miércoles, 30-Enero-2019
 * **Objetivos de la sesión**:
   * Comprender mejor el funcionamiento básico de los procesadores
   * Continuar con las prácticas no guiadas de la sesión anterior
