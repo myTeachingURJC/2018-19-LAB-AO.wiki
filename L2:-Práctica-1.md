@@ -15,10 +15,29 @@ TODO
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Electrónica digital
+## Guión para el profesor
 
-(TODO)
+* **Electrónica digital**. Máquinas cableadas. Función específica: sumar números (calculadora), contador, Controlador de un robot (seguidor líneas, ir hacia la luz...), apertura de cerradura mediante código...
 
+* **Máquina universal**: el procesador. Funcionamiento interno (cableado) sencillo: Leer instrucción, ejecutar instrucción, leer instrucción, ejecutar instrucción...sin parar. El comportamiento de esa máquina está definido por las instrucciones: Bienvenidos al mundo del software.
+
+* Las **instrucciones** son números (binarios) almacenados en una **memoria**. Un programa es una sucesión de números almacenados en la memoria. Estas instrucciones-números, que entiende el procesador, se denomina **código máquina**
+
+* En nuestro procesador **RISC-V**, estas instrucciones son de **32 bits**. ¿Recuerdas el programa contador de la sesión pasada?: Para el procesador es este: x,x,x
+
+* Simulación en pizarra del funcionamiento
+
+* Lenguaje ensamblador. Traducción de "humano" a código máquina
+
+## Actividades NO guiadas
+
+### Reto 2
+
+* Con lo poco que sabes hasta ahora... ¿Serías capaz de hacer un programa en ensamblador del RISC-V que calcule en el registro t3 la sucesión de fibonacci? (1,1,2,3,5,8,13,21...)
+
+### Guión práctica 1
+
+Continúa experimentando con el simulador RARS. Intenta responder a las cuestiones indicadas en el guión. Hay muchas cosas que todavía no entenderás. ¡No te preocupes! Pero es importante que pienses sobre ellas e intentes comprenderlas por tu cuenta. Así, cuando te lo contemos en la teoría te resultará mucho más fácil
 
 # Autores
 
