@@ -13,7 +13,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Reto 2](#reto-2)
-  * []()
+  * [Continuar con el guión de la práctica 1](#continuar-con-el-gui%C3%B3n-de-la-pr%C3%A1ctica-1)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
