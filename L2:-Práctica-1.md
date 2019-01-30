@@ -32,6 +32,18 @@
 
 * **Lenguaje ensamblador**. Traducción de "humano" a código máquina
 
+## Desarrollo del guión (En construcción)
+
+El guión anterior el profesor lo explicará en clase, oralmente. El material se irá pasando a esta wiki para que cualquiera lo pueda usar/estudiar. Estamos en ello :-) 
+
+### Electrónica digital. Circuitos cableados
+
+En la asignatura de **electrónica digital** aprendisteis a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitoss tienen **existencia física**: hay que colocar los **chips** con estos componentes digitales y unirlos mediante cables 
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L02/electronica-01.png)
+
+(TODO)
+
 ## Actividades NO guiadas
 
 ### Reto 2
