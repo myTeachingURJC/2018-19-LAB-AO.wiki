@@ -4,5 +4,6 @@
 
 ## Electrónica digital. Circuitos cableados
 
-(TODO)
+En la asignatura de **electrónica digital** aprendisteis a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitoss tienen **existencia física**: hay que colocar los **chips** con estos componentes digitales y unirlos mediante cables 
 
+(Foto)
