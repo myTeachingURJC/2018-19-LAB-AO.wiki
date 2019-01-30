@@ -3,6 +3,7 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
+* **Fecha**: Viernes, 25-Enero-2019
 * **Objetivos de la sesión**:
   * Toma de contacto con el simulador [RARS](https://github.com/TheThirdOne/rars), para el procesador **RISC-V**
   * Ejecutar y depurar los programas "hola mundo"
