@@ -17,6 +17,15 @@
 
 ## Guión para el profesor
 
+
+(TODO)
+
+## Obtener el código máquina de una instrucción
+
+Para entender el **formato** de las instrucciones del RISC-V vamos a aprender a **convertir** instrucciones de **lenguaje ensamblador** a **código máquina**. Esta es una operación que realiza el **programa ensamblador**, pero para entender el funcionamiento necesiamos saber hacerlo nosotros
+
+Aprenderemos el procedimiento con un **ejemplo**. Vamos a obtener el código máquina de la instruccción **addi x2, x1, 1**
+
 (TODO)
 
 ## Actividades NO guiadas
