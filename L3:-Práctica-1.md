@@ -42,6 +42,9 @@ Las instrucciones de este tipo tienen **5 campos**. En esta figura se muestra el
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-04.png)
 
+* **Paso 4**: Obtener lo valores binarios de cada campo
+
+  * **Paso 4-1**: Los valores de los campos **opcode** y **funct3** los obtenemos del **paso 1**: del mismo sitio donde hemos encontrado el tipo de instrucción. 
 
 (TODO)
 
