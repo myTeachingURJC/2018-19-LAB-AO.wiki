@@ -56,7 +56,11 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-07.png)
 
-  * **Paso 4-3**: El valor inmediato lo convertimos a binario directamente y lo ponemos en su campo: **imm2 = 1 = 000000000001**
+  * **Paso 4-3**: El valor inmediato lo convertimos a binario directamente y lo ponemos en su campo: **imm2 = 1 = 000000000001**.Ya tenemos la instrucción completa, en binario
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-08.png)
+
+* **Paso 5**: Pasar la instrucción a hexadecimal
 
 (TODO)
 
