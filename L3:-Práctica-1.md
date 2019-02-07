@@ -24,7 +24,11 @@
 
 Para entender el **formato** de las instrucciones del RISC-V vamos a aprender a **convertir** instrucciones de **lenguaje ensamblador** a **código máquina**. Esta es una operación que realiza el **programa ensamblador**, pero para entender el funcionamiento necesiamos saber hacerlo nosotros
 
-Aprenderemos el procedimiento con un **ejemplo**. Vamos a obtener el código máquina de la instruccción **addi x2, x1, 1**
+Aprenderemos el procedimiento con un **ejemplo**. Vamos a obtener el código máquina de la instruccción **addi x2, x1, 1**. Necesitamos tener a mano [La chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
+
+* **Paso 1**: Identificar el formato de la instrucción
+
+
 
 (TODO)
 
