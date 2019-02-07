@@ -77,7 +77,7 @@ A continuación la **ensamblamos** y vemos su código máquina en la pestaña **
 
 ## Obtener la instrucción en ensamblador a partir del código máquina
 
-
+0x001101b3 --> add x3,x2,x1
 
 (TODO)
 
