@@ -10,6 +10,7 @@
 ## Contenido
 
 * (TODO)
+* [Obtener el código máquina de una instrucción en ensamblador](#obtener-el-c%C3%B3digo-m%C3%A1quina-de-una-instrucci%C3%B3n)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
