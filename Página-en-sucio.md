@@ -14,4 +14,11 @@ En la asignatura de **electrónica digital** aprendisteis a **diseñar** y **con
 
 * Ejemplo de ensamblador: Dada la instrucción addi t2, x0, 1, pasarla a código máquina
 
+  * Paso 1: Comprobamos en la hoja de referencia del RISCV: Vemos que su formato es I (tipo I)
+  * Encontrar los registros: rd = t2 = x7, rs1 = x0
+  * Detectar el valor inmediato: 1
+  * Optener opcode y funct3: 
+
+
+
 
