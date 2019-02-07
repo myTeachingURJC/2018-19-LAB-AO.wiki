@@ -62,6 +62,8 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
 * **Paso 5**: Pasar la instrucción a hexadecimal. Agrupamos los bits de 4 en cuatro empezando por la derecha, y los convertimos a sus dígitos hexadecimales correspondientes
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-09.png)
+
 **¡Ya tenemos el código máquina de la intrucción!**.La instrución addi x2,x1,1 traducida a código máquina es **0x0010813**
 
 (TODO)
