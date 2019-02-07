@@ -40,6 +40,8 @@ Las instrucciones de este tipo tienen **5 campos**. En esta figura se muestra el
 
 * **Paso 3**: Identificar los campos en la instrucción en ensamblador. Los campos **opcode** y **funct3** están determinado por la instrucción (addi). El **registro destino** se llama **rd**, y el registro fuente es **rs1**. El valor que sumanos es el campo **imm12**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-04.png)
+
 
 (TODO)
 
