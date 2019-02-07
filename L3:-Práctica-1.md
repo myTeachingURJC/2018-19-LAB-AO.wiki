@@ -64,7 +64,13 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-09.png)
 
-**¡Ya tenemos el código máquina de la intrucción!**.La instrución addi x2,x1,1 traducida a código máquina es **0x0010813**
+**¡Ya tenemos el código máquina de la instrucción!**.La instrución addi x2,x1,1 traducida a código máquina es **0x0010813**
+
+Podemos **comprobar** muy fácilmente con el **simulador rars** si lo hemos hecho bien. Sólo hay que crear un **documento nuevo** y escribir la instrucción **addi x2,x1,1**:
+
+
+(Foto)
+
 
 (TODO)
 
