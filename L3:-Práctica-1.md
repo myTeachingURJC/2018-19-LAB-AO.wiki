@@ -68,8 +68,12 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
 Podemos **comprobar** muy fácilmente con el **simulador rars** si lo hemos hecho bien. Sólo hay que crear un **documento nuevo** y escribir la instrucción **addi x2,x1,1**:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-10.png)
 
-(Foto)
+A continuación la **ensamblamos** y vemos su código máquina en la pestaña **execute**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-11.png)
+
 
 
 (TODO)
