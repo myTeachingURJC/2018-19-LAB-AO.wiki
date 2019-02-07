@@ -78,7 +78,13 @@ A continuación la **ensamblamos** y vemos su código máquina en la pestaña **
 
 ## Obtener la instrucción en ensamblador a partir del código máquina
 
-0x001101b3 --> add x3,x2,x1
+Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensamblador**. Este proceso se denomina **desensamblar**. Lo haremos con un ejemplo. **¿Qué hace esta instrucción 0x001101B3?**
+
+* **Paso 1**: Pasar la instrucción a binario. A partir de los dígitos hexadecimales, obtenemos la representación en binario
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/blob/master/wiki/L03/dasm-01.png)
+
+* **Paso 2**: xxxx
 
 (TODO)
 
