@@ -75,6 +75,8 @@ A continuación la **ensamblamos** y vemos su código máquina en la pestaña **
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-11.png)
 
+## Obtener la instrucción en ensamblador a partir del código máquina
+
 
 
 (TODO)
