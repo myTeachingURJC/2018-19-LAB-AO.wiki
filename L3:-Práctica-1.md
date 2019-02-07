@@ -26,8 +26,14 @@ Para entender el **formato** de las instrucciones del RISC-V vamos a aprender a 
 
 Aprenderemos el procedimiento con un **ejemplo**. Vamos a obtener el código máquina de la instruccción **addi x2, x1, 1**. Necesitamos tener a mano [La chuleta de referencia del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf)
 
-* **Paso 1**: Identificar el formato de la instrucción
+* **Paso 1**: Identificar el formato de la instrucción. En la hoja 2 de la Chuleta de referencia, buscamos la instrucción **addi** y en la derecha vemos su formato: Es una instrucción de **tipo I**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-01.png)
+
+Con esa información ya sabemos qué **campos** componen la instrucción:
+
+
+(TODO)
 
 
 (TODO)
