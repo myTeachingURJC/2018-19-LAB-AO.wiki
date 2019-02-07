@@ -60,7 +60,7 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-08.png)
 
-* **Paso 5**: Pasar la instrucción a hexadecimal. Agrupamos los bits de 4 en cuatro empezando por la derecha, y los convertimos a sus dígitos hexadecimales correspondientes
+* **Paso 5**: Pasar la instrucción a **hexadecimal**. Agrupamos los bits de 4 en cuatro empezando por la derecha, y los convertimos a sus dígitos hexadecimales correspondientes
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-09.png)
 
