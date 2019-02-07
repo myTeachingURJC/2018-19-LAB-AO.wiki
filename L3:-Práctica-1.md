@@ -5,6 +5,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 08-Febrero-2019
 * **Objetivos de la sesión**:
+  * Practicar con el formato de las instrucciones del RISC-V
   * Continuar con las prácticas no guiadas de la sesión anterior
  
 ## Contenido
