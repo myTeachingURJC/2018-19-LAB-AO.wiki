@@ -84,9 +84,9 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/blob/master/wiki/L03/dasm-01.png)
 
-* **Paso 2**: Obtener el campo **opcode**. Todas las instrucciones del RISC-V tienen en común que los **7 bits menos significativos** representan el **campo opcode** (codigo de operación). Lo localizamos:
+* **Paso 2**: Obtener el campo **opcode**. Todas las instrucciones del RISC-V tienen en común que los **7 bits menos significativos** representan el **campo opcode** (codigo de operación). Lo localizamos: es el **0110011** (0x33 en hexadecimal)
 
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-02.png)
 
 (TODO)
 
