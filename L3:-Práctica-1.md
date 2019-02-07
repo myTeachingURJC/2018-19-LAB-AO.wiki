@@ -54,7 +54,7 @@ Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujam
 
   * **Paso 4-2**: Los valores de los **registros** son directamente el número del regitro en binario: **rd** = x2 = **00010**. **rs1** = x1 = **00001**
 
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-07.png)
 
 (TODO)
 
