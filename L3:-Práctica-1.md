@@ -88,6 +88,8 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-02.png)
 
+* **Paso 3**: Obtener el grupo de instrucciones candidatas. Usando el **opcode**, nos vamos a la segundo hoja de la chuleta del RISC-V (Apartado: Opcodes in numerical order by opcode) y localizamo el grupo de instrucciones que tienen ese opcode. Si sólo hay una, ya la hemos localizado. Pero lo normal es que haya varias
+
 (TODO)
 
 ## Actividades NO guiadas
