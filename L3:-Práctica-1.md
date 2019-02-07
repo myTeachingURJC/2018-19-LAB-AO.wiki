@@ -88,7 +88,13 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-02.png)
 
-* **Paso 3**: Obtener el grupo de instrucciones candidatas. Usando el **opcode**, nos vamos a la segundo hoja de la chuleta del RISC-V (Apartado: Opcodes in numerical order by opcode) y localizamo el grupo de instrucciones que tienen ese opcode. Si sólo hay una, ya la hemos localizado. Pero lo normal es que haya varias
+* **Paso 3**: Obtener el grupo de instrucciones candidatas. Usando el **opcode**, nos vamos a la segundo hoja de la chuleta del RISC-V (Apartado: Opcodes in numerical order by opcode) y localizamo el grupo de instrucciones que tienen ese opcode. Si sólo hay una, ya la hemos localizado. Pero lo normal es que haya varias. En nuestro caso encontramos **10 instrucciones** que comparten el **opcode 0x33**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-03.png)
+
+* **Paso 4**: Obtener el **tipo de instrucción**. Mirando la información anterior, vemos que las **10 instrucciones** son de **tipo R**. Por ello, ya sabemos cuál es el formato, y podemos interpretar el resto de campos:
+
+(foto formato)
 
 (TODO)
 
