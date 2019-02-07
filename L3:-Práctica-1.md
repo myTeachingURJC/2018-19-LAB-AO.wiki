@@ -50,6 +50,11 @@ Las instrucciones de este tipo tienen **5 campos**. En esta figura se muestra el
 
 Obtenemos que **funct3** es **000**, y el **opcode** es **0010001**. Los dibujamos en su posición dentro del formato de la instrucción:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-06.png)
+
+  * **Paso 4-2**: Los valores de los **registros** son directamente el número del regitro en binario: **rd** = x2 = **00010**. **rs1** = x1 = **00001**
+
+
 
 (TODO)
 
