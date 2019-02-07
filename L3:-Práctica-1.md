@@ -11,6 +11,7 @@
 
 * (TODO)
 * [Obtener el código máquina de una instrucción en ensamblador](#obtener-el-c%C3%B3digo-m%C3%A1quina-de-una-instrucci%C3%B3n)
+* [Obtener la instrucción en ensamblador a partir del código máquina](#obtener-la-instrucci%C3%B3n-en-ensamblador-a-partir-del-c%C3%B3digo-m%C3%A1quina)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
