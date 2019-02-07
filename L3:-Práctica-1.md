@@ -30,12 +30,14 @@ Aprenderemos el procedimiento con un **ejemplo**. Vamos a obtener el código má
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-01.png)
 
-* **Paso 2**: Obtener el formato de la instrucción. Con el tipo de instrucción encontramos el formato en la página 1 de la chuleta de referencia
+* **Paso 2**: Obtener el formato de la instrucción. Con el tipo de instrucción encontramos el **formato** en la **página 1** de la chuleta de referencia
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-02.png)
 
+Las instrucciones de este tipo tienen **5 campos**. En esta figura se muestra el formato aislado:
 
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/ensamblado-03.png)
+
 
 
 (TODO)
