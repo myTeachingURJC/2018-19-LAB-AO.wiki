@@ -100,9 +100,9 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-06.png)
 
-* **Paso 6**: Obtener el resto de los campos: registros, inmediato, etc...
+* **Paso 6**: Obtener el resto de los campos: registros, inmediato, etc... Tenemos que rd = 00011 = 3 = x3. Rs1 = 00010 = 2 = x2. Rs2 = 00001 = 1 = X1. Por tanto la instrucción es add x3, x2, x1
 
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-07.png)
 
 ## Actividades NO guiadas
 
