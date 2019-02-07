@@ -104,6 +104,14 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-07.png)
 
+Lo **comprobamos** con el simulador. Escribimos en el editor la instrucción encontrada: **add x3,x2, x1**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-08.png)
+
+y ahora **ensamblamos** para obtener el **código máquina** y comprobar que es el mismo que teníamos originalmente:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-09.png)
+
 ## Actividades NO guiadas
 
 # Autores
