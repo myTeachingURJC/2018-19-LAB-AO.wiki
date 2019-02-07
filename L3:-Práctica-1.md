@@ -94,7 +94,13 @@ Vamos a ver cómo pasar del **código máquina** a la instrucción en **ensambla
 
 * **Paso 4**: Obtener el **tipo de instrucción**. Mirando la información anterior, vemos que las **10 instrucciones** son de **tipo R**. Por ello, ya sabemos cuál es el formato, y podemos interpretar el resto de campos:
 
-(foto formato)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-05.png)
+
+* **Paso 5**: Obtener el nemónico. Mirando los campos funct3 (0) y funct7 (0) determinamos la instrucción que es, a partir de la misma tabla del paso 2. En este ejemplo se trata de la **instrucción add**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L03/dasm-06.png)
+
+* **Paso 6**: Obtener el resto de los campos: registros, inmediato, etc...
 
 (TODO)
 
