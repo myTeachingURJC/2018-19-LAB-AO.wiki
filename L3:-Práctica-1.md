@@ -114,6 +114,8 @@ y ahora **ensamblamos** para obtener el **código máquina** y comprobar que es 
 
 ## Actividades NO guiadas
 
+* Continuar trabajando con el guión de la práctica 1
+
 # Autores
 
 * Katia Leal Algara
