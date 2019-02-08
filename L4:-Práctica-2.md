@@ -25,6 +25,8 @@ addi x5,x0,25  # Almacenar 25 en x5
 ```
 Esta operación calcula lo siguiente: **x5 = x0 + 25**. Pero como **x0** siempre vale **cero**, es equivalente a la operación **x5 = 25**
 
+* **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro x5 toma el valor 25 (0x19 en hexadecimal). Desde el menú **Settings/Values Displays in Hexadecimal** del RARS podemos cambiar la visualización de los registros entre **decimal** y **hexadecimal**
+
 ## Llamadas al sistema
 
 (mapa de memoria)
