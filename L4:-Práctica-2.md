@@ -70,6 +70,10 @@ En esta imagen se describe gráficamente el **comportamiento** típico de los pr
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-04.png)
 
+### Llamando al sistema: ecall
+
+(TODO)
+
 ### Invocando el servicio de finalización: EXIT
 
 (TODO)
