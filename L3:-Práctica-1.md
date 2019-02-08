@@ -21,7 +21,7 @@
 ## Guión para el profesor
 
 * Ejemplo de cómo obtener el código máquina de la instrucción **addi x2, x1, 1**
-* Ejemplo de cómo obtener la instrucción correspondiente al código máquina 0x001101B3
+* Ejemplo de cómo obtener la instrucción correspondiente al código máquina **0x001101B3**
 
 ## Obtener el código máquina de una instrucción
 
