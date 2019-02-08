@@ -55,7 +55,7 @@ Cuando se alimenta el procesador, comienza a **ejecutar** las instrucciones que 
 
 ## Arranque de tu programa
 
-El **proceso** desde que se enciende el **procesador** (o se hace un reset) hasta que se **ejecuta tu program**a se muestra gráficamente en esta imagen
+El **proceso** desde que se enciende el **procesador** (o se hace un reset) hasta que se **ejecuta tu programa** se muestra gráficamente en esta imagen
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-03.png)
 
