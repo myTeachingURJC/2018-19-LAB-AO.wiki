@@ -61,6 +61,14 @@ El **proceso** desde que se enciende el **procesador** (o se hace un reset) hast
 
 En el **punto 3** el sistema operativo pasa el **control a tu programa**, que se encuentra en el segmento de código a partir de la dirección 0x00400000. Se ejecutan las instrucciones hasta que se llega al final... En ese momento, tu programa **debería devolver el control** al sistema operativo. Veremos cómo se hace
 
+## Llamadas al sistema
+
+La forma que tienen **nuestros programas** de **acceder al sistema operativo** es mediante las **llamadas al sistema**. Invocaremos al sistema operativo cada vez que queramos acceder a alguno de los **servicios** que nos ofrece: como por ejemplo **imprimir mensajes** en la consola, **leer datos** del teclado, realizar una **pausa**, obtener la **hora**... o devolverle el control (terminar)
+
+En esta imagen se describe gráficamente el **comportamiento** típico de los programas: en el **arranque** el **sistema operativo** les pasa el control. En ciertos momentos el programa **invoca** algún **servicio** del sistema operativo. Este realiza el servidio pedidos y nos devuelve el control. Por último, cuando nuestro program termine **debe entregar** el control al **sistema operativo**
+
+(FOTO)
+
 ## Actividades guiadas
 
 (TODO)
