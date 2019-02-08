@@ -27,7 +27,7 @@ Esta operación calcula lo siguiente: **x5 = x0 + 25**. Pero como **x0** siempre
 
 * **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro x5 toma el valor 25 (0x19 en hexadecimal). Desde el menú **Settings/Values Displays in Hexadecimal** del RARS podemos cambiar la visualización de los registros entre **decimal** y **hexadecimal**
 
-## Pseudoinstrucciones
+## Pseudoinstrucciones: li
 
 Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. En la [Chuleta del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf), en la primera página, justo debajo del formato de las instrucciones, vemos las pseudoinstrucciones que están definidas
 
