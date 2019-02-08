@@ -39,9 +39,11 @@ li x5,25  # Almacenar 25 en x5
 ```  
 El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 25**
 
-* **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa
+* **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa. En la pestaña de ejecución se muestra la pseudoinstrucción en la derecha, y la instrucción básica a la que se traduce
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-01.png) 
+
+Nosotros, a partir de ahora, usaremos siempre **li** para cargar valores inmediatos en registros
 
 ## Llamadas al sistema
 
