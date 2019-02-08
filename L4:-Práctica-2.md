@@ -15,6 +15,10 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Llamadas al sistema
+
+(mapa de memoria)
+
 ## Actividades guiadas
 
 (TODO)
