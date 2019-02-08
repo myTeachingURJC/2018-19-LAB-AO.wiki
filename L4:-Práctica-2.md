@@ -9,6 +9,7 @@
 
 ## Contenido
 
+* [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
