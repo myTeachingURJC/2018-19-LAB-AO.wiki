@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
+* [Pseudoinstrucciones: li](#pseudoinstrucciones-li)
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
