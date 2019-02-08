@@ -32,12 +32,16 @@ Esta operación calcula lo siguiente: **x5 = x0 + 25**. Pero como **x0** siempre
 
 Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. En la [Chuleta del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf), en la primera página, justo debajo del formato de las instrucciones, vemos las pseudoinstrucciones que están definidas
 
-Una que utilizaremos mucho es **li** que simplemente **carga un valor inmediato** en un registro. Por ejemplo, para almacenar el valor 25 en el registro x5, como hemos hecho antes, hacemos esto:
+Una que utilizaremos mucho es **li** que simplemente **carga un valor inmediato** en un registro. Por ejemplo, para almacenar el valor **25** en el **registro x5**, como hemos hecho antes, usamos esto:
 
 ```asm
 li x5,25  # Almacenar 25 en x5
 ```  
+El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 25**
 
+* **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-01.png) 
 
 ## Llamadas al sistema
 
