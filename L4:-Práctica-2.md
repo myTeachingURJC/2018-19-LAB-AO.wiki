@@ -15,6 +15,15 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Introduciendo valores en los registros
+
+Para **cargar valores** en los **registros** del RISC-V usamos la **instrucción básica addi**, haciendo que el registro fuente (rs1) sea el registro 0 (x0). Así, por ejemplo, si queremos almacenar el número 25 en el registro x5, hacemos lo siguiente:
+
+```asm
+addi x5,x0,25
+```
+Esta operación calcula lo siguiente: **x5 = x0 + 25**. Pero como **x0** siempre vale **cero**, es equivalente a la operación **x5 = 25**
+
 ## Llamadas al sistema
 
 (mapa de memoria)
