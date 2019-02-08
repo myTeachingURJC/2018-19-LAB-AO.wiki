@@ -45,7 +45,11 @@ El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la tra
 
 Nosotros, a partir de ahora, usaremos siempre **li** para cargar valores inmediatos en registros
 
-## Llamadas al sistema
+## Mapa de memoria
+
+Cuando se alimenta el procesador, comienza a **ejecutar** las instrucciones que están almacenadas a partir de la **dirección 0**. En esa dirección se encuentra el **sistema operativo**: un software que gestiona todos los recursos de nuestro computador. Una vez que está todo inicializado, nos pasa el control, y se ejecuta nuestro programa. En el entorno RARS, el **segmento de código** (.text), donde está nuestro programa, se encuentra en la **dirección 0x00400000**. El **mapa de memoria** es el siguiente:
+
+
 
 (mapa de memoria)
 
