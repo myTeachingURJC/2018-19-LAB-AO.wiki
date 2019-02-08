@@ -50,9 +50,9 @@ Nosotros, a partir de ahora, usaremos siempre **li** para cargar valores inmedia
 
 Cuando se alimenta el procesador, comienza a **ejecutar** las instrucciones que están almacenadas a partir de la **dirección 0**. En esa dirección se encuentra el **sistema operativo**: un software que gestiona todos los recursos de nuestro computador. Una vez que está todo inicializado, nos pasa el control, y se ejecuta nuestro programa. En el entorno RARS, el **segmento de código** (.text), donde está nuestro programa, se encuentra en la **dirección 0x00400000**. El **mapa de memoria** es el siguiente:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-02.png)
 
-
-(mapa de memoria)
+(TODO)
 
 ## Actividades guiadas
 
