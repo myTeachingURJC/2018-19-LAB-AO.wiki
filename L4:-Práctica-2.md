@@ -12,6 +12,7 @@
 * [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
 * [Pseudoinstrucciones: li](#pseudoinstrucciones-li)
 * [Mapa de memoria](#mapa-de-memoria)
+* [Arranque de tu programa](#arranque-de-tu-programa)
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
