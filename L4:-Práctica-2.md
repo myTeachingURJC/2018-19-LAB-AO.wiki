@@ -57,7 +57,7 @@ Cuando se alimenta el procesador, comienza a **ejecutar** las instrucciones que 
 
 El **proceso** desde que se enciende el **procesador** (o se hace un reset) hasta que se **ejecuta tu program**a se muestra gráficamente en esta imagen
 
-![](![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-03.png))
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-03.png)
 
 En el **punto 3** el sistema operativo pasa el **control a tu programa**, que se encuentra en el segmento de código a partir de la dirección 0x00400000. Se ejecutan las instrucciones hasta que se llega al final... En ese momento, tu programa **debería devolver el control** al sistema operativo. Veremos cómo se hace
 
