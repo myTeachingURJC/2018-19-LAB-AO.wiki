@@ -72,7 +72,14 @@ En esta imagen se describe gráficamente el **comportamiento** típico de los pr
 
 ### Llamando al sistema: ecall
 
-Para realizar una **llamada al sistema** usamos la instrucción **ecall**
+Para realizar una **llamada al sistema** usamos la instrucción **ecall**. Al ejecutarla, el procesador salta a una zona del sistema operativo
+
+* **Actividad 3**: La instrucción ecall, ¿Es una instrucción o una pseudoinstrucción?. ¿De qué tipo es?
+
+El sistema operativo ofrece **servicios** como: impresión de cadenas en la consola, lectura del teclado, esperar un tiempo... Cada servicio está **identificado** mediante un **código único**. Dentro del RARs existe un **manual muy completo** en el que nos detallan todos estos servicios: cuál es el código de cada servicio y los argumentos de entrada y salida necesarios
+
+(foto)
+
 
 (TODO)
 
