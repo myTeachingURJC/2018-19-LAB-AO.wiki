@@ -16,6 +16,7 @@
 * [Llamadas al sistema](#llamadas-al-sistema)
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)
   * [Invocando el servicio de finalización: EXIT](#invocando-el-servicio-de-finalizaci%C3%B3n-exit)
+
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -117,6 +118,7 @@ Este es nuestro **primer programa** que usa una llamada al sistema para **termin
 	# El simulador nos informa de que se ha terminado
 ```
 
+### Leyendo un número desde el teclado
 
 
 (TODO)
