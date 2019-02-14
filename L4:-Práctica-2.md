@@ -77,12 +77,11 @@ Para realizar una **llamada al sistema** usamos la instrucción **ecall**. Al ej
 
 * **Actividad 3**: La instrucción ecall, ¿Es una instrucción o una pseudoinstrucción?. ¿De qué tipo es?
 
-El sistema operativo ofrece **servicios** como: impresión de cadenas en la consola, lectura del teclado, esperar un tiempo... Cada servicio está **identificado** mediante un **código único**. Dentro del RARs existe un **manual muy completo** en el que nos detallan todos estos servicios: cuál es el código de cada servicio y los argumentos de entrada y salida necesarios
+El sistema operativo ofrece **servicios** como: impresión de cadenas en la consola, lectura del teclado, esperar un tiempo... Cada servicio está **identificado** mediante un **código único**. Dentro del RARs existe un **manual muy completo** en el que nos detallan todos estos servicios: cuál es el **código** de cada servicio y los **argumentos** de **entrada** y **salida** necesarios
 
-(foto)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-05.png)
 
-
-(TODO)
+Para **invocar** los servicios tenemos que colocar su **código** en el **regsitro a7**
 
 ### Invocando el servicio de finalización: EXIT
 
