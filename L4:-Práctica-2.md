@@ -72,6 +72,8 @@ En esta imagen se describe gráficamente el **comportamiento** típico de los pr
 
 ### Llamando al sistema: ecall
 
+Para realizar una **llamada al sistema** usamos la instrucción **ecall**
+
 (TODO)
 
 ### Invocando el servicio de finalización: EXIT
