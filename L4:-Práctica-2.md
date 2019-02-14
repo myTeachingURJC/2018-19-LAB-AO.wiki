@@ -14,6 +14,7 @@
 * [Mapa de memoria](#mapa-de-memoria)
 * [Arranque de tu programa](#arranque-de-tu-programa)
 * [Llamadas al sistema](#llamadas-al-sistema)
+  * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
