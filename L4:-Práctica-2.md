@@ -81,9 +81,42 @@ El sistema operativo ofrece **servicios** como: impresión de cadenas en la cons
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-05.png)
 
-Para **invocar** los servicios tenemos que colocar su **código** en el **regsitro a7**
+Para **invocar** los servicios colocamos su **código** en el **regsitro a7** y ejecutamos la instrucción **ecall**:
+
+```asm
+li a7, CODIGO # <--- Pone aquí el numero de servicio
+ecall         # ¡Invocar al sistema operativo!
+```
 
 ### Invocando el servicio de finalización: EXIT
+
+Empezaremos practicando con el **servicio EXIT**. Nuestros programas siempre **deben devolver el control al sistema operativo**, una vez que han terminado de realizar sus operaciones
+
+* **Actividad 4**: Buscar cuál es el código del **servicio EXIT**, en el manual del RARs (¡No hay que saberse nada de memoria! ¡Lo buscamos en el manual! ¡Que para eso está!)
+
+Este es nuestro **primer programa** que usa una llamada al sistema para **terminar**. El programa no hace nada. Una vez que el sistema operativo nos pasa el control, se lo devolvemos mediante el servicio EXIT
+
+```asm
+# Ejemplo de llamada al sistema: EXIT
+# Se devuelve el control al sistema operativo, y nuestro
+# programa termina de una forma "controlada"
+
+	.text
+	
+	# Nuestro programa hace sus operaciones
+	# (las que sean, no nos importa)
+	
+	# Hemos terminado. Le devolvemos el control
+	# al sistema operativo
+	li a7, 10   # Seleccionar el servicio 10: EXIT
+	ecall       # Invocar el servicio
+	
+	# El sistema operativo toma el control
+	# Nuestro programa termina
+	# El simulador nos informa de que se ha terminado
+```
+
+
 
 (TODO)
 
