@@ -129,7 +129,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 
 ## Actividades NO guiadas
 
-* **Guión práctica 2**:
+* **Guión práctica 2**: [practica2.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/guion/practica2.pdf)
 
 # Autores
 
