@@ -15,6 +15,7 @@
   * [Mover valores entre registros (mv)](#mover-valores-entre-registros-mv)
 * [Mapa de memoria](#mapa-de-memoria)
   * [Directiva text](#directiva-text)
+  * [Localizando el comienzo de nuestro programa](#localizando-el-comienzo-de-nuestro-programa)
 * [Arranque de tu programa](#arranque-de-tu-programa)
 * [Llamadas al sistema](#llamadas-al-sistema)
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)
