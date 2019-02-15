@@ -12,6 +12,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Pseudoinstrucciones](#pseudoinstrucciones)
   * [Carga de un dato inmediato (li)](#carga-de-un-dato-inmediato-li)
+  * [Mover valores entre registros (mv)](#mover-valores-entre-registros-mv)
 * [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
 * [Pseudoinstrucciones: li](#pseudoinstrucciones-li)
 * [Mapa de memoria](#mapa-de-memoria)
