@@ -9,6 +9,7 @@
 
 ## Contenido
 
+* [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
 * [Pseudoinstrucciones: li](#pseudoinstrucciones-li)
 * [Mapa de memoria](#mapa-de-memoria)
