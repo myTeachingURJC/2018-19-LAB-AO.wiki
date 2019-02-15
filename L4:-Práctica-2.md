@@ -192,6 +192,29 @@ Para pedir un número al usuario, a través del teclado, usamos el servidio **Re
 
 Este es un programa de ejemplo: pedimos un valor al usuario, lo almacenamos en el registro t0 y terminamos
 
+```asm
+# Programa de ejemplo del lectura de un numero
+# desde el teclado
+# Ejemplo de uso de la llamada al sistema ReadInt
+
+.text
+	
+# Llamar al servicio ReadInt
+li a7, 5
+ecall
+	
+# Esta llamada deveulve el numero en el registro a0
+# Lo movemos al registro t0
+mv t0, a0
+	
+#--- Terminar
+li a7, 10
+ecall
+```
+
+Antes de ejecutarlo, activamos la opción **Settings/Popup dialogs for input syscalls**.  Esto hace que aparezca una nueva nueva ventana donde nos pide que introduzcamos el número, cada vez que se invoca la llamada al sistema ReadInt
+
+
 
 
 
