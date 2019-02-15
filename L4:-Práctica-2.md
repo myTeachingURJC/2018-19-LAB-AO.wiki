@@ -23,6 +23,15 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Guión para el profesor
+
+* Psedoinstrucciones li y mv
+* Mapa de memoria. Segmento de código. Sistema operativo
+* Llamadas al sistema: Exit
+* Leyendo un número desde el teclado: ReadINT
+* Imprimiendo un número en la consola: PrintINT
+* Ejercicio: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
+
 ## Introduciendo valores en los registros
 
 Para **cargar valores** en los **registros** del RISC-V usamos la **instrucción básica addi**, haciendo que el registro fuente (rs1) sea el **registro 0** (x0). Así, por ejemplo, si queremos almacenar el número 25 en el registro x5, hacemos lo siguiente:
