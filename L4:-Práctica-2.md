@@ -32,7 +32,9 @@
 * Psedoinstrucciones li y mv
 * Mapa de memoria. Segmento de código. Sistema operativo
 * Directiva .text. Tabla de símbolos
-* Llamadas al sistema: Exit
+* Arranque del programa
+* Llamadas al sistema
+* Primera llamada: Exit
 * Leyendo un número desde el teclado: ReadINT
 * Imprimiendo un número en la consola: PrintINT
 * Ejercicio: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
