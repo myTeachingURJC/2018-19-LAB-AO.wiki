@@ -160,7 +160,7 @@ ecall         # ¡Invocar al sistema operativo!
 
 Empezaremos practicando con el **servicio EXIT**. Nuestros programas siempre **deben devolver el control al sistema operativo**, una vez que han terminado de realizar sus operaciones
 
-* **Actividad 4**: Buscar cuál es el código del **servicio EXIT**, en el manual del RARs (¡No hay que saberse nada de memoria! ¡Lo buscamos en el manual! ¡Que para eso está!)
+* **Actividad 5**: Buscar cuál es el código del **servicio EXIT**, en el manual del RARs (¡No hay que saberse nada de memoria! ¡Lo buscamos en el manual! ¡Que para eso está!)
 
 Este es nuestro **primer programa** que usa una llamada al sistema para **terminar**. El programa no hace nada. Una vez que el sistema operativo nos pasa el control, se lo devolvemos mediante el servicio EXIT
 
