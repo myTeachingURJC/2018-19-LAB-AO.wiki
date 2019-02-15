@@ -37,7 +37,7 @@
 * Manual: llamadas al sistema
 * Primera llamada: Exit
 * Leyendo un número desde el teclado: ReadINT
-* Imprimiendo un número en la consola: PrintINT
+
 * Ejercicio: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
 
 ## Pseudoinstrucciones
@@ -223,6 +223,38 @@ Al **ejecutar** el programa nos aparecerá una ventana pidiéndonos un número
 En esta **animación** se muestra la ejecución completa
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-09.gif)
+
+### Imprimiendo un número en la consola: PrintINT
+
+El servicio PrintINT nos permite imprimir un número en decimal en la consola
+
+* **Actividad 7**: Buscar en el manual el número de este servicio, y los parámetros de entrada necesarios
+
+En este **programa de ejemplo** imprimimos por la consola el número **6**, utilizando el servicio PrintINT
+
+```asm
+# Programa de ejemplo de impresión de un 
+# numero en la consola. Se usa el servicio
+# printINT
+
+.text
+	
+# Hay que pasar el numero a imprimir por el registro a0
+li a0, 6
+	
+# Llamar al servicio PrintInt
+li a7, 1
+ecall
+
+#--- Terminar
+li a7, 10
+ecall
+
+```
+
+Al **ejecutarlo** vemos que efectivamente aparece el **número 6** en la consola
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-10.png)
 
 (TODO)
 
