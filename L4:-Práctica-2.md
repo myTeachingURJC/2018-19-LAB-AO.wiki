@@ -14,6 +14,7 @@
   * [Carga de un dato inmediato (li)](#carga-de-un-dato-inmediato-li)
   * [Mover valores entre registros (mv)](#mover-valores-entre-registros-mv)
 * [Mapa de memoria](#mapa-de-memoria)
+  * [Directiva text](#directiva-text)
 * [Arranque de tu programa](#arranque-de-tu-programa)
 * [Llamadas al sistema](#llamadas-al-sistema)
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)
