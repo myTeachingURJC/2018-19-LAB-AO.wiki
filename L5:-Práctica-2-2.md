@@ -4,7 +4,7 @@
 
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 22-Febrero-2019
-* **Objetivos de la sesión**:
+* **Objetivos de la sesión**: (TODO)
   
 
 ## Contenido
