@@ -72,8 +72,20 @@ A partir de ahora usaremos siempre **li** para cargar valores inmediatos en regi
 
 ### Mover valores entre registros (mv)
 
-La operación de mover de un registro a otro la realizamos con la **instrucción de add**
+La operación de mover de un registro a otro la realizamos con la instrucción básica **add**, haciendo que uno de los registros fuente sea el **x0**. Así, para mover el contenido del registro **a1** al registro **a0** haríamos:
 
+```asm
+add a0, x0, a1
+```
+
+Esta misma operación la conseguimos con la **pseudoinstrucción mv**
+
+```asm
+mv a0, a1
+```
+* **Actividad 3**: En ensamblar la instrucción anterior y comprobar cómo mv se transforma en add
+
+A partir de ahora, para mover contenido entre los registros, usaremos la **pseudoinstrucción mv**
 
 ## Mapa de memoria
 
