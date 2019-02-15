@@ -123,6 +123,11 @@ Este es nuestro **primer programa** que usa una llamada al sistema para **termin
 
 (TODO)
 
+Notas:
+-mapa de memoria: meter  .text
+-cambiar código por número de servicio en llamada al sistema
+
+
 ## Actividades NO guiadas
 
 * **Guión práctica 2**: [practica2.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/guion/practica2.pdf)
