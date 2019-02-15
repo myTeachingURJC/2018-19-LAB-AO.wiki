@@ -218,9 +218,9 @@ Antes de ejecutarlo, activamos la opción **Settings/Popup dialogs for input sys
 
 Al **ejecutar** el programa nos aparecerá una ventana pidiéndonos un número
 
-(foto)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-08.png)
 
-En esta animación se muestra la ejecución completa
+En esta **animación** se muestra la ejecución completa
 
 (Animación)
 
