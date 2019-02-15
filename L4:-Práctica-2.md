@@ -91,6 +91,31 @@ Cuando se alimenta el procesador, comienza a **ejecutar** las instrucciones que 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-02.png)
 
+### Directiva .text
+
+Para indicar al esamblador que estamos escribiendo código, y que por tanto se debe situar en el **segmento de código**, utilizamos la **directiva .text**
+
+```asm
+    .text
+    li a7, 5
+```
+
+### Localizando el comienzo de nuestro programa
+
+Para saber la **dirección de comienzo de nuestro programa**, definimos una **etiqueta** al comienzo. Las etiquetas son textos que **sustituyen a direcciones de memoria**. Trabajar directamente con direcciones es tedioso. Por eso, usamos etiquetas, que luego el ensamblador **reemplaza** por las direcciones reales
+
+```asm
+	   .text
+comienzo:  # Colocamos una etiqueta al comienzo del programa
+           # El ensamblador la sustituye por la direccion
+           li a7,5
+``
+
+En el RARS, desde el menú **Settings/Show Labels Window** abrir una ventana nueva que nos permite ver la equivalente entre las etiquetas y la dirección real. Así, para el ejemplo anterior tenemos:
+
+(foto)
+
+
 ## Arranque de tu programa
 
 El **proceso** desde que se enciende el **procesador** (o se hace un reset) hasta que se **ejecuta tu programa** se muestra gráficamente en esta imagen
