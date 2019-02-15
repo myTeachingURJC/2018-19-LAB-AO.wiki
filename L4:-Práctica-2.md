@@ -258,9 +258,13 @@ Al **ejecutarlo** vemos que efectivamente aparece el **número 6** en la consola
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-10.png)
 
-(TODO)
+### Ejercicio 1
 
+Escribe un programa que pida un número al usuario y lo imprima por la consola
 
+### Ejercicio 2
+
+Escribe un programa que pida dos números al usuario, los sume y saque la salida por la consola
 
 ## Actividades NO guiadas
 
