@@ -111,7 +111,7 @@ Para saber la **dirección de comienzo de nuestro programa**, definimos una **et
 comienzo:  # Colocamos una etiqueta al comienzo del programa
            # El ensamblador la sustituye por la direccion
            li a7,5
-``
+```
 
 En el RARS, desde el menú **Settings/Show Labels Window** abrimos una ventana nueva en la que se muestra la equivalencia entre las etiquetas y la dirección real. Así, para el ejemplo anterior tenemos:
 
