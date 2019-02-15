@@ -13,8 +13,6 @@
 * [Pseudoinstrucciones](#pseudoinstrucciones)
   * [Carga de un dato inmediato (li)](#carga-de-un-dato-inmediato-li)
   * [Mover valores entre registros (mv)](#mover-valores-entre-registros-mv)
-* [Introduciendo valores en los registros](#introduciendo-valores-en-los-registros)
-* [Pseudoinstrucciones: li](#pseudoinstrucciones-li)
 * [Mapa de memoria](#mapa-de-memoria)
 * [Arranque de tu programa](#arranque-de-tu-programa)
 * [Llamadas al sistema](#llamadas-al-sistema)
