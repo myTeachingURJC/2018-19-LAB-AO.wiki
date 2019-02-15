@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 15-Febrero-2019
 * **Objetivos de la sesión**:
-  * (TODO)
+  * Aprender a usar las pseudoinstrucciones li y mv
+  * Entender el concepto de llamada al sistema
+  * Aprender a utilizar servicios básicos: impresión en consola, lectura del teclado, etc.
 
 ## Contenido
 
