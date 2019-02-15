@@ -33,7 +33,8 @@
 * Mapa de memoria. Segmento de código. Sistema operativo
 * Directiva .text. Tabla de símbolos
 * Arranque del programa
-* Llamadas al sistema
+* Llamadas al sistema. Instrucción ecall
+* Manual: llamadas al sistema
 * Primera llamada: Exit
 * Leyendo un número desde el teclado: ReadINT
 * Imprimiendo un número en la consola: PrintINT
