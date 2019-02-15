@@ -111,10 +111,11 @@ comienzo:  # Colocamos una etiqueta al comienzo del programa
            li a7,5
 ``
 
-En el RARS, desde el menú **Settings/Show Labels Window** abrir una ventana nueva que nos permite ver la equivalente entre las etiquetas y la dirección real. Así, para el ejemplo anterior tenemos:
+En el RARS, desde el menú **Settings/Show Labels Window** abrimos una ventana nueva en la que se muestra la equivalencia entre las etiquetas y la dirección real. Así, para el ejemplo anterior tenemos:
 
-(foto)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-06.png)
 
+Vemos que la dirección de comienzo de nuestro programa es, efectivamente, **0x00400000**
 
 ## Arranque de tu programa
 
