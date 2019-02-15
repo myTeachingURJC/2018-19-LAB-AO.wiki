@@ -21,6 +21,7 @@
   * [Llamando al sistema: ecall](#llamando-al-sistema-ecall)
   * [Invocando el servicio de finalización: EXIT](#invocando-el-servicio-de-finalizaci%C3%B3n-exit)
   * [Leyendo un número desde el teclado](#leyendo-un-n%C3%BAmero-desde-el-teclado-readint)
+  * [Imprimiendo un número en la consola: PrintInt](#imprimiendo-un-n%C3%BAmero-en-la-consola-printint)
 * (TODO)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
