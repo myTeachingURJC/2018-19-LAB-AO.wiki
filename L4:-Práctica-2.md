@@ -33,33 +33,44 @@
 * Imprimiendo un número en la consola: PrintINT
 * Ejercicio: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
 
-## Introduciendo valores en los registros
-
-Para **cargar valores** en los **registros** del RISC-V usamos la **instrucción básica addi**, haciendo que el registro fuente (rs1) sea el **registro 0** (x0). Así, por ejemplo, si queremos almacenar el número 25 en el registro x5, hacemos lo siguiente:
-
-```asm
-addi x5,x0,25  # Almacenar 25 en x5
-```
-Esta operación calcula lo siguiente: **x5 = x0 + 25**. Pero como **x0** siempre vale **cero**, es equivalente a la operación **x5 = 25**
-
-* **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro x5 toma el valor 25 (0x19 en hexadecimal). Desde el menú **Settings/Values Displays in Hexadecimal** del RARS podemos cambiar la visualización de los registros entre **decimal** y **hexadecimal**
-
-## Pseudoinstrucciones: li
+## Pseudoinstrucciones
 
 Para **facilitar** la labor del programador, además de las **instruccions básicas**, se definen **pseudoinstrucciones**. Se trata de instrucciones que el **programa ensamblador** convierte a instrucciones reales del RISC-V. En la [Chuleta del RISC-V](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L01/downloads/RISC-V-Reference-Data.pdf), en la primera página, justo debajo del formato de las instrucciones, vemos las pseudoinstrucciones que están definidas
 
-Una que utilizaremos mucho es **li** que simplemente **carga un valor inmediato** en un registro. Por ejemplo, para almacenar el valor **25** en el **registro x5**, como hemos hecho antes, usamos esto:
+Hay **dos operaciones** con registros que utilizaremos mucho:
+
+* **Carga** de un valor inmediato en un registro. Ej. Meter el valor 5 en el registro a7 (a7 = 5)
+* **Mover** un valor de un registros a otro (a0 = a1)
+
+### Carga de un dato inmediato (li)
+
+La operación de **carga** la realizamos con la instrucción básica **addi**, haciendo que el registro fuente sea el **registro 0**. Así, para meter el valor 5 en el registro a7 haríamos lo siguiente
 
 ```asm
-li x5,25  # Almacenar 25 en x5
+addi a7, x0, 5  # a7 = 5
+```
+Esta operación calcula lo siguiente: **a7 = x0 + 5**.  Pero como **x0** siempre vale **cero**, es equivalente a la operación **a7 = 5**
+
+* **Actividad 1**: Comprobarlo en el simulador. Introducir la instrucción anterior y comprobar que el registro a7 toma el valor 5
+
+Esto mismo lo hacemos con la **pseudoinstrucción li** (load inmediate). Así, el ejemplo anterior quedaría:
+
+```asm
+li a7,5  # a7 = 5
 ```  
-El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi x5, x0, 25**
+
+El programa **ensamblador** sabe que se trata de una pseudoinstrucción y la traduce a la **instrucción real**: **addi a7, x0, 5**
 
 * **Actividad 2**: Introducir la instrucción anterior y ensamblar el programa. En la pestaña de ejecución se muestra la pseudoinstrucción en la derecha, y la instrucción básica a la que se traduce
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-01.png) 
 
-Nosotros, a partir de ahora, usaremos siempre **li** para cargar valores inmediatos en registros
+A partir de ahora usaremos siempre **li** para cargar valores inmediatos en registros
+
+### Mover valores entre registros (mv)
+
+La operación de mover de un registro a otro la realizamos con la **instrucción de add**
+
 
 ## Mapa de memoria
 
