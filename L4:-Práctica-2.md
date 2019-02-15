@@ -184,7 +184,15 @@ Este es nuestro **primer programa** que usa una llamada al sistema para **termin
 	# El simulador nos informa de que se ha terminado
 ```
 
-### Leyendo un número desde el teclado
+### Leyendo un número desde el teclado: ReadINT
+
+Para pedir un número al usuario, a través del teclado, usamos el servidio **ReadInt**
+
+* **Actividad 6**: Buscar en el manual el número de este servicio, y el registro en el que devuelve el valor leído
+
+Este es un programa de ejemplo: pedimos un valor al usuario, lo almacenamos en el registro t0 y terminamos
+
+
 
 
 (TODO)
