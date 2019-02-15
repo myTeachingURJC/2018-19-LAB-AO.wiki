@@ -145,11 +145,11 @@ Para realizar una **llamada al sistema** usamos la instrucción **ecall**. Al ej
 
 * **Actividad 4**: La instrucción ecall, ¿Es una instrucción o una pseudoinstrucción?. ¿De qué tipo es?
 
-El sistema operativo ofrece **servicios** como: impresión de cadenas en la consola, lectura del teclado, esperar un tiempo... Cada servicio está **identificado** mediante un **código único**. Dentro del RARs existe un **manual muy completo** en el que nos detallan todos estos servicios: cuál es el **código** de cada servicio y los **argumentos** de **entrada** y **salida** necesarios
+El sistema operativo ofrece **servicios** como: impresión de cadenas en la consola, lectura del teclado, esperar un tiempo... Cada servicio está **identificado** mediante un **número**. Dentro del RARs existe un **manual muy completo** en el que nos detallan todos estos servicios: cuál es el **número** de cada servicio y los **argumentos** de **entrada** y **salida** necesarios
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-05.png)
 
-Para **invocar** los servicios colocamos su **código** en el **regsitro a7** y ejecutamos la instrucción **ecall**:
+Para **invocar** los servicios colocamos su **número** en el **regsitro a7** y ejecutamos la instrucción **ecall**:
 
 ```asm
 li a7, CODIGO # <--- Pone aquí el numero de servicio
@@ -160,7 +160,7 @@ ecall         # ¡Invocar al sistema operativo!
 
 Empezaremos practicando con el **servicio EXIT**. Nuestros programas siempre **deben devolver el control al sistema operativo**, una vez que han terminado de realizar sus operaciones
 
-* **Actividad 5**: Buscar cuál es el código del **servicio EXIT**, en el manual del RARs (¡No hay que saberse nada de memoria! ¡Lo buscamos en el manual! ¡Que para eso está!)
+* **Actividad 5**: Buscar cuál es el número del **servicio EXIT**, en el manual del RARs (¡No hay que saberse nada de memoria! ¡Lo buscamos en el manual! ¡Que para eso está!)
 
 Este es nuestro **primer programa** que usa una llamada al sistema para **terminar**. El programa no hace nada. Una vez que el sistema operativo nos pasa el control, se lo devolvemos mediante el servicio EXIT
 
