@@ -38,8 +38,9 @@
 * Manual: llamadas al sistema
 * Primera llamada: Exit
 * Leyendo un número desde el teclado: ReadINT
-
-* Ejercicio: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
+* Imprimiendo un número en la consola: PrintINT
+* Ejercicio 1: Programa que pida un número al usuario y lo imprima en la consola
+* Ejercicio 2: programa para pedir dos números por teclado, realizar la suma y mostrar el resultado por la consola
 
 ## Pseudoinstrucciones
 
