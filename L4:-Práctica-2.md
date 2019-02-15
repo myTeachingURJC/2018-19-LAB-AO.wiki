@@ -214,15 +214,20 @@ ecall
 
 Antes de ejecutarlo, activamos la opción **Settings/Popup dialogs for input syscalls**.  Esto hace que aparezca una nueva nueva ventana donde nos pide que introduzcamos el número, cada vez que se invoca la llamada al sistema ReadInt
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-07.png)
 
+Al **ejecutar** el programa nos aparecerá una ventana pidiéndonos un número
+
+(foto)
+
+En esta animación se muestra la ejecución completa
+
+(Animación)
 
 
 
 (TODO)
 
-Notas:
--mapa de memoria: meter  .text
--cambiar código por número de servicio en llamada al sistema
 
 
 ## Actividades NO guiadas
