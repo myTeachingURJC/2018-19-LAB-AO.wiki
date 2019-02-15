@@ -222,9 +222,7 @@ Al **ejecutar** el programa nos aparecerá una ventana pidiéndonos un número
 
 En esta **animación** se muestra la ejecución completa
 
-(Animación)
-
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/image-09.gif)
 
 (TODO)
 
