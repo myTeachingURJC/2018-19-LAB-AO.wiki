@@ -9,7 +9,7 @@
 [L2: Práctica 1-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L2:-Pr%C3%A1ctica-1)  
 [L3: Práctica 1-3](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L3:-Pr%C3%A1ctica-1)  
 
-### Práctica 2
+### Práctica 2: Llamas al sistema
 [L4: Práctica 2-1](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L4:-Pr%C3%A1ctica-2)  
 [L5: Práctica 2-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L5:-Pr%C3%A1ctica-2-2)  
 
