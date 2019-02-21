@@ -323,10 +323,65 @@ Si vemos la tabla de símbolos, comprobamos que efectivamente la variable var2 e
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/align-02.png)
 
 ### Solucionando problemas de alineamiento
- 
 
+Para solucionar los **problemas de alineamiento**, podemos hacer varias cosas
 
-(TODO)
+* **Solución 1**: Usar la **directiva .align 2**. Le informa al ensablador de que queremos que los datos situados a continuación estén alineados corectamente. El ensamblador se encarga de calcular las direciones correctas
+
+```asm
+#-- Prueba de alineamiento
+
+	.data
+	
+	#-- Reservar espacio para una variable de 16 bits (2 bytes)
+var1:	.space 2
+
+	#-- Reservar espacio para una variable de 32 bites (4 bytes)
+	.align 2
+var2:   .space 4
+
+	.text
+	
+	#-- Almacenar 0xCAFE en var2
+	li t1, 0xCAFE #-- t1 = 0xCAFE
+	la t0, var2   #-- Leer direccion de var2
+	sw t1, 0(t0)  #-- Almacenar t1 en var2
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+Si **ensamblamos** este programa y miramos la **tabla de símbolos**, vemos que ahora la variable var2 está **bien alineada** (termina en un múltiplo de 4)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/align-03.png)
+
+* **Solución 2**: Usar la directiva .word para definir la palabra. El ensamblador automáticamente alinea correctamente los datos definidos como palabras
+
+```asm
+#-- Prueba de alineamiento
+
+	.data
+	
+	#-- Reservar espacio para una variable de 16 bits (2 bytes)
+var1:	.space 2
+
+	#-- Definir una palabra
+var2:   .word 0
+
+	.text
+	
+	#-- Almacenar 0xCAFE en var2
+	li t1, 0xCAFE #-- t1 = 0xCAFE
+	la t0, var2   #-- Leer direccion de var2
+	sw t1, 0(t0)  #-- Almacenar t1 en var2
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+La **tabla de símbolos** que se obtiene es exactamente la misma que en el caso anterior. La variable var2 se sitúa en la **dirección 0x10010004**
 
 ## Actividades NO guiadas
 
