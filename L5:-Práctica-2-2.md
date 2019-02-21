@@ -136,7 +136,7 @@ Si nos fijamos en el **segmento de datos** antes y después de ejecutar el progr
  
 ### Almacenamiento de 4 medias palabras
 
-Con el RISCV también podemos trabajar con **números de 16 bits** (medias palabras). En este ejemplo se han almacenado **4 medias palabras** en el **segmento de datos**. El programa principal no hace nada. Obsevar el **orden en el que se han declarado**: 0xCAFE, 0xBACA, 0xFACE, 0xB00C
+Con el RISCV también podemos trabajar con **números de 16 bits** (medias palabras). En este ejemplo se han almacenado **4 medias palabras** en el **segmento de datos**. El programa principal no hace nada. Obsevar el **orden en el que se han declarado**: 0xCAFE, 0xBACA, 0xFACE, 0xB00C. Definimos las medias palabras mediante la **directiva .half**
 
 ```asm
 #-- Ejemplo de almacenamiento de 4 medias palabras
@@ -168,6 +168,38 @@ En esta tabla se muestra las **direcciones** en las que se encuentran almacenada
 |0x10010004  | 0xFACE |
 |0x10010006  | 0xB00C |
 
+### Copia de una media palabra
+
+En este ejemplo copiamos la variable 2 (media palabra) sobre la variable 4 (que es otra media palabra). Para leer medias palabras usamos la **instrucción lh*** (load half-word) y para almacenarlas en memoria **sh** (Sotre half-world)
+
+```asm
+#-- Ejemplo de copia de una media palabra a 
+#-- otra posicion de memoria
+
+	.data
+var1:	.half 0xCAFE
+var2:   .half 0xBACA
+var3:	.half 0xFACE
+var4:	.half 0xB00C
+
+	.text
+	
+	# -- Leer la variable var 2
+	la t0,var2
+	lh t1, 0(t0)
+	
+	# -- Escribirla sobre la variable 4
+	la t0, var4
+	sh t1, 0(t0)
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+**Ensamblamos** y **ejecutamos** el programam. El **segmento de datos** queda así tras su ejecución:
+
+(Dibujo)
 
 (TODO)
 
