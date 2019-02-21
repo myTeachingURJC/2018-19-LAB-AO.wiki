@@ -301,6 +301,10 @@ var2:   .space 4
 	ecall
 ```
 
+Error:
+```
+Error in /home/obijuan/develop/myTeachingURJC/2018-19-LAB-AO/wiki/L05/examples/align-ok1.s line 16: Runtime exception at 0x00400010: Store address not aligned to word boundary 0x10010002
+```
 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/align-01.png)
