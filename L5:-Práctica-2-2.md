@@ -23,6 +23,44 @@
 
 ## Segmento de datos
 
+Los **datos** que usamos en nuestro programas, constantes y variables, se almacenan en el **segmento de datos**. En el RARs el segmento de datos se sitúa a continuación del segmento de código, y empieza en la **dirección 0x10010000**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-01.png)
+
+Para indicarle al ensamblador que vamos a usar datos, utilizamos la **directiva .data**
+
+### Ejemplo: Lectura de un dato en memoria
+
+En este ejemplo situamos un dato de 32 bits (una palabra) en la memoria y lo **leemos** en el registro **t1**
+
+```asm
+# -- Ejemplo de lectura de una variable almacenada
+# -- en la memoria
+
+	.data
+var1:	.word 0xCAFEBACA
+
+	.text
+	
+	# -- Leer la variable de memoria
+	la t0, var1     #  En t0 metemos la direccion de la variable
+	lw t1, 0(t0)    # Acceder a esa direccion para leerla
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+El programa comienza con la **directiva .data**, para indicar que lo que viene a continuación son **datos**. El dato es la palabra 0xCAFEBACA, que se almacena en el **segmento de datos** con la directiva **.word**. A continuación comienza nuestro programa, que se sitúa en el **segmento de código** (y lo indicamos con la directiva .text)
+
+La lectura se hace en dos fases. Primero cargamos en el **registro t0** la dirección de memoria donde se encuentra nuestro dato, usando la **pseudoinstrucción la** (load address). Referenciamos este valor haciendo uso de la **etiqueta var1:**
+
+Luego cargamos el dato en el **registro t1** mediante la **instrucción lw** (load word). Finalmente terminamos, y le **devolvemos el control** al sistema operativo invocando el servicio 10
+
+Al ejecutarlo, podemos ver en la derecha, donde están los registros, cómo efectivamente el **registro t1** contiene el valor **0xCAFEBACA**
+
+(Foto)
+ 
 (TODO)
 
 ## Actividades NO guiadas
