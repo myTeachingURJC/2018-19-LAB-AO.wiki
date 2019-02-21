@@ -268,6 +268,14 @@ var8:   .byte 0x0C
 	ecall
 ```
 
+El **segmento de datos** queda así tras su **ejecución**:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-09.png)
+
+En esta **animación** se muestra el **funcionamiento**
+
+
+
 (TODO)
 
 ## Actividades NO guiadas
