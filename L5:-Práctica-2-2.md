@@ -22,6 +22,7 @@
   * [Almacenamiento de 8 bytes](#almacenamiento-de-8-bytes)
   * [Copia de bytes de una posición a otra](#copia-de-bytes-de-una-posici%C3%B3n-a-otra)
 * [Alineamiento de palabras](#alineamiento-de-palabras)
+  * [Solucionando problemas de alineamiento](#solucionando-problemas-de-alineamiento)
 * (TODO)
 * [Autores](#autores)
 * [Licencia](#licencia)
