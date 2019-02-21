@@ -62,6 +62,10 @@ Luego cargamos el dato en el **registro t1** mediante la **instrucción lw** (lo
 Al ejecutarlo, podemos ver en la derecha, donde están los registros, cómo efectivamente el **registro t1** contiene el valor **0xCAFEBACA**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-02.png)
+
+## Almacenamiento de variables
+
+
  
 (TODO)
 
