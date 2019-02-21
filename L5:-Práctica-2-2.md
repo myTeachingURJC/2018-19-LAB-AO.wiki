@@ -274,7 +274,7 @@ El **segmento de datos** queda así tras su **ejecución**:
 
 En esta **animación** se muestra el **funcionamiento**
 
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-10.gif)
 
 (TODO)
 
