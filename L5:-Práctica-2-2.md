@@ -356,7 +356,7 @@ Si **ensamblamos** este programa y miramos la **tabla de símbolos**, vemos que 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/align-03.png)
 
-* **Solución 2**: Usar la directiva .word para definir la palabra. El ensamblador automáticamente alinea correctamente los datos definidos como palabras
+* **Solución 2**: Usar la **directiva .word** para definir la palabra. El ensamblador automáticamente alinea correctamente los datos definidos como palabras
 
 ```asm
 #-- Prueba de alineamiento
