@@ -133,6 +133,41 @@ Si nos fijamos en el **segmento de datos** antes y después de ejecutar el progr
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-04.gif)
  
+### Almacenamiento de 4 medias palabras
+
+Con el RISCV también podemos trabajar con **números de 16 bits** (medias palabras). En este ejemplo se han almacenado **4 medias palabras** en el **segmento de datos**. El programa principal no hace nada. Obsevar el **orden en el que se han declarado**: 0xCAFE, 0xBACA, 0xFACE, 0xB00C
+
+```asm
+#-- Ejemplo de almacenamiento de 4 medias palabras
+#-- (numeros de 16 bits)
+
+	.data
+var1:	.half 0xCAFE
+var2:   .half 0xBACA
+var3:	.half 0xFACE
+var4:	.half 0xB00C
+
+	.text
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+Lo **ensamblamos** y miramos el **segmento de datos** para ver cómo se han almacenado estos valores:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-05.png)
+
+En esta tabla se muestra las **direcciones** en las que se encuentran almacenadas las medias palabras:
+
+|  Direccion |  Valor |
+|------------|--------|
+|0x10010000  | 0xCAFE |
+|0x10010002  | 0xBACA |
+|0x10010004  | 0xFACE |
+|0x10010006  | 0xB00C |
+
+
 (TODO)
 
 ## Actividades NO guiadas
