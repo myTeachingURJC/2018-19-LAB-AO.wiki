@@ -17,10 +17,13 @@
 
 ## Guión para el profesor
 
-(TODO)
 * Segmento de datos
 * almacenamiento de variables: .word, .half, .byte
 * Reserva de espacio .space
+
+## Actividades NO guiadas
+
+* Seguir con el guión de la práctica 2: [practica2.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L04/guion/practica2.pdf)
 
 # Autores
 
