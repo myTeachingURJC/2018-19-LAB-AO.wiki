@@ -315,8 +315,14 @@ Error in /home/obijuan/develop/align-wrong.s line 16:
 Runtime exception at 0x00400010: 
 Store address not aligned to word boundary 0x10010002
 ```
+Nos está indicando que estamos intentando acceder a una **palabra** que se encuentra en la dirección **0x10010002**. PERO ESTO NO ES POSIBLE. Las palabras deben estar en **posiciones de memoria** que son **múltiplos de 4**. Si lo vemos en hexadecimal, sólo valdrían las direcciones que terminan en **0**, **4**, **8**, ó **c**
 
+Si vemos la tabla de símbolos, comprobamos que efectivamente la variable var2 está en una posición **NO alineada**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/align-02.png)
+
+### Solucionando problemas de alineamiento
+ 
 
 
 (TODO)
