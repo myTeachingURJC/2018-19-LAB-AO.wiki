@@ -13,6 +13,7 @@
 * [Segmento de datos](#segmento-de-datos)
   * [Ejemplo: Lectura de un dato en memoria](#ejemplo-lectura-de-un-dato-en-memoria)
 * [Almacenamiento de variables](#almacenamiento-de-variables)
+  * [Ejemplo: Almacenamento de dos palabras](#ejemplo-almacenamiento-de-dos-palabras)
 * (TODO)
 * [Autores](#autores)
 * [Licencia](#licencia)
