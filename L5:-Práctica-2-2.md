@@ -32,8 +32,14 @@
 * Segmento de datos
 * Lectura de una palabra de memoria a registro
 * Almacenamiento de dos palabras
-* almacenamiento de variables: .word, .half, .byte
-* Reserva de espacio .space
+* Copia de una palabra a otra posición
+* Almacenamiento de medias palabras
+* Copia de medias palabras
+* Almacenamiento de bytes
+* Copia de bytes
+* Alineamiento de palabras
+* Reserva de espacio con .space
+* Soluciones al problema del alineamiento de palabras
 
 ## Segmento de datos
 
