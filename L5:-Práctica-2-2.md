@@ -22,6 +22,8 @@
 ## Guión para el profesor
 
 * Segmento de datos
+* Lectura de una palabra de memoria a registro
+* Almacenamiento de dos palabras
 * almacenamiento de variables: .word, .half, .byte
 * Reserva de espacio .space
 
