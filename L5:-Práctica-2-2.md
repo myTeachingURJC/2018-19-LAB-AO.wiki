@@ -199,7 +199,12 @@ var4:	.half 0xB00C
 
 **Ensamblamos** y **ejecutamos** el programam. El **segmento de datos** queda así tras su ejecución:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-06.png)
+
+En esta **animación** se muestra su **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-07.gif)
+
 
 (TODO)
 
