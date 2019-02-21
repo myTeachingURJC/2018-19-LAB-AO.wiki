@@ -209,7 +209,7 @@ En esta **animación** se muestra su **funcionamiento**:
 
 ### Almacenamiento de 8 bytes
 
-En este ejemplo se almacenas **8 varibles de un byte**. Los valores usados son: 0xCA, 0xFE, 0xBA, 0xCA, 0xFA, 0xCE, 0xB0, 0x0C. Para ello usamos la directiva .byte
+En este ejemplo se almacenas **8 varibles de un byte**. Los valores usados son: 0xCA, 0xFE, 0xBA, 0xCA, 0xFA, 0xCE, 0xB0, 0x0C. Para ello usamos la **directiva .byte**
 
 ```asm
 #-- Almacenamiento de 8 variables de tipo byte
