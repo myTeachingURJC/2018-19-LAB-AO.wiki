@@ -4,8 +4,10 @@
 
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 22-Febrero-2019
-* **Objetivos de la sesión**: (TODO)
-  
+* **Objetivos de la sesión**:
+  * Aprender más sobre el segmento de datos
+  * Aprender a leer variables de memoria, y escribiras otra vez en memoria
+  * Continuar con la práctica 2
 
 ## Contenido
 
