@@ -18,6 +18,7 @@
   * [Ejemplo: Almacenamento de dos palabras](#ejemplo-almacenamiento-de-dos-palabras)
   * [Ejemplo: Copia de un dato a otra posición de memoria](#ejemplo-copia-de-un-dato-a-otra-posici%C3%B3n)
   * [Almacenamiento de 4 medias palabras](#almacenamiento-de-4-medias-palabras)
+  * [Copia de una media palabra](#copia-de-una-media-palabra)
 * (TODO)
 * [Autores](#autores)
 * [Licencia](#licencia)
