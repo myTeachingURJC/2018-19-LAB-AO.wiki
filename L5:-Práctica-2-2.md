@@ -129,7 +129,7 @@ var2:   .word 0xFACEB00C
 
 La instrucción para llevar una palabra desde un registro a la memoria es **st** (store word). En este ejemplo primero leemos var1 y lo llevamos al registro t1, como ya sabemos hacer. Luego desde t1 lo guardamos otra vez en memoria, pero esta vez en la dirección de memoria indicada por **t0 + 4**
 
-Si nos fijamos en el **segmento de datos** antes y después de ejecutar el programa, vemos cómo efectivamente se copia 0xCAFEBACA sobre el valor anterior: 0xFACEB00C. Se muestra en esta animación:
+Si nos fijamos en el **segmento de datos** antes y después de ejecutar el programa, vemos cómo efectivamente se copia **0xCAFEBACA** sobre el valor anterior: **0xFACEB00C**. Se muestra en esta animación:
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-04.gif)
  
