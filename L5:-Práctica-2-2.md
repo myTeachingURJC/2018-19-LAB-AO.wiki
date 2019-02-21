@@ -65,7 +65,32 @@ Al ejecutarlo, podemos ver en la derecha, donde están los registros, cómo efec
 
 ## Almacenamiento de variables
 
+Los datos se almacenan en el segmento de datos, unas a continuación de otras
 
+### Ejemplo: Almacenamiento de dos palabras
+
+En este ejemplo se han situado **dos palabras** en la memoria. El programa principal no hace nada, simplemente devuelve el control al Sistema operativo
+
+```asm
+# -- Ejemplo de almacenamiento de dos palabras
+# -- en la memoria
+
+	.data
+var1:	.word 0xCAFEBACA
+var2:   .word 0xFACEB00C
+
+	.text
+	#-- El programa principal
+	#-- no hace nada
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+Ensamblamos el programa y echamos un vistazo al **segmento de datos**, que se encuentra en la ventana que pone **Data Segment**. Ahí vemos las dos palabras que hemos declarado: **0xCAFEBACA** y **0xFACEB00C**. Están almacenadas en las direcciones **0x10010000** y **0x10010004**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-03.png)
  
 (TODO)
 
