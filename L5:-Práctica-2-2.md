@@ -9,7 +9,7 @@
 
 ## Contenido
 
-* [Guión para el profesora](#gui%C3%B3n-para-el-profesor)
+* [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * (TODO)
 * [Autores](#autores)
 * [Licencia](#licencia)
