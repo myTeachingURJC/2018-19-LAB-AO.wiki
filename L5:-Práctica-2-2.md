@@ -95,6 +95,40 @@ var2:   .word 0xFACEB00C
 Ensamblamos el programa y echamos un vistazo al **segmento de datos**, que se encuentra en la ventana que pone **Data Segment**. Ahí vemos las dos palabras que hemos declarado: **0xCAFEBACA** y **0xFACEB00C**. Están almacenadas en las direcciones **0x10010000** y **0x10010004**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-03.png)
+
+### Ejemplo: Copia de un dato a otra posición
+
+Modificaremos el ejemplo anterior para **copiar** el valor de la variable **var1** y situarlo en la posición de var2 (machacando su valor)
+
+```asm
+#-- Ejemplo de copia de variables:
+#-- la variable var1 se escribe sobre var2
+
+	.data
+var1:	.word 0xCAFEBACA
+var2:   .word 0xFACEB00C
+
+	.text
+	
+	# -- En t0 ponemos la direccion de la variable 1
+	la t0, var1
+	
+	# -- Leemos la variable 1 en t1
+	lw t1, 0(t0)
+	
+	# -- Escribimos la variable 1 sobre variable 2
+	sw t1, 4(t0)
+	
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+La instrucción para llevar una palabra desde un registro a la memoria es **st** (store word). En este ejemplo primero leemos var1 y lo llevamos al registro t1, como ya sabemos hacer. Luego desde t1 lo guardamos otra vez en memoria, pero esta vez en la dirección de memoria indicada por **t0 + 4**
+
+Si nos fijamos en el **segmento de datos** antes y después de ejecutar el programa, vemos cómo efectivamente se copia 0xCAFEBACA sobre el valor anterior: 0xFACEB00C. Se muestra en esta animación:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L05/datos-04.gif)
  
 (TODO)
 
