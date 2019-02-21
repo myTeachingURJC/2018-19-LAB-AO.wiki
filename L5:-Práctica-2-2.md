@@ -12,6 +12,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Segmento de datos](#segmento-de-datos)
   * [Ejemplo: Lectura de un dato en memoria](#ejemplo-lectura-de-un-dato-en-memoria)
+* [Almacenamiento de variables](#almacenamiento-de-variables)
 * (TODO)
 * [Autores](#autores)
 * [Licencia](#licencia)
