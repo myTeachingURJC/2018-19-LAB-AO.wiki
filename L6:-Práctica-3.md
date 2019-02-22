@@ -506,7 +506,7 @@ En esta **animación** se muestra en **funcionamiento**:
 
 ### Ejercicio
 
-Haz un programa en ensamblador que pida al usuario que introduzca una cadena por teclado, que calcule su longitud y la imprima en la consola
+Haz un programa en ensamblador que pida al usuario que introduzca una **cadena por teclado**, que calcule su **longitud** y la **imprima** en la **consola**
 
 ## Actividades NO guiadas
 
