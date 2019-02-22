@@ -42,9 +42,8 @@
 * Instrucciones de salto condicional
 * beq: comparando si dos registros son iguales
 * bne: Comparando si dos registros son diferentes
-
-
-(TODO)
+* Imprimiendo números del 1 al 10
+* Leyendo una cadena desde la consola
 
 ## Saltos incondicionales
 
