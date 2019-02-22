@@ -66,6 +66,12 @@ De esta forma, al **ejecutar el programa**, observamos que los valores de **t0**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.png)
 
+En esta **animación** de la **ejecución paso a paso** del programa se ve más claramente **el salto** que hace el microprocesador
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.gif)
+
+### Instrucción b
+
 (TODO)
 
 ## Actividades NO guiadas
