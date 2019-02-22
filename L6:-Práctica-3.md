@@ -16,7 +16,7 @@
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)
   * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
   * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
-  * [Saltos condicionales](#salto-condicionales)
+  * [Saltos condicionales](#saltos-condicionales)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -181,7 +181,7 @@ jal x0, 0x0
 
 Esto hace que la siguiente instrucción a ejecutar sea la que **está en la dirección actual más 0**. Es decir, otra vez la que se acaba de ejecutar. Así hasta el infinito... o hasta que se quite la alimentación del microprocesador
 
-## Salto condicionales
+## Saltos condicionales
 
 (TODO)
 
