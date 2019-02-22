@@ -139,6 +139,18 @@ En la **tabla de simbolos podemos** ver la dirección asignada a la **etiqueta b
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
 
+Si observamos la **instrucción de salto** que se ha generado, es:
+
+```asm
+jal x0, 0xfffffffc
+```
+
+El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
+
+Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
+
 (TODO)
 
 
