@@ -21,7 +21,8 @@
 
 ## Guión para el profesor
 
-* Saltos incondicionales
+* Saltos incondicionales. Branch 
+* Salto hacia adelante
 (TODO)
 
 ## Saltos incondicionales
