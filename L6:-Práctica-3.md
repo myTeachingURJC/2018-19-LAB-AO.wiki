@@ -74,9 +74,18 @@ En esta **animación** de la **ejecución paso a paso** del programa se ve más 
 
 ### Instrucción b
 
-(TODO)
+La **instrucción b** es en realidad una **pseudoinstrucción**, que en el ejemplo 1 se traduce a la siguiente instrucción básica:
+
+```asm
+jal x0, 0x08
+```
+Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que la etiqueta **salta** contiene la dirección **0x00400020**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
+
+(TODO)
+
+
 
 ## Actividades NO guiadas
 
