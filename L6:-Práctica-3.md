@@ -15,6 +15,7 @@
   * [Instrucción b](#instrucci%C3%B3n-b)
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)
   * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
+  * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
