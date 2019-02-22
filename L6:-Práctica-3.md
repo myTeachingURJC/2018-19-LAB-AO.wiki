@@ -21,7 +21,7 @@
 * Saltos incondicionales
 (TODO)
 
-## Saltos incondicionales: instrucción b
+## Saltos incondicionales
 
 (TODO)
 
