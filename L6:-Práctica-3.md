@@ -170,7 +170,7 @@ inf:	b inf
 
 El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **segmento de código**. Por tanto, la **etiqueta inf** tiene ese mismo valor: **0x00400000**
 
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
 
 (TODO)
 
