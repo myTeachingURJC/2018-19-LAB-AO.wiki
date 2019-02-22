@@ -503,6 +503,10 @@ En esta **animación** se muestra en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-05.gif)
 
+### Ejercicio
+
+Haz un programa en ensamblador que pida al usuario que introduzca una cadena por teclado, que calcule su longitud y la imprima en la consola
+
 ## Actividades NO guiadas
 
 * **Guión práctica 3**: [practica3.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/guion/practica3.pdf)
