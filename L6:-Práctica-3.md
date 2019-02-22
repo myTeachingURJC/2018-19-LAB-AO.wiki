@@ -28,6 +28,7 @@
 * Instrucción b. Offset
 * Set de instrucciones comprimido
 * Salto hacia atrás
+* Salto con offset 0
 
 (TODO)
 
