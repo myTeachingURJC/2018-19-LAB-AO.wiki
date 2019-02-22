@@ -76,6 +76,8 @@ En esta **animación** de la **ejecución paso a paso** del programa se ve más 
 
 (TODO)
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
+
 ## Actividades NO guiadas
 
 * **Guión práctica 3**: 
