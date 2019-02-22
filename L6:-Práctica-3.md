@@ -96,6 +96,8 @@ Las instrucciones de salto realizan un **salto relativo**, en el que tienen un c
 
 La razón por la que el **offset** de los saltos se mide en **medias palabras** es debido al hecho de que el RISC-V permite la implementación de un **juego de instrucciones comprimido**, para poder implementar versiones del **RISC-V de 16 bits** (donde las instrucciones tiene 16 bits de anchura). Esto no lo veremos en la asigtura, pero se puede encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
 
+### Ejemplo 2: Salto hacia atrás
+
 (TODO)
 
 
