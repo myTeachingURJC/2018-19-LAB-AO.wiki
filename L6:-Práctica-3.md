@@ -462,7 +462,49 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ## Lectura de una cadena desde la consola
 
-(TODO)
+Para realizar los ejercicios de la parte NO guiada, es necesario utilizar la **llamada al sistema ReadString** para leer una cadena desde la consola. Sin embargo, en la versión actual del RARs: 1.1, la documentación de cómo usarla no está actualizada (y parece como si esta llamada al sistema no estuviese implementada, pero sí lo está)
+
+El error está reportado en [esta issue](https://github.com/TheThirdOne/rars/issues/11) y se ha enviado [este pull-request](https://github.com/TheThirdOne/rars/pulls) que lo soluciona, pero mientras lo aceptan se muestra en ejemplo cómo se usa
+
+Este **programa** pide al usuario **una cadena** (con ReadString) y luego la **imprime**, llamando a PrintString
+
+```asm
+# Ejemplo de lectura de una cadena desde la consola
+# NOTA: en la documentacion del RARs (F1) No aparece
+# como se usa. En este ejemplo se muestra cómo
+
+	.data
+cad1:	.space 1024
+
+	.text
+	
+	#-- En a0 se debe guardar la direccion de memoria
+	#-- donde almacenar la cadena
+	
+	la a0, cad1
+	
+	#-- En el registro a1 se coloca el valor maximo
+	#-- del buffer para almacenar la cadena
+	li a1, 1024
+	
+	#-- Pedir la cadena al usuario
+	li a7, 8
+	ecall
+	
+	#--Imprimir la cadena por la consola
+	li a7,4
+	ecall
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+En esta **animación** se muestra en **funcionamiento**:
+
+
+
+
 
 ## Actividades NO guiadas
 
