@@ -17,6 +17,7 @@
   * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
   * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
 * [Saltos condicionales](#saltos-condicionales)
+  * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-igules)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
