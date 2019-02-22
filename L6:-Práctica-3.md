@@ -260,16 +260,17 @@ La **lógica** que se está implementando en el programa es el equivalente al **
     print("DIFERENTES")
 ```
 
-Al ejecutarlo vemos que en la consola aparece la cadena IGUALES
+Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-01.png) 
 
+En esta **animación** se muestra el funcionamiento. Inicialmente cuando los dos registros son iguales. Lueg se cambia para que sean diferentes y se prueba
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-02.gif)
 
 (TODO)
 
 * beq, bne, bge, blt
-* Comparando dos registros
 * Comparando si dos registros son diferentes
 * Bucle: contando de 1 a 10
 * Contando caracteres: longitud de una cadena
