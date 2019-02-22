@@ -22,7 +22,7 @@
   * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
 * [Saltos condicionales](#saltos-condicionales)
   * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-iguales)
-  * [Ejemplo 4: Comparando si dos registros son diferentes](h#ejemplo-4-comparando-si-dos-registros-son-diferentes)
+  * [Ejemplo 4: Comparando si dos registros son diferentes](#ejemplo-4-comparando-si-dos-registros-son-diferentes)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -37,6 +37,10 @@
 * Set de instrucciones comprimido
 * Salto hacia atrás
 * Salto con offset 0
+* Instrucciones de salto condicional
+* beq: comparando si dos registros son iguales
+* bne: Comparando si dos registros son diferentes
+
 
 (TODO)
 
