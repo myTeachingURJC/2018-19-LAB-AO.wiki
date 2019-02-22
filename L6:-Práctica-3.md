@@ -14,6 +14,7 @@
   * [Ejemplo 1: Salto hacia adelante](#ejemplo-1-salto-hacia-adelante)
   * [Instrucción b](#instrucci%C3%B3n-b)
   * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)
+  * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
