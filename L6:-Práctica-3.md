@@ -251,16 +251,18 @@ beq t0, t1, iguales
 ```
 Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones que están a partir de la **etiqueta iguales**. En caso contrario, continúa ejecutando las que están a continuación del beq
 
-La lógica que se está implementando en el programa es el equivalente al **if** de los lenguajes de alto nivel:
+La **lógica** que se está implementando en el programa es el equivalente al **if** de los lenguajes de **alto nivel**:
 
-```
+```python
   if t0 == t1:
     print("IGUALES")
   else:
     print("DIFERENTES")
 ```
 
- 
+Al ejecutarlo vemos que en la consola aparece la cadena IGUALES
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-01.png) 
 
 
 
