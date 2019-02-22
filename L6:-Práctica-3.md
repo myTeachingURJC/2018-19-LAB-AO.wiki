@@ -185,6 +185,12 @@ Esto hace que la siguiente instrucción a ejecutar sea la que **está en la dire
 
 (TODO)
 
+* beq, bne, bge, blt
+* Comparando dos registros
+* Comparando si dos registros son diferentes
+* Bucle: contando de 1 a 10
+* Contando caracteres: longitud de una cadena
+
 
 
 ## Actividades NO guiadas
