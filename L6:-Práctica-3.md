@@ -459,6 +459,10 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-04.png)
 
+## Lectura de una cadena desde la consola
+
+(TODO)
+
 ## Actividades NO guiadas
 
 * **Guión práctica 3**: [practica3.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/guion/practica3.pdf)
