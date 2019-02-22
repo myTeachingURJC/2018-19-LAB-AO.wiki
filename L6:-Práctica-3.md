@@ -12,6 +12,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Saltos incondicionales](#saltos-incondicionales)
   * [Ejemplo 1: Salto hacia adelante](#ejemplo-1-salto-hacia-adelante)
+  * [Instrucción b](#instrucci%C3%B3n-b)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
