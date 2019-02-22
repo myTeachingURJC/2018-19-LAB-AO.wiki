@@ -103,6 +103,34 @@ La razón por la que el **offset** de los saltos se mide en **medias palabras** 
 
 ### Ejemplo 2: Salto hacia atrás
 
+En este ejemplo se realiza un **salto incondicional hacia atrás**. El programa principal inicializa los registro **t0** y **t1** con los valores **0** y **2** respectivamente. Incrementa t0 en uno, t1 en dos y salta dos instrucciones hacia atrás para repetir el proceso.  El ciclo se repite indefinidamente hasta que paramos el simulador o apagamos el microprocesador real. Se denomina **bucle infinito** (y es algo que se debe evitar. El control siempre hay quue devolvérselo al sistema operativo)
+
+```asm
+#-- Ejemplo de salto incondicional
+#-- hacia atras	
+	.text
+	
+	#-- Inicializar t0 a 0
+	li t0, 0
+	
+	#-- Inicializar t1 a 2
+	li t1, 2
+	
+bucle:
+	#-- Incrementar t0 en 1
+	addi t0, t0, 1
+	
+	#-- Incrementar t1 en 2 unidades
+	addi t1, t1, 2
+	
+	#-- Repetir el bucle (infinitas veces)
+	#-- Salto hacia atras
+	b bucle
+	
+	#-- Como es un bucle infinito
+	#-- El codigo que hay aqui nunca se ejecuta
+```
+
 (TODO)
 
 
