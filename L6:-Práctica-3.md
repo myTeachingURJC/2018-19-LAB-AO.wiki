@@ -194,6 +194,8 @@ Las instrucciones de **salto condicional** son: **beq**, **bne**, **bge** y **bl
 
 ### Ejemplo 3: Comprobar si dos registros son iguales
 
+En este ejemplo damos dos valores a los registros **t0** y **t1**. Utilizando la ***instrucción beq** los comparamos, y si se imprimen mensajes diferentes en la consola dependiendo de si son **iguales** o **no**. Cuando son iguales se imprime el mensaje "IGUALES", y en caso contrario "DIFERENTES"
+
 ```asm
 # Ejemplo de comparacion de dos registros
 # Si el valor dado los registros es el mismo,
@@ -240,8 +242,27 @@ print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
                 #-- Terminar
                 li a7, 10
                 ecall
-                
 ```
+
+La clave está en la **instrucción beq**:
+
+```asm
+beq t0, t1, iguales
+```
+Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones que están a partir de la **etiqueta iguales**. En caso contrario, continúa ejecutando las que están a continuación del beq
+
+La lógica que se está implementando en el programa es el equivalente al **if** de los lenguajes de alto nivel:
+
+```
+  if t0 == t1:
+    print("IGUALES")
+  else:
+    print("DIFERENTES")
+```
+
+ 
+
+
 
 (TODO)
 
