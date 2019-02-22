@@ -23,7 +23,7 @@
 * [Saltos condicionales](#saltos-condicionales)
   * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-iguales)
   * [Ejemplo 4: Comparando si dos registros son diferentes](#ejemplo-4-comparando-si-dos-registros-son-diferentes)
-* TODO
+* [Haciendo bucles](#haciendo-bucles)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
