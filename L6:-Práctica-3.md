@@ -350,6 +350,8 @@ Las instrucciones de **salto condicional** nos permite hacer **bucles** que term
 
 ### Ejemplo 5: Imprimiendo los números de 1 al 10
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-03.png)
+
 (TODO)
 
 * bge, blt
