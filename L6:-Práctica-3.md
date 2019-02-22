@@ -350,12 +350,67 @@ Las instrucciones de **salto condicional** nos permite hacer **bucles** que term
 
 ### Ejemplo 5: Imprimiendo los números de 1 al 10
 
+La **instrucción blt** realiza un **salto** si el primer registro es **estrictamente menor** que el segundo. Esto es muy útil para hacer, por ejemplo bucles que terminen cuando se alcanza un valor máximo
+
+Eso es justo lo que hace el ejemplo 5: se utiliza el **registro t0** para **contar** de **1** a **10**. Mientras que t0 sea **menor a 11**, se repite el bucle. En cuanto es 11, se termina
+
+```asm
+# Imprimir los numeros del 1 al 10
+# Ejemplo de creacion de un bucle
+
+#-- Comienzo del programa
+	.text
+
+	#-- Usamos el registro t0 para contar
+	li t0, 1
+	
+	#-- Usamos t1 para almacenar el valor tope
+	li t1, 11
+	
+bucle:
+	#-- Imprimir t0
+	mv a0, t0
+	li a7, 1
+	ecall  #-- PrintInt
+	
+	#-- Imprimir un espacio
+	#-- para separar los numeros
+	li a0, ' '
+	li a7, 11
+	ecall  #-- PrintChar
+	
+	#-- Incrementar el reg t0
+	addi t0, t0, 1
+	
+	#-- Mientras que t0 < 11, repetir bucle
+	blt t0, t1, bucle
+			 
+        #-- Terminar
+        li a7, 10
+        ecall
+```
+
+La **instrucción clave** es:
+
+```asm
+blt t0, t1, bucle
+```
+
+Mientras que **t0 < t1**, se **repite** el bucle. A t1 se le ha asignado el valor constante **11**. El código equivalente en un lenguaje de **alto nivel** sería el siguiente:
+
+```python
+while(t0 < 11):
+  print(t0)
+  t0 += 1
+```
+
+Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
+
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-03.png)
 
 (TODO)
 
 * bge, blt
-* Bucle: contando de 1 a 10
 * Contando caracteres: longitud de una cadena
 
 
