@@ -131,6 +131,10 @@ bucle:
 	#-- El codigo que hay aqui nunca se ejecuta
 ```
 
+En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continua ejecutando
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
+
 (TODO)
 
 
