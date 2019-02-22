@@ -410,17 +410,54 @@ Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la conso
 
 ### Ejemplo 6: Contando la longitud de una cadena
 
-Este programa calcula el **número de caracteres** que hay en una **cadena**. Cuando se usa la directiva **.asciz** para almacenar cadenas, se sitúa un **0** al final para indicar su terminación. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es 0. En ese case se la llegado al final, y se imprime su longitud
+Este programa calcula el **número de caracteres** que hay en una **cadena**. Cuando se usa la directiva **.asciz** para almacenar cadenas, se sitúa un **0** al final para indicar su terminación. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es 0. En ese caso se la llegado al **final**, y se imprime su longitud
 
 ```asm
+# Calcular la longitud de una cadena
+	.data
+cad1:	.asciz "Cadena de prueba"
+
+#-- Comienzo del programa
+	.text
+
+	#-- Usamos el registro t0 para contener la direccion
+	#-- del caracter actual
+	la t0, cad1
+	
+	#-- Usamos el registro t1 como contador de caracteres
+	li t1, 0
+
+bucle:	
+	#-- Leer el caracter actual (apuntado por t0)
+	lb t2, 0(t0)
+	
+	#-- Es 0? Si: terminar. Hemos llegado al final
+	beq t2, zero, fin
+
+	#-- No se ha llegado al final
+	#-- Apuntar al siguiente caracter: t0 = t0 + 1
+	addi t0, t0, 1
+	
+	#-- Incrementar el contador de caracteres
+	#-- t1 = t1 + 1
+	addi t1, t1, 1
+	
+	#-- Repetir el bucle
+	b bucle		
+	
+fin:	#-- Imprimir la longitud de la cadena
+	mv a0, t1
+	li a7, 1
+	ecall  #-- PrintInt
+			 
+        #-- Terminar
+        li a7, 10
+        ecall           
 ```
 
-(TODO)
+Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la cadena usada de ejemplo
 
-* bge
-* Contando caracteres: longitud de una cadena
-
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-04.png)
 
 ## Actividades NO guiadas
 
