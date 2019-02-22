@@ -408,9 +408,16 @@ Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la conso
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-03.png)
 
+### Ejemplo 6: Contando la longitud de una cadena
+
+Este programa calcula el **número de caracteres** que hay en una **cadena**. Cuando se usa la directiva **.asciz** para almacenar cadenas, se sitúa un **0** al final para indicar su terminación. El programa usa un puntero, **t0**, para acceder a todos los elementos de la cadena hasta que alguno de ellos es 0. En ese case se la llegado al final, y se imprime su longitud
+
+```asm
+```
+
 (TODO)
 
-* bge, blt
+* bge
 * Contando caracteres: longitud de una cadena
 
 
