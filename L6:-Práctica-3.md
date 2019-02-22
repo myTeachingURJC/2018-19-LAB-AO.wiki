@@ -502,9 +502,7 @@ cad1:	.space 1024
 
 En esta **animación** se muestra en **funcionamiento**:
 
-
-
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-05.gif)
 
 ## Actividades NO guiadas
 
