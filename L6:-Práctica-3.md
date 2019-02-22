@@ -155,6 +155,23 @@ Como el offset se especifica en **medias palabras**, se está realizando un **sa
 
 ### Salto con offset 0: Bucle infinito de una instrucción
 
+Este es un ejemplo de una **instrucción que salta a sí misma**, y por tanto se entra en un bucle infinito que no hace nada
+
+```asm
+#-- Ejemplo de salto incondicional
+#-- a la propia instrucción: offset 0
+	.text
+	
+	#-- Salto a la propia instruccion
+	#-- Esto es un bucle infinito, que
+	#-- no hace nada
+inf:	b inf
+```
+
+El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **segmento de código**. Por tanto, la **etiqueta inf** tiene ese mismo valor: **0x00400000**
+
+
+
 (TODO)
 
 
