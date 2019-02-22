@@ -25,6 +25,10 @@
 
 * Saltos incondicionales. Branch 
 * Salto hacia adelante
+* Instrucción b. Offset
+* Set de instrucciones comprimido
+* Salto hacia atrás
+
 (TODO)
 
 ## Saltos incondicionales
