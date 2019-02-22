@@ -461,7 +461,7 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 ## Actividades NO guiadas
 
-* **Guión práctica 3**: 
+* **Guión práctica 3**: [practica3.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/guion/practica3.pdf)
 
 # Autores
 
