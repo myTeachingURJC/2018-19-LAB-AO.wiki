@@ -275,10 +275,77 @@ En esta **animación** se muestra el funcionamiento. Inicialmente cuando los dos
 
 ### Ejemplo 4: Comparando si dos registros son diferentes
 
+La **instrucción bne** realiza un **salto** si los **dos registros** indicados son **diferentes**. Es la instrucción dual de beq (hace justo lo contrario)
+
+Este programa es el mismo que el ejemplo 3, pero usando **bne** en lugar de **beq**:
+
+```asm
+# Ejemplo de comparacion de dos registros, usando bne
+# Si el valor dado los registros es el mismo,
+# el programa imprimirá la cadena: "IGALES"
+# de lo contrario imprimirá "DISTINTOS"
+
+
+#-- En el segmento de datos guardamos las
+#-- cadenas a imprimir
+	         .data
+msg_iguales:     .asciz "IGUALES"
+msg_diferentes:  .asciz "DIFERENTES"
+
+#-- Comienzo del programa
+		 .text
+		 
+		 #-- Dar dos valores cualesquiera a los registros t0 y t1
+		 #-- Según si son iguales o no, el programa hará una
+		 #-- cosa u otra. Probaremos poniendo valores iguales primero
+		 li t0, 20
+		 li t1, 25
+		 
+		 #-- Realizar la comparacion
+		 #  ¿t0 != t1?. Si es asi saltar a la etiqueta no_iguales
+		 bne t0, t1, no_iguales    
+		 
+		 #-- Si son iguales el microprocesador continua
+		 #-- ejecutando instrucciones por aqui
+		 
+		 #-- Imprimimos el mensaje de que son iguales 
+		 la a0, msg_iguales
+		 b print
+		 
+no_iguales:	#-- Este codigo se ejecuta si los registros son diferentes
+		#-- Imprimimos la cadena
+		
+		la a0, msg_diferentes
+		
+print:		#-- Imprimir el mensaje. En a0 se encuentra la direccion de
+                #-- la cadena a imprimir
+                li a7, 4
+                ecall 
+                
+                #-- Terminar
+                li a7, 10
+                ecall      
+```
+
+La **instrucción clave** es:
+
+```asm
+bne t0,t1, no_iguales
+```
+Si los registros **t0** y **t1** son diferentes, salta a ejecutar el código situado a partir de la **etiqueta no_iguales**. En caso contrario continúa ejecutando las instrucciones que están a **continuación de bne**
+
+Si lo expresamos en **lógica** de un **lenguaje de alto nivel**, este programa hace lo siguiente:
+
+```python
+if t0 != t1:
+  print("DIFERENTES")
+else:
+  print("IGUALES")
+```
+
 (TODO)
 
-* beq, bne, bge, blt
-* Comparando si dos registros son diferentes
+* bge, blt
 * Bucle: contando de 1 a 10
 * Contando caracteres: longitud de una cadena
 
