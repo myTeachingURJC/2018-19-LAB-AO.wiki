@@ -268,6 +268,8 @@ En esta **animación** se muestra el funcionamiento. Inicialmente cuando los dos
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/beq-02.gif)
 
+### Ejemplo 4: Comparando si dos registros son diferentes
+
 (TODO)
 
 * beq, bne, bge, blt
