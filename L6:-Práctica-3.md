@@ -62,7 +62,7 @@ salta:
 
 Observamos que hay **dos instrucciones** que dan los valores **0x0000** y **0xFFFF** a los registros **t0** y **t1**, que **NUNCA** se ejecutan. El procesador ha pasado por "encima de ellas" (decimos que las ha saltado) para continuar ejecutando las que están a partir de la etiqueta salta
 
-De esta forma, al **ejecutar el programa**, observamos que los valores de t0 y t1 son los que se han establecido al comienzo: **0xCAFE** y **0xBACA**
+De esta forma, al **ejecutar el programa**, observamos que los valores de **t0** y **t1** son los que se han establecido al comienzo: **0xCAFE** y **0xBACA**
 
 (TODO)
 
