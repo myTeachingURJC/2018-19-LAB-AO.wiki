@@ -172,6 +172,16 @@ El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **se
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
 
+La instrucción de salto generada tiene **offset 0**:
+
+```asm
+jal x0, 0x0
+```
+
+Esto hace que la siguiente instrucción a ejecutar sea la que **está en la dirección actual más 0**. Es decir, otra vez la que se acaba de ejecutar. Así hasta el infinito... o hasta que se quite la alimentación del microprocesador
+
+## Salto condicionales
+
 (TODO)
 
 
