@@ -135,6 +135,10 @@ En esta **animación** se muestra el programa en funcionamiento. El micro ejecut
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
 
+En la **tabla de simbolos podemos** ver la dirección asignada a la **etiqueta bucle**: 0x00400008
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
+
 (TODO)
 
 
