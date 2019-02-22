@@ -151,6 +151,8 @@ El offset se interpreta como un **número con signo**. Como el salto es **hacia 
 
 Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
 
+### Salto con offset 0: Bucle infinito de una instrucción
+
 (TODO)
 
 
