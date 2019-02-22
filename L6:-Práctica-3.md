@@ -343,6 +343,12 @@ else:
   print("IGUALES")
 ```
 
+## Haciendo bucles
+
+Las instrucciones de **salto condicional** nos permite hacer **bucles** que terminen cuando se **cumpla una condición de salida**
+
+### Ejemplo 5: Imprimiendo los números de 1 al 10
+
 (TODO)
 
 * bge, blt
