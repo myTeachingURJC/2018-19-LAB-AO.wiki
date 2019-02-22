@@ -17,7 +17,7 @@
   * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
   * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
 * [Saltos condicionales](#saltos-condicionales)
-  * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-igules)
+  * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-iguales)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -188,7 +188,7 @@ Las instrucciones de **salto condicional** permiten al procesador **tomar decisi
 
 Las instrucciones de salto condicional son: **beq**, **bne**, **bge** y **blt**. Realizan las operaciones de **comparación de igualdad** (=), de **desigualdad** (!=), **mayor o igual** (>=) ó **menor que** (<) 
 
-### Ejemplo 3: Comprobar si dos registros son igules
+### Ejemplo 3: Comprobar si dos registros son iguales
 
 (TODO)
 
