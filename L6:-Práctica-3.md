@@ -25,6 +25,7 @@
   * [Ejemplo 4: Comparando si dos registros son diferentes](#ejemplo-4-comparando-si-dos-registros-son-diferentes)
 * [Haciendo bucles](#haciendo-bucles)
   * [Ejemplo 5: Imprimiendo los números del 1 al 10](#ejemplo-5-imprimiendo-los-n%C3%BAmeros-de-1-al-10)
+* [Lectura de una cadena desde la consola](#lectura-de-una-cadena-desde-la-consola)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
