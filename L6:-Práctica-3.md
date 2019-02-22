@@ -6,9 +6,9 @@
 * **Fecha**: Viernes, 1-Marzo-2019
 * **Objetivos de la sesión**:
   * Aprender cómo funcionan las instrucciones de salto incondicionales
-  * Aprender cómo funncional las instrucciones de salto condicional
+  * Aprender cómo funncionan las instrucciones de salto condicional
   * Hacer comparaciones y tomar deciciones
-  * Realzar bucles que terminan en algún momento
+  * Realizar bucles con condición de salida
   * Recorrer cadenas para leerlas y manipularlas
 
 ## Contenido
