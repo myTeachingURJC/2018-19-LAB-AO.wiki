@@ -18,7 +18,12 @@
 
 ## Guión para el profesor
 
-* TODO
+* Saltos incondicionales
+(TODO)
+
+## Saltos incondicionales: instrucción b
+
+(TODO)
 
 ## Actividades NO guiadas
 
