@@ -83,6 +83,12 @@ Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que l
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
 
+El **funcionamiento** de la instrucción b se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-03.png)
+
+El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
+
 (TODO)
 
 
