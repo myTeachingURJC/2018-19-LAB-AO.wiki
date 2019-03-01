@@ -464,7 +464,7 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 Para realizar los ejercicios de la parte NO guiada, es necesario utilizar la **llamada al sistema ReadString** para leer una cadena desde la consola. Sin embargo, en la versión actual del RARs: 1.1, la documentación de cómo usarla no está actualizada (y parece como si esta llamada al sistema no estuviese implementada, pero sí lo está)
 
-El error está reportado en [esta issue](https://github.com/TheThirdOne/rars/issues/11) y se ha enviado [este pull-request](https://github.com/TheThirdOne/rars/pulls) que lo soluciona, pero mientras lo aceptan se muestra en ejemplo cómo se usa
+El error está reportado en [esta issue](https://github.com/TheThirdOne/rars/issues/11) y se ha enviado [este pull-request](https://github.com/TheThirdOne/rars/pulls) que lo soluciona, pero mientras lo aceptan se muestra en ejemplo cómo se usa (Mientras tanto, el que quiera puede usar esta **versión del RARs corregida**: [rars_1.1_urjc-fix.jar](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/download/rars_1.1_urjc-fix.jar))
 
 Este **programa** pide al usuario **una cadena** (con ReadString) y luego la **imprime**, llamando a PrintString
 
