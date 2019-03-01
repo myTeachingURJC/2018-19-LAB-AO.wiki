@@ -466,6 +466,8 @@ Para realizar los ejercicios de la parte NO guiada, es necesario utilizar la **l
 
 El error está reportado en [esta issue](https://github.com/TheThirdOne/rars/issues/11) y se ha enviado [este pull-request](https://github.com/TheThirdOne/rars/pulls) que lo soluciona, pero mientras lo aceptan se muestra en ejemplo cómo se usa (Mientras tanto, el que quiera puede usar esta **versión del RARs corregida**: [rars_1.1_urjc-fix.jar](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/download/rars_1.1_urjc-fix.jar))
 
+**NOTA**: Gracias a que el RARs es un simulador **LIBRE**, sus **fuentes están disponibles**. Y eso nos permite poder solucionar los problemas que encontremos, y enviar las soluciones a los autores originales
+
 Este **programa** pide al usuario **una cadena** (con ReadString) y luego la **imprime**, llamando a PrintString
 
 ```asm
