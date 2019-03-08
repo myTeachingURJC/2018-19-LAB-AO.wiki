@@ -154,6 +154,10 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 
 * **Leemos** los **caracteres** apuntados por ambos punteros. Si son **diferentes**, la palabra **NO es un palíndromo**, por lo que terminamos. Pero si son **iguales**, hay que **actualizar los punteros** para apuntar a los siguientes caracteres. El puntero izquierdo lo **incrementamos**, y el derecho lo **decrementamos**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-03.png)
+
+* **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
+
 TODO
 
 ```asm
