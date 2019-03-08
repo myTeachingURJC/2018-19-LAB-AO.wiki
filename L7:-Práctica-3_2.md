@@ -26,6 +26,8 @@
 
 ## Caracteres alfanuméricos: Tabla ASCII
 
+Los procesadores son **sistemas digitales**. Esto significa que funcionan con **números**. Son capaces de **almacenar**, **transportar** y **transformar números**. Estos números representan **instrucciones** o **datos**. Los números usados como datos pueden a su vez representar una **imagen**, un **vídeo**, un **sonido**...
+
 TODO
 
 ## Jugando con palíndromos
