@@ -103,6 +103,8 @@ Los códigos ASCII asociados los caracteres '0' al '9' se muestran en esta tabla
 |    8     |  56          |  0x38              |
 |    9     |  57          |  0x39              |
 
+### Conversión entre un carácter decimal ASCII y su número
+
 TODO
 
 ## Jugando con palíndromos
