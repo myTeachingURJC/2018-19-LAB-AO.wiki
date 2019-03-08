@@ -12,19 +12,7 @@
 ## Contenido
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
-* [Saltos incondicionales](#saltos-incondicionales)
-  * [Ejemplo 1: Salto hacia adelante](#ejemplo-1-salto-hacia-adelante)
-  * [Instrucción b](#instrucci%C3%B3n-b)
-  * [Juego de instrucciones comprimido](#juego-de-instrucciones-comprimido)
-  * [Ejemplo 2: Salto hacia atrás](#ejemplo-2-salto-hacia-atr%C3%A1s)
-  * [Salto con offset 0: Bucle infinito de una instrucción](#salto-con-offset-0-bucle-infinito-de-una-instrucci%C3%B3n)
-* [Saltos condicionales](#saltos-condicionales)
-  * [Ejemplo 3: Comprobar si dos registros son iguales](#ejemplo-3-comprobar-si-dos-registros-son-iguales)
-  * [Ejemplo 4: Comparando si dos registros son diferentes](#ejemplo-4-comparando-si-dos-registros-son-diferentes)
-* [Haciendo bucles](#haciendo-bucles)
-  * [Ejemplo 5: Imprimiendo los números del 1 al 10](#ejemplo-5-imprimiendo-los-n%C3%BAmeros-de-1-al-10)
-* [Lectura de una cadena desde la consola](#lectura-de-una-cadena-desde-la-consola)
-  * [Ejercicio](#ejercicio)
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
