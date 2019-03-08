@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/portada/Portada.png)
 
-# Sesión Laboratorio 6: Práctica 3-1
+# Sesión Laboratorio 7: Práctica 3-2
 
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 8-Marzo-2019
