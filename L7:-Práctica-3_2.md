@@ -137,6 +137,15 @@ En este programa en ensamblador se muestra un **ejemplo** de conversión del car
 
 ## Jugando con palíndromos
 
+Un [palíndromo](https://es.wikipedia.org/wiki/Pal%C3%ADndromo) es una palabra que se lee igual al derecho que al revés. Por ejemplo, **rotor** es un palíndromo
+
+Para **practicar** los bucles y el manejo de cadenas de caracteres, vamos a hacer un programa que **pida al usuario** una cadena y que detecte si es un **palíndromo** o no
+
+Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el algoritmo) y luego se implementa. El **algoritmo** que usaremos se explica a continuación
+
+* Una vez que el usuario **ha introducido la cadena**, quedará **almacenada en memoria** y tendremo un **registro** que contendrá la dirección donde se encuentra el **primer carácter** de esta cadena. Este registro es lo que llamamo un **puntero**
+
+
 TODO
 
 ```asm
