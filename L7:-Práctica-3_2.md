@@ -79,8 +79,9 @@ final_cadena:
 	#-- Que comiencen los juegos del palindromo!
 
 bucle:		
-	#-- Condicion de salida: si el puntero derecho (t1) es menor que el izquierdo (t0)
-	#-- Terminamos: es un palindromo
+	#-- Condicion de salida: si el puntero derecho (t1) 
+        #   es menor que el izquierdo (t0):Terminamos: 
+        #   es un palindromo
 	blt t1, t0, es_palindromo
 	
 	#-- Leer caracteres izquierdo (t2) y derecho (t3)
