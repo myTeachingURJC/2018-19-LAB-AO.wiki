@@ -15,6 +15,8 @@
 
 ### Práctica 3: Bucles. Saltos Condicionales
 [L6: Práctica 3-1](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3)  
+[L7: Práctica 3-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2)  
+
 
 ## Material de apoyo
 
