@@ -158,7 +158,9 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 
 * **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
 
-TODO
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-04.png)
+
+Este es el **código**
 
 ```asm
 #-- Determinar si una cadena es un palindromo o no
