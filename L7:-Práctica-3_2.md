@@ -106,6 +106,15 @@ Los códigos ASCII asociados los caracteres '0' al '9' se muestran en esta tabla
 
 ### Conversión entre un carácter decimal ASCII y su número
 
+Para convertir un **carácter ASCII numérico** en el número que representa sólo hay que restar el valor **0x30**, que se corresponde con el carácter ASCII '0'. Así, si queremos convertir el **carácter '1'** en el **número 1**, hay que hacer esta operación:  **'1' - '0'**, que representa la resta de sus códigos ascii: **49 - 48 = 1**
+
+En este programa en ensamblador se muestra un **ejemplo** de conversión del carácter '2' al número 2. El carácter '2' se introduce en el registro **t0** y en el regitros **t2** se deja el resultado de la conversión:
+
+```asm
+```
+
+
+
 TODO
 
 ## Jugando con palíndromos
