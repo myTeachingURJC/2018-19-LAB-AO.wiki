@@ -13,6 +13,8 @@
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Caracteres alfanuméricos: tabla ASCII](#caracteres-alfanum%C3%A9ricos-tabla-ascii)
+* TODO
+* [Jugando con palíndromos](#jugando-con-pal%C3%ADndromos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
