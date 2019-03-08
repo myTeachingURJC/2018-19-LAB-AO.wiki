@@ -17,7 +17,6 @@
   * [Conversión carácter - código ASCII en python](#conversi%C3%B3n-car%C3%A1cter---c%C3%B3digo-ascii-en-python)
   * [Códigos ascii de los dígitos decimales](#c%C3%B3digos-ascii-de-los-d%C3%ADgitos-decimales)
   * [Conversión entre un carácter decimal ascii y su número](#conversi%C3%B3n-entre-un-car%C3%A1cter-decimal-ascii-y-su-n%C3%BAmero)
-* TODO
 * [Jugando con palíndromos](#jugando-con-pal%C3%ADndromos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
