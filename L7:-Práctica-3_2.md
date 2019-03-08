@@ -12,7 +12,7 @@
 ## Contenido
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
-* TODO
+* [Caracteres alfanuméricos: tabla ASCII](#caracteres-alfanum%C3%A9ricos-tabla-ascii)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
