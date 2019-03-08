@@ -13,6 +13,7 @@
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Caracteres alfanuméricos: tabla ASCII](#caracteres-alfanum%C3%A9ricos-tabla-ascii)
+  * [Ejemplo 1: Codificación en ascii](#ejemplo-1-codificaci%C3%B3n-en-ascii)
 * TODO
 * [Jugando con palíndromos](#jugando-con-pal%C3%ADndromos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
