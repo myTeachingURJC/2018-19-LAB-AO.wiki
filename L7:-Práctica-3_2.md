@@ -150,6 +150,10 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 
 * Utilizaremos **dos punteros**, uno que apunte al **carácter izquierdo** y otro al **derecho**. Para obtener el puntero derecho, copiamos el puntero inicial y lo incrementamos hasta llegar al '\0' (detectar el final de la cadena) y luego retrocedemos 2 caracteres, para apuntar al carácter de la derecha
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-02.png)
+
+* **Leemos** los **caracteres** apuntados por ambos punteros. Si son **diferentes**, la palabra **NO es un palíndromo**, por lo que terminamos. Pero si son **iguales**, hay que **actualizar los punteros** para apuntar a los siguientes caracteres. El puntero izquierdo lo **incrementamos**, y el derecho lo **decrementamos**
+
 TODO
 
 ```asm
