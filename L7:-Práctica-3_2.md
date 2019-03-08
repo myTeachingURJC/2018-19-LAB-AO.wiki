@@ -15,6 +15,7 @@
 * [Caracteres alfanuméricos: tabla ASCII](#caracteres-alfanum%C3%A9ricos-tabla-ascii)
   * [Ejemplo 1: Codificación en ascii](#ejemplo-1-codificaci%C3%B3n-en-ascii)
   * [Conversión carácter - código ASCII en python](#conversi%C3%B3n-car%C3%A1cter---c%C3%B3digo-ascii-en-python)
+  * [Códigos ascii de los dígitos decimales](#c%C3%B3digos-ascii-de-los-d%C3%ADgitos-decimales)
 * TODO
 * [Jugando con palíndromos](#jugando-con-pal%C3%ADndromos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
