@@ -34,11 +34,48 @@ Los caracteres son **letras** (a,b,c...), **dígitos** (0,1,2...) o **signos de 
 
 Así, por ejemplo, el código ASCII correspondiente a la **letra 'G'** es el **71** (0x47), y para la **letra 'g'** el **103** (0x67)
 
-Cuando escribimos un caracter con sus comillas: 'g', en realidad nos estamos refiriendo a su código ASCII. En este caso sería el número 71
+Cuando escribimos un caracter con sus **comillas**: 'g', en realidad nos estamos refiriendo a su **código ASCII**. En este caso sería el número 71
 
 ### Ejemplo 1: Codificación en ASCII
 
+Desde nuestros programas en ensamblador podemos **referirnos** al código ASCII de cualquier carácter colocando las **comillas simples**. En este ejemplo cargamos en los registros **t0** y **t1** los valores ASCII correspondientes a los caracteres **'g'** y **'G'**
 
+```asm
+#-- Ejemplo de codificacion en ascii
+#-- Usando las comillas simples nos
+#-- referimos al código ASCII de un carácter
+
+	.text
+	
+	#-- Que valores se cargan en t0 y t1?
+	li t0, 'G'  
+	li t1, 'g'
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+* **Ejecutar** el programa anterior, y observar los **valores** que se cargan en t0 y t1. **Comprobar** en una tabla ASCII que efectivamente se corresponden con los caracteres G y g
+
+### Conversión carácter - código ASCII en python
+
+El **intérprete de python** se pueden usar para obtener los códigos ASCII de un carácter, o lo contrarios: el carácter que se corresponde con un código ASCII. Simplemente abrimos el intérprete de python desde un terminal y ejecutamos las siguientes órdenes:
+
+* **ord('g')** : Obtener el código ASCII del carácter g
+* **chr(103)** : Obtener el carácter cuyo código ascii es 103
+
+```python
+$ python3
+Python 3.6.7 (default, Oct 22 2018, 11:32:17) 
+[GCC 8.2.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> ord('g')
+103
+>>> chr(103)
+'g'
+>>> 
+```
 
 TODO
 
