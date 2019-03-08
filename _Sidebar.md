@@ -17,6 +17,9 @@
 [L6: Práctica 3-1](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3)  
 [L7: Práctica 3-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L7:-Pr%C3%A1ctica-3_2)  
 
+### Práctica 4: LLamada a subrutina
+
+### Práctica 5: Reserva dinámica de memoria
 
 ## Material de apoyo
 
