@@ -115,7 +115,7 @@ Al comenzar el programa principal **llamamos a la subrutina** con la instrucció
 jal print_ok
 ```
 
-El micro realiza un salto a la etiqueta **print_ok**, y ejecuta todo el código hasta que llega a la instrucción **ret**
+El micro realiza un salto a la etiqueta **print_ok**, y ejecuta **todo el código de la subrutina** hasta que llega a la instrucción **ret**
 
 ```asm
 #-- Retorno de la subrutina
@@ -124,6 +124,14 @@ ret
 
  y devuelve el control al **programa principal**. A continuación se vuelve a invocar a la subrutina, una segunda vez y ocurre lo mismo. Por último se devuelve el control al sistema operativo invocando el **servicio de exit** (código 10)
 
+(TODO)
+
+* Pantallazo del resultado
+* Animación de la simulación
+* Ejercicio: Realizar varias llamadas a print_ok
+
+* Paso de parámetros
+* Retorno de parametros
 
 * Convertir a funciones los programas de la práctica anterior
 * TODO: Acceso al display de 7 segmentos simulado
