@@ -21,6 +21,10 @@
 
 ## Guión para el profesor
 
+* Explicar el concepto de subrutina
+* Organizar y estructurar
+* Llamada y retorno. ¡Retorno al punto desde el que se llamó!
+* Programa principal y subrutinas
 * TODO
 
 ## Introducción
