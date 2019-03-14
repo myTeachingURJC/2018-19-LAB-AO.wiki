@@ -124,6 +124,12 @@ ret
 
  y devuelve el control al **programa principal**. A continuación se vuelve a invocar a la subrutina, una segunda vez y ocurre lo mismo. Por último se devuelve el control al sistema operativo invocando el **servicio de exit** (código 10)
 
+Al **ejecutar** el programa veremos los dos mensajes de OK en la **consola**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-01.png)
+
+En esta **animación** se muestra la simulación paso a paso
+
 (TODO)
 
 * Pantallazo del resultado
