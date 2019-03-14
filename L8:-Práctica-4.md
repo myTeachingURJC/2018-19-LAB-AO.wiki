@@ -11,6 +11,7 @@
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introducción](#introducci%C3%B3n)
+* [Subrutinas y programa principal](#subrutinas-y-programa-principal)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
