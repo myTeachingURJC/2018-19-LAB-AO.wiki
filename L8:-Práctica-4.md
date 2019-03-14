@@ -43,10 +43,80 @@ En (1) se hace una **llamada a la subrutina**. El microprocesador **salta** a es
 
 Finalmente el programa principal **termina** y le pasa el control al **sistema operativo**(9)
 
+Este concepto de subrutina, en realidad ya lo conocemos. Las **llamadas al sistema**, que aprendimos en la [práctica 2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L4:-Pr%C3%A1ctica-2) son una especie de **subrutinas del sistema operativo**. Al invocar uno de sus servicios, se ejecuta y devuelve el control al punto desde el que se llamó (instrucción siguiente a ecall)
+
 ## Las instrucciones jal/ret
 
-* Ejemplo basico de jal - ret
-* Paso de parámetros
+Para llamar a una subrutina usamos la **instrucción jal**, y para **retornar** de ella, la **pseudoinstrucción ret**. Vamos a hacer nuestro primer ejemplo para entender los conceptos
+
+Partimos de un **ejemplo** que ya conocemos: un programa que **imprime** una mensaje en la **consola**
+
+
+```asm
+-- Programa de pruebas
+#-- Imprime OK en la consola y termina
+
+	.data
+msg:	.asciz "OK!\n"
+
+	.text
+
+	#-- Imprimir mensaje
+	la a0, msg
+	li a7,4
+	ecall
+
+	#--- Terminar
+	li a7, 10
+	ecall
+```
+
+**Escribir** el programa en el simulador y **ejecutarlo**
+
+### Ejemplo 1: Mi primera subrutina
+
+Este mini-programa vamos a **dividirlo** en dos: el programa principal y la **subrutina**, que la denominaremos **print_ok**
+
+```asm
+#-- Mi primera subrutina
+#-- Imprimir dos veces en la consola el 
+#-- mensaje OK
+
+	.data
+msg:	.asciz "OK!\n"
+
+	.text
+
+#----- Programa principal
+
+	#-- Imprimir mensaje
+	jal print_ok
+	
+	#-- Imprimir el mensaje otra vez
+	jal print_ok
+
+	#--- Terminar
+	li a7, 10
+	ecall
+	
+#-- Subruina para imprimir el mensaje de OK	
+print_ok:  la a0, msg
+	   li a7, 4
+	   ecall
+	   
+           #-- Retorno de la subrutina
+	   ret
+```
+
+Al comenzar el programa principal llamamos a la subrutina con la instrucción:
+
+```asm
+jal print_ok
+```
+
+
+
+
 * Convertir a funciones los programas de la práctica anterior
 * TODO: Acceso al display de 7 segmentos simulado
 
