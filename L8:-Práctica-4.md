@@ -122,7 +122,7 @@ El micro realiza un salto a la etiqueta **print_ok**, y ejecuta todo el código 
 ret
 ```
 
- y devuelve el control al **programa principal**. A continuación se vuelve a invocar a la subrutina, una segunda vez y ocurre lo mismo. Por último se devuelve el control al sistema operativo invocando el servicio de exit (código 10)
+ y devuelve el control al **programa principal**. A continuación se vuelve a invocar a la subrutina, una segunda vez y ocurre lo mismo. Por último se devuelve el control al sistema operativo invocando el **servicio de exit** (código 10)
 
 
 * Convertir a funciones los programas de la práctica anterior
