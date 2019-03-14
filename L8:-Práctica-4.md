@@ -128,13 +128,17 @@ Al **ejecutar** el programa veremos los dos mensajes de OK en la **consola**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-01.png)
 
-En esta **animación** se muestra la simulación paso a paso
+En esta **animación** se muestra la **simulación** paso a paso, y se pueden apreciar los **saltos hacia adelante** (llamadas a subrutina) y los **saltos hacia atrás** (retorno de subrutina)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-02.gif)
+
+### Ejercicio 1
+
+Modifica el programa para que se realicen **5 llamadas** a la **subrutina print_ok**, y que el mensaje se imprima 5 veces (NO uses bucles). **Simula** el programa y observa los saltos hacia a atrás que realiza el microprocesador al **retornar** de la subrutina. ¿Cómo sabe el microprocesador a dónde tiene que saltar cada vez?
+
+### TODO
 
 (TODO)
-
-* Pantallazo del resultado
-* Animación de la simulación
-* Ejercicio: Realizar varias llamadas a print_ok
 
 * Paso de parámetros
 * Retorno de parametros
