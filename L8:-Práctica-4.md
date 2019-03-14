@@ -20,6 +20,17 @@
 
 * TODO
 
+## Introducción
+
+Ya sabemos realizar saltos (condicionales o no) para lograr que el micropocesador ejecute instrucciones situadas en otras posiciones de memoria. En esta sesión aprenderemos a hacer **subrutinas**, que son trozos de código que realizan una **función específica**, y que al terminar **devuelven el control** a punto siguiente en el que **fueron invocadas**. Esto es importantísimo, porque nos permite **reutilizar** código fácilmente, y **organizar** nuestros programas. Para resolver un problema complejo, **dividimos** el código en trozos más pequeños: **las subrutinas**
+
+## Las instrucciones jal/ret
+
+* Ejemplo basico de jal - ret
+* Paso de parámetros
+* Convertir a funciones los programas de la práctica anterior
+* TODO: Acceso al display de 7 segmentos simulado
+
 
 ## Actividades NO guiadas
 
