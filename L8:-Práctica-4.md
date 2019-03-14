@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
+* [Introducción](#introducci%C3%B3n)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
