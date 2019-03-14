@@ -136,7 +136,7 @@ En esta **animación** se muestra la **simulación** paso a paso, y se pueden ap
 
 Modifica el programa para que se realicen **5 llamadas** a la **subrutina print_ok**, y que el mensaje se imprima 5 veces (NO uses bucles). **Simula** el programa y observa los saltos hacia a atrás que realiza el microprocesador al **retornar** de la subrutina. ¿Cómo sabe el microprocesador a dónde tiene que saltar cada vez?
 
-### TODO
+## El registro ra
 
 (TODO)
 
