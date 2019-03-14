@@ -14,6 +14,7 @@
 * [Subrutinas y programa principal](#subrutinas-y-programa-principal)
 * [Las instrucciones jal / ret](#las-instrucciones-jalret)
   * [Ejemplo 1: Mi primera subrutina](#ejemplo-1-mi-primera-subrutina)
+  * [Ejercicio 1](#ejercicio-1)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
