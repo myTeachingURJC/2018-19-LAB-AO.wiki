@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 15-Marzo-2019
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender el funcionamiento de las subrutinas
+  * Saber utilizar las instrucciones jal/ret
+  * Practicar con el paso de parámetros a subrutina, y lectura del valor de retorno
+  * Tener un primer contacto con el convenio de uso de los registros
 
 ## Contenido
 
