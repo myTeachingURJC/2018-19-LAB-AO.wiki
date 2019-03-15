@@ -20,6 +20,7 @@
   * [Ejemplo 2: Paso de un parámetro](#ejemplo-2-paso-de-un-par%C3%A1metro)
   * [Ejercicio 2](#ejercicio-2)
   * [Ejemplo 3: Valor de retorno](#ejemplo-3-valor-de-retorno)
+* [Convenio de uso de los registros](#convenio-de-uso-de-los-registros)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
