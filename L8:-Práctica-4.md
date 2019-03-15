@@ -180,6 +180,13 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
+### Ejemplo 2: Pasa de un parámetro
+
+Vamos a partir de este **programa** que imprime en la consola el número de caracteres indicados
+
+```asm
+```
+
 (TODO)
 
 * TODO: Acceso al display de 7 segmentos simulado
