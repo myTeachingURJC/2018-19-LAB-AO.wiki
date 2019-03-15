@@ -242,13 +242,8 @@ Aplicando el **convenio de paso de parámetros**, la longitud de la línea la pa
 	#-- Imprimir una linea
 	jal print_linea
 	
-	#-- Imprimmir un salto de linea
-	li a0, '\n'
-	li a7, 11
-	ecall   #-- PrintChar
-	
-	#-- Imprimir otra linea de la misma longitud
-	#-- Recuperar la longitud de s0
+	#-- Recuperar la longitud de 
+	#-- Imprimir la segunda linea
 	mv a0, s0
 	jal print_linea
 	
@@ -282,12 +277,24 @@ bucle:
 	b bucle
 
 fin_print_linea:
+
+	#-- Imprimmir un salto de linea
+	li a0, '\n'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Retorno de la subrutina
 	ret
+
 ```
 
 Lo **ejecutamos** y lo probamos. Si introducimos el valor 10, por ejemplo, esto es lo que obtenemos:
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-06.png)
+
+Este programa es muy simple, y parece inofensivo, pero ¡Cuidado!. Tras realizar la primera llamada a la subrutina, **NO PODEMOS SUPONER QUE EL REGISTRO a0 mantiene su valor**.  De hecho, si lo suponemos, estamos **violando el convenio de uso de registros**
+
+Por ello, antes de llamar a la subrutina por segunda vez, tenemos que asignar de nuevo el valor a a0
 
 
 * TODO: Acceso al display de 7 segmentos simulado
