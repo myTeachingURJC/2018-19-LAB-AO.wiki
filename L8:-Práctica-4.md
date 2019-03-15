@@ -17,7 +17,7 @@
   * [Ejercicio 1](#ejercicio-1)
 * [El registro ra](#el-registro-ra)
 * [Paso de parámetros](#paso-de-par%C3%A1metros)
-  * [Ejemplo 2: Paso de un parámetro](#ejemplo-2-pasa-de-un-par%C3%A1metro)
+  * [Ejemplo 2: Paso de un parámetro](#ejemplo-2-paso-de-un-par%C3%A1metro)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -181,7 +181,7 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
-### Ejemplo 2: Pasa de un parámetro
+### Ejemplo 2: Paso de un parámetro
 
 Vamos a partir de este **programa** que imprime en la consola el número de caracteres indicados
 
