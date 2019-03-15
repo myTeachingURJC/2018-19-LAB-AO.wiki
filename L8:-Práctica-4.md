@@ -151,7 +151,7 @@ En esta **animación** se muestra la **simulación** paso a paso, y se pueden ap
 
 ## Actividades NO guiadas
 
-En esta primera parte de las actividades NO guiadas, se partirá de los ejercicios realizados en la [práctica 3](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3) y se reharán para dividirlos en dos partes: un **programa principal** y una **subrutina**. El programa principal deberá invocar a las subrutinas pasándole los parámetros adecuados, y recibir la respuesta
+En esta primera parte de las actividades NO guiadas, se partirá de los ejercicios realizados en la [práctica 3](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L6:-Pr%C3%A1ctica-3) y se **reharán** para **dividirlos** en dos partes: un **programa principal** y una **subrutina**. El programa principal deberá **invocar** a las subrutinas pasándole los parámetros adecuados, y recibir la respuesta
 
 * **Guión práctica 4-1**: [practica4-1.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/guion/practica4-1.pdf)
 
