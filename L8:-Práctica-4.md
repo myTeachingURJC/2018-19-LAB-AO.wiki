@@ -35,7 +35,11 @@
 * Organizar y estructurar
 * Llamada y retorno. ¡Retorno al punto desde el que se llamó!
 * Programa principal y subrutinas
-* TODO
+* Instrucciones jal/ret
+* Ejemplo de imprisión de cadenas
+* Registro ra
+* Paso de parámetros
+* Convenio de uso de registros
 
 ## Introducción
 
