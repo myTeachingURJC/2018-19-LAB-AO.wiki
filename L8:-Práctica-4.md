@@ -17,6 +17,7 @@
   * [Ejercicio 1](#ejercicio-1)
 * [El registro ra](#el-registro-ra)
 * [Paso de parámetros](#paso-de-par%C3%A1metros)
+  * [Ejemplo 2: Paso de un parámetro](#ejemplo-2-pasa-de-un-par%C3%A1metro)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
