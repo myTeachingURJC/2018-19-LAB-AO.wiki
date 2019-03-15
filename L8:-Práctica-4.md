@@ -222,7 +222,7 @@ Lo **ejecutamos**. Si introducimos por ejemplo el **valor 25** nos aparecerá es
 
 Ahora lo vamos a dividir en un programa principal y una subrutina. La subrutina se llamará **print_linea**, y se le pasa como **parámetro** la **longitud de la línea** a imprimir en la consola, en caracteres
 
-Aplicando el **convenio de paso de parámetros**, la longitud de la línea la pasaremos a través del **registro a0**. El programa principal pide al usuario la logitud de la línea e imprime dos líneas
+Aplicando el **convenio de paso de parámetros**, la longitud de la línea la pasaremos a través del **registro a0**. El **programa principal** pide al usuario la logitud de la línea e imprime **dos líneas**
 
 ```asm
 # Subrutina para imprimir lineas en la consola
