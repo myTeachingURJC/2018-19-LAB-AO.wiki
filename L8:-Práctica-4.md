@@ -140,6 +140,10 @@ En esta **animación** se muestra la **simulación** paso a paso, y se pueden ap
 
 ## El registro ra
 
+Cada vez que se ejecuta la **instrucción jal** se **guarda** la dirección de la siguiente instrucción en el **registro ra** (return address). Esta es la dirección a la que se debe retornar una vez finalizada la subrutina
+
+El registro **ra** es en realidad el registro **x1**. Es un registro de propósito general, que se puede usar para cualquier otra cosa. Sin embargo, se ha establecido el **convenio** de usarlo con el **propósito específico** de almacenar la dirección de retorno. Por ello, **NO DEBEMOS USARLO NUNCA CON OTROS FINES**
+
 (TODO)
 
 * Paso de parámetros
