@@ -220,6 +220,70 @@ Lo **ejecutamos**. Si introducimos por ejemplo el **valor 25** nos aparecerá es
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-05.png)
 
+Ahora lo vamos a dividir en un programa principal y una subrutina. La subrutina se llamará **print_linea**, y se le pasa como **parámetro** la **longitud de la línea** a imprimir en la consola, en caracteres
+
+Aplicando el **convenio de paso de parámetros**, la longitud de la línea la pasaremos a través del **registro a0**. El programa principal pide al usuario la logitud de la línea e imprime dos líneas
+
+```asm
+# Subrutina para imprimir lineas en la consola
+# de la longitud indicada
+# El programa principal pide la longitud al usuario
+# e imprime dos líneas
+
+	.text
+	
+	#-- Pedir al usuario el numero de caracteres a imprimir
+	li a7, 5
+	ecall    # ReadString
+	
+	#-- Guardamos el numero en s0
+	mv s0, a0
+	
+	#-- Imprimir una linea
+	jal print_linea
+	
+	#-- Imprimmir un salto de linea
+	li a0, '\n'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Imprimir otra linea de la misma longitud
+	#-- Recuperar la longitud de s0
+	mv a0, s0
+	jal print_linea
+	
+	#-- Terminar
+	li a7, 10
+	ecall   # Exit
+	
+	
+#------------------------------------------------	
+#-- Subrutina: Imprimir una linea de caracteres
+#-- Parametros de entrada:
+#--   a0: Longitud de la linea, en caracteres	
+#-- Valores de retorno:
+#--   Ninguno
+#------------------------------------------------
+print_linea:
+
+	#-- t0: numero de caracteres a imprimir
+	mv t0, a0
+bucle:	
+	#-- Cuando el numero de caracteres sea 0 se termina
+	beq t0, zero, fin_print_linea
+	
+	#-- Imprimir un caracter
+	li a0, '#'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Queda un caracter menos
+	addi t0,t0,-1
+	b bucle
+
+fin_print_linea:
+	ret
+```
 
 (TODO)
 
