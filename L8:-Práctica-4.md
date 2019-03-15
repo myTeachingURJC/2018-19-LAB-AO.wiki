@@ -303,7 +303,69 @@ Por ello, antes de llamar a la subrutina por segunda vez, tenemos que asignar de
 
 ### Ejemplo 3: Valor de retorno
 
-TODO
+Este es un **prorama de ejemplo** que calcula la **suma de los n primeros números naturales** y devuelve el resultado. El **parámetro de entrada es n** y el **valor de retorno** es la suma pedida. El **programa principal** pide al usuario el parámetro n, llama a la subrutina pasándole este parámetro e imprime el resultado devuelto en la consola
+
+```asm
+# Subrutina para calcular la suma de los
+# n primeros numeros naturales
+# El programa principal pide al usuario que introduzca n
+
+	.text
+	
+	#-- Pedir al usuario n
+	li a7, 5
+	ecall    # ReadString
+	
+	#-- Calcular la suma
+	jal sumar_n
+	
+	#-- Imprimir el resultado
+	li a7, 1
+	ecall  #-- PrintInt
+	
+	#-- Terminar
+	li a7, 10
+	ecall   # Exit
+	
+	
+#------------------------------------------------	
+#-- Subrutina: Suma de los n primeros numeros naturales
+#-- Parametros de entrada:
+#--   a0: n
+#-- Valores de retorno:
+#--   a0: Resultado
+#------------------------------------------------
+sumar_n:
+
+	#-- Usamos el registro t0 para sumar
+	#-- Inicialmente lo ponemos a cero
+	mv t0, zero
+	
+	#-- Meter en t1 el parametro n
+	#-- Es nuestro contador
+	mv t1, a0
+	
+bucle:	
+	#-- Cuando el numero de caracteres sea 0 se termina
+	beq t1, zero, fin_suma
+	
+	#-- t0 = t0 + i
+	add t0, t0, t1
+	
+	#-- Decrementar n
+	addi t1,t1,-1
+	b bucle
+
+fin_suma:
+	
+	#-- Devolver el resultado
+	mv a0, t0
+	
+	#-- Retorno de la subrutina
+	ret
+```
+
+* **Ejecuta** el programa. **Estudia** su funcionamiento para asegurarte de que lo comprendes
 
 ## Convenio de uso de los registros
 
