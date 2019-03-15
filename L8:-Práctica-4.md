@@ -178,9 +178,9 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 * El **programa principal** envía datos a la subrutina mediante los **registros a0-a7** (¡¡¡Y SÓLO ESOS!!!)
 * La **subrutina** devuelve los **valores de retorno** en los **registros a0 y a1**
 
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
-* Retorno de parametros
+(TODO)
 
 * TODO: Acceso al display de 7 segmentos simulado
 
