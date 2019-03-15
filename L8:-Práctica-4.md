@@ -296,8 +296,17 @@ Este programa es muy simple, y parece inofensivo, pero ¡Cuidado!. Tras realizar
 
 Por ello, antes de llamar a la subrutina por segunda vez, tenemos que asignar de nuevo el valor a a0
 
+### Ejercicio 2
 
-* TODO: Acceso al display de 7 segmentos simulado
+**Modifica** el programa anterior para que se pasen **dos parámetros** a la subrutina: uno con la longitud y otra con el **carácter a imprimir en la línea**. El programa principal debe pedir al usuario que introduzca la longitud primero y el carácter después
+
+### Ejemplo 3: Valor de retorno
+
+TODO
+
+## Convenio de uso de los registros
+
+TODO
 
 
 ## Actividades NO guiadas
