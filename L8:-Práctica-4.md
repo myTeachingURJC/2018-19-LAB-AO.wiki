@@ -151,7 +151,7 @@ En esta **animación** se muestra la **simulación** paso a paso, y se pueden ap
 
 ## Actividades NO guiadas
 
-* **Guión práctica 4**: []()
+* **Guión práctica 4-1**: []()
 
 # Autores
 
