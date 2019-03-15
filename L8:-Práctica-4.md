@@ -144,6 +144,26 @@ Cada vez que se ejecuta la **instrucción jal** se **guarda** la dirección de l
 
 El **registro ra** es en realidad el **registro x1**. Es un registro de propósito general, que se puede usar para cualquier otra cosa. Sin embargo, se ha establecido el **convenio** de usarlo con el **propósito específico** de almacenar la dirección de retorno. Por ello, **NO DEBEMOS USARLO NUNCA CON OTROS FINES**
 
+La **instrucción ret** realiza un salto a la dirección contenida en el **registro ra**
+
+Las instrucciones **jal / ret** son en realidad **pseudoinstrucciones**. Para entender su funcionamiento metemos en el simulador el siguiente código:
+
+```asm
+.text
+	
+	jal subrutina
+	
+	li a7, 10
+	ecall
+	
+subrutina:
+	ret
+```
+
+Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-03.png)
+
 (TODO)
 
 * Paso de parámetros
