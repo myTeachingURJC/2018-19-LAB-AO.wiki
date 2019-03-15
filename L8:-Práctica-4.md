@@ -285,7 +285,10 @@ fin_print_linea:
 	ret
 ```
 
-(TODO)
+Lo **ejecutamos** y lo probamos. Si introducimos el valor 10, por ejemplo, esto es lo que obtenemos:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-06.png)
+
 
 * TODO: Acceso al display de 7 segmentos simulado
 
