@@ -171,6 +171,13 @@ La **instrucción jalr x0,x1,0** es una variante de jal que salta a la direcció
 
 ## Paso de parámetros
 
+Tanto el **programa principal** como la **subrutina** se intercambian **información**. El programa principal envía información mediante los **parámetros de entrada** y la subrutina devuelve información mediante los **valores de retorno**
+
+El **convenio** establecido para el **paso de parámetros** y de **valores de retorno** es el siguiente:
+
+* El **programa principal** envía datos a la subrutina mediante los **registros a0-a7** (¡¡¡Y SÓLO ESOS!!!)
+* La **subrutina** devuelve los **valores de retorno** en los **registros a0 y a1**
+
 (TODO)
 
 * Retorno de parametros
