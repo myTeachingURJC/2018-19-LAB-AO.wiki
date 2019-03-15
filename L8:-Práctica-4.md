@@ -215,9 +215,9 @@ fin:	li a7, 10
 	ecall   # Exit
 ```
 
-Lo **ejecutamos**. Si introducimos por ejemplo el **valor 20** nos aparecerá esto:
+Lo **ejecutamos**. Si introducimos por ejemplo el **valor 25** nos aparecerá esto:
 
-
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-05.png)
 
 
 (TODO)
