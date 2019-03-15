@@ -164,12 +164,16 @@ Al **ensamblarlo**, comprobamos en qué **instrucciones básicas** se convierten
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-03.png)
 
+La **instrucción jal x1, 6** almacena la dirección de la siguiente instrucción en el **registro x1** y realiza un salto de 6 medias palabras hacia adelante (3 instrucciones)
+
+La **instrucción jalr x0,x1,0** es una variante de jal que salta a la dirección almacenada en **x1 + 0** y almacena en x0 la dirección de la siguiente instrucción (pero como sabemos, el registro x0 es siempre 0)
+
+## Paso de parámetros
+
 (TODO)
 
-* Paso de parámetros
 * Retorno de parametros
 
-* Convertir a funciones los programas de la práctica anterior
 * TODO: Acceso al display de 7 segmentos simulado
 
 
