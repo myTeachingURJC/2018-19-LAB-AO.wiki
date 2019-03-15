@@ -16,6 +16,7 @@
   * [Ejemplo 1: Mi primera subrutina](#ejemplo-1-mi-primera-subrutina)
   * [Ejercicio 1](#ejercicio-1)
 * [El registro ra](#el-registro-ra)
+* [Paso de parámetros](#paso-de-par%C3%A1metros)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
