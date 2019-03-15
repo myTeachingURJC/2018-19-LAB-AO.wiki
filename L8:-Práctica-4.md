@@ -185,7 +185,40 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 Vamos a partir de este **programa** que imprime en la consola el número de caracteres indicados
 
 ```asm
+# Programa para imprimir le numero de caracteres indicados
+
+	.text
+	
+	#-- Pedir al usuario el numero de caracteres a imprimir
+	li a7, 5
+	ecall    # ReadString
+	
+	#-- En a0 se encuentra el número introducido
+	#-- t0: numero de caracteres a imprimir
+	mv t0, a0
+
+bucle:	
+	#-- Cuando el numero de caracteres sea 0 se termina
+	beq t0, zero, fin
+	
+	#-- Imprimir un caracter
+	li a0, '#'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Queda un caracter menos
+	addi t0,t0,-1
+	b bucle
+	
+	#-- Terminar
+fin:	li a7, 10
+	ecall   # Exit
 ```
+
+Lo **ejecutamos**. Si introducimos por ejemplo el **valor 20** nos aparecerá esto:
+
+
+
 
 (TODO)
 
