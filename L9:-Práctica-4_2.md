@@ -42,6 +42,16 @@ Supongamos que tenemos el **programa principal** (que está en el nivel de profu
 TODO
 
 ```asm
+## Probando dos llamadas a subrutina encadenadas
+## El programa principal llama a la subrutina 1 (Nivel 1)
+## y esta a la subrutina 2 (Nivel 2) y luego se deberia
+## retornar a la subrutina 1 y finalmete a la 2... PERO...
+## En cada nivel se imprime un mensaje
+
+	    .data
+	
+msg_main:   .asciz "Main(); Estamos en nivel 0\n"
+msg_sub1:   .asciz "Sub1(): Estamos en nivel 1\n"
 msg_sub2:   .asciz "Sub2(): Estamos en nivel 2\n"
 msg_fin:    .asciz "Fin: Estamos en nivel 0\n"
 		
