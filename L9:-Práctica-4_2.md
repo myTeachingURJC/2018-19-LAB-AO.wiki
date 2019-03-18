@@ -31,6 +31,8 @@ Para abordar **problemas más complejos**, nos gustaría poder **dividir la subr
 
 Supongamos que tenemos el **programa principal** (que está en el nivel de profundidad 0), y que llama a la subrutina **sub1()**, de profundidad l (nivel 1). A su vez, **sub1()** llama a **sub2()**, que está en el **nivel 2**:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/src/subrutina-1.svg?sanitize=true)
+
 (Dibujo)
 
 
