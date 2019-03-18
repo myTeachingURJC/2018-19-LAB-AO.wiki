@@ -12,6 +12,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introducción](#introducci%C3%B3n)
 * [Subrutina en el nivel 2](#subrutina-en-el-nivel-2)
+  * [Ejemplo 1: Probando la profundidad 2](#ejemplo-1-probando-la-profundidad-2)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
