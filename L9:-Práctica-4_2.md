@@ -23,6 +23,17 @@
 
 ## Introducción
 
+Ya sabemos **dividir** nuestros programas en **dos partes**: el **programa principal** y una **subrutina**, que podemos llamar tantas veces como queramos, y que nos **devolverá el contro**l al punto siguiente desde donde fue invocada
+
+Para abordar **problemas más complejos**, nos gustaría poder **dividir la subrutina**, a su vez, en **más subrutinas**. Así, tenemos una serie de subrutinas encadenadas. Las subrutinas que se llaman desde el programa principal, son de **nivel 1**. Las que se llaman desde el nivel 1, son de nivel 2, y así sucecivamente
+
+## Subrutina en el nivel 2
+
+Supongamos que tenemos el **programa principal** (que está en el nivel 0), y que llama a la subrutina **sub1()**, del **nivel 1**. A su vez, **sub1()** llama a **sub2()**, que está en el **nivel 2**:
+
+(Dibujo)
+
+
 TODO
 * División en programa principal y dos subrutinas encadenadas
 * Ejemplo que muestre el problema
