@@ -39,7 +39,7 @@ Supongamos que tenemos el **programa principal** (que está en el nivel de profu
 
 ### Ejemplo 1: Probando la profundidad 2
 
-TODO
+En este ejemplo queremos **probar el funcionamiento** de **dos subrutinas encadenadas**, hasta el **nivel 2**. En el **programa principal** se imprime un mensaje y se llama a la subrutina de **nivel 1**. Después se imprime otro mensaje y se termina. Desde la **subrutina** del **nivel 1** se imprime otro mensaje, se llama a la **subrutina de nivel 2** y se retorna. En la **subrutina de nivel 2** se hace lo propio: se imprime otro mensaje y se retorna.
 
 ```asm
 ## Probando dos llamadas a subrutina encadenadas
@@ -93,6 +93,10 @@ sub2:	    la a0, msg_sub2
 	    ecall #-- PrintString
 	    ret	    
 ```
+
+**Ejecutamos** este programa. En la **consola** veremos lo siguiente:
+
+
 
 TODO
 * Solución: Pila
