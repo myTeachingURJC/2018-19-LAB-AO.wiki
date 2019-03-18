@@ -24,7 +24,13 @@
 ## Introducción
 
 TODO
-
+* División en programa principal y dos subrutinas encadenadas
+* Ejemplo que muestre el problema
+* Solución: Pila
+* Cada subrutina su pila propia, intocable por otros
+* Ej. impresión de una cadena (doble nivel)
+* Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
+* Ejercicios?? procesar las operaciones de tipo: "num+num", donde num es una cadena que representa un numero, que se debe convertir a entero usando atoi. El prog. principal pide la operacion al usuario
 
 ## Actividades NO guiadas
 
