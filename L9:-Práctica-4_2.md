@@ -29,7 +29,7 @@ Para abordar **problemas más complejos**, nos gustaría poder **dividir la subr
 
 ## Subrutina en el nivel 2
 
-Supongamos que tenemos el **programa principal** (que está en el nivel 0), y que llama a la subrutina **sub1()**, del **nivel 1**. A su vez, **sub1()** llama a **sub2()**, que está en el **nivel 2**:
+Supongamos que tenemos el **programa principal** (que está en el nivel de profundidad 0), y que llama a la subrutina **sub1()**, de profundidad l (nivel 1). A su vez, **sub1()** llama a **sub2()**, que está en el **nivel 2**:
 
 (Dibujo)
 
