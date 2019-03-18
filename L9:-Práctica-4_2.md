@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/portada/Portada.png)
 
-# Sesión Laboratorio 10: Práctica 4-2
+# Sesión Laboratorio 9: Práctica 4-2
 
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 22-Marzo-2019
