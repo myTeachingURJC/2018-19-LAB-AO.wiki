@@ -96,7 +96,9 @@ sub2:	    la a0, msg_sub2
 
 **Ejecutamos** este programa. En la **consola** veremos lo siguiente:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/nivel2-test-1.png)
 
+Nos salen los **mensajes** de que se han alcanzado los **tres niveles**, pero **NO** aparece el mensaje final. Además, el programa no termina: se ha quedado en un bucle infinito. **¿Qué está pasando?**
 
 TODO
 * Solución: Pila
