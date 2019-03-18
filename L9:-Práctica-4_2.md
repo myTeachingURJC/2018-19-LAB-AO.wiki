@@ -101,6 +101,10 @@ sub2:	    la a0, msg_sub2
 Nos salen los **mensajes** de que se han alcanzado los **tres niveles**, pero **NO** aparece el mensaje final. Además, el programa no termina: se ha quedado en un bucle infinito. **¿Qué está pasando?**
 
 TODO
+* Simular paso a paso para ver donde se queda
+* Animación de esta simulación...
+* El registro ra
+
 * Solución: Pila
 * Cada subrutina su pila propia, intocable por otros
 * Ej. impresión de una cadena (doble nivel)
