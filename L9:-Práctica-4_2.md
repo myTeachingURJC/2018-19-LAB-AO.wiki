@@ -117,7 +117,9 @@ El valor del **registro ra** es también de **0x00400040**. La instrucción ret 
 
 La **pila** es una **zona de memoria** disponible para asignar a las **subrutinas**. Cada subrutina tiene **su propia zona de pila** en exclusividad: una zona de memoria sólo para ella, para **almacenar** la **dirección de retorno** así como el contenido de los **registros** que se quieren preservar
 
+La Pila es una zona de memoria **variable**, situada en las **zonas altas**, y crece hacia las direcciones bajas. Inicialmente su tamaño es 0. Cada vez que una subrutina necesita la pila, crea su zona en ella, incrementando el tamaño. Al terminar de ejecutarse la subrutina se recupera el espacio. Este es el **mapa de memoria**:
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-01.png)
 
 
 TODO
