@@ -14,6 +14,7 @@
 * [Subrutina en el nivel 2](#subrutina-en-el-nivel-2)
   * [Ejemplo 1: Probando la profundidad 2](#ejemplo-1-probando-la-profundidad-2)
 * [La pila](#la-pila)
+  * [Creación y liberación de la pila en las subrutinas](#creaci%C3%B3n-y-liberaci%C3%B3n-de-la-pila-en-las-subrutinas)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
