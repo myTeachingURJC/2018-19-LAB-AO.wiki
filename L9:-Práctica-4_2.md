@@ -292,7 +292,7 @@ print2:
    ...
 ```
 
-Sin embargo... ¡El convenio lo prohibe! ¡El valor de los registros estáticos s0-s7 tiene que preservarse en las llamadas a subrutina!. Si modificamos s1, lo estamos violando
+Sin embargo... **¡El convenio lo prohibe!** ¡El valor de los registros estáticos s0-s7 tiene que preservarse en las llamadas a subrutina!. Si modificamos s1, lo estamos violando
 
 **La solución es almacenar a0 en la pila**, llamar a print_línea, **recuperar a0 de la pila**, relializar las operaciones necesarias y llamar a print_linea otra vez
 
