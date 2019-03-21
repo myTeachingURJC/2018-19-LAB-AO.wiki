@@ -253,7 +253,27 @@ sub2:	    la a0, msg_sub2
 
 La otra función de la pila es **almacenar valores de los registros** para NO perderlos al llamar a una subrutina, y cumpliar así con el **convenio** de uso de los registros
 
+Vamos a ver primero **cuál es el problema**, y luego mostramos la solución. Como ejemplo usaremos la subrutina **print_linea** que hicimos en la sesión pasada, que imprime en la consola una línea de caracteres (#) de longitud determinada por el parámetro pasado por a0
 
+Queremos hacer una **subrutina** que imprima **dos líneas**, una del doble de longitud que la otra. La longitud de la corta se recibe como parámetro por **a0**, y se deberá llamar a **print_línea** para imprimir cada línea. El **esquema de esta subrutina** sería el siguiennte:
+
+```asm
+#--------------------------------------------------------
+#-- Imprimir dos líneas, una de doble longitud que otra 
+#-- Entradada:
+#--   a0: Longitud de la linea corta
+#--------------------------------------------------------
+print2:  
+
+    #-- Llama a Print-linea para imprimir linea corta
+    jal print_linea
+
+    #-- Multiplicar a0 por 2
+
+    jal print_linea
+
+    #-- Retornar
+```
 
 TODO
 
