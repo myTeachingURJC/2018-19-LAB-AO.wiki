@@ -452,7 +452,7 @@ Desde el **programa principal** se invoca a la subrutina **print2**, de nivel 1,
 
 ## Actividades NO guiadas
 
-Realizar los siguientes programas en ensamblador del RISC-V. 
+Realizar los siguientes programas en ensamblador del RISC-V. En todos ellos deberá haber un **programa** principal y al menos **dos subrutinas** encadenadas
 
 * **Programa 1**: El programa principal debe pedir al usuario una cadena de caracteres e invocar a la subrutina **calcular**. La cadena introducida por el usuario deberá ser de la forma <número>+<número>. Por ejemplo, el usuario tecleará "2+5". En esta primera versión, los números serán sólo de 1 dígito y su conversión a número entero se deberá realizar mediante otra subrutina que toma como parámetro el carácter y devuelve su número entero correspondiente.  La subrutina de calcular deberá obtener ambos números y sumarlos
 
