@@ -323,6 +323,135 @@ addi sp,sp, 32
 ret
 ```
 
+### Ejemplo 3: Imprimiendo líneas de dos longitudes
+
+Ahora ya podemos hacer el **programa** propuesto en los apartados anteriores. La subrutina para imprimir las dos líneas queda así:
+
+```asm
+#-----------------------------------------------------
+#-- Subrutina: Imprimir dos lineas, una de long doble 
+#-- Parametro de entrada:
+#--   a0: Longitud de la primera linea
+#-- Valores de retorno:
+#--   Ninguno
+#-----------------------------------------------------
+lineas:
+	#-- Crear pila
+	addi sp, sp, -32
+	sw ra, 28(sp)  #-- Guardar direccion de retorno
+	sw s0, 24(sp)  #-- Guardar s0 (fp)
+	addi s0, sp, 28 #-- Inicializar fp
+							
+	#-- Guardamos a0 en la pila
+	sw a0, -20(s0)
+	
+	#-- Imprimir una linea
+	jal print_linea
+	
+	#-- Recuperar a0 de la pila
+	lw a0, -20(s0)
+	add a0,a0,a0 #-- Multiplicar por 2
+	   
+	#-- Imprimir la segunda linea
+	jal print_linea
+	
+	#-- Recuperar la pila
+	lw ra, 28(sp) ##-- Recuperar ra
+	lw s0, 24(sp) ##-- Recuperar s0
+	addi sp,sp, 32
+	ret
+```
+
+El valor de **a0** se puede guardar en cualquiera de las **posiciones libres** de la pila. Se ha elegido, por ejemplo, la posición de **offset -20** con respecto al fp (pero sería válida cualquier otra). El ejemplo completo es el siguiente:
+
+```asm
+# Subrutina para imprimir lineas en la consola
+# de la longitud indicada
+# El programa principal pide la longitud al usuario
+# e imprime dos líneas
+
+	.text
+
+	li a0, 10
+	jal lineas
+
+	#-- Terminar
+	li a7, 10
+	ecall   # Exit
+	
+		
+#-----------------------------------------------------
+#-- Subrutina: Imprimir dos lineas, una de long doble 
+#-- Parametro de entrada:
+#--   a0: Longitud de la primera linea
+#-- Valores de retorno:
+#--   Ninguno
+#-----------------------------------------------------
+lineas:
+	#-- Crear pila
+	addi sp, sp, -32
+	sw ra, 28(sp)  #-- Guardar direccion de retorno
+	sw s0, 24(sp)  #-- Guardar s0 (fp)
+	addi s0, sp, 28 #-- Inicializar fp
+							
+	#-- Guardamos a0 en la pila
+	sw a0, -20(s0)
+	
+	#-- Imprimir una linea
+	jal print_linea
+	
+	#-- Recuperar a0 de la pila
+	lw a0, -20(s0)
+	add a0,a0,a0 #-- Multiplicar por 2
+	   
+	#-- Imprimir la segunda linea
+	jal print_linea
+	
+	#-- Recuperar la pila
+	lw ra, 28(sp) ##-- Recuperar ra
+	lw s0, 24(sp) ##-- Recuperar s0
+	addi sp,sp, 32
+	ret
+	
+#------------------------------------------------	
+#-- Subrutina: Imprimir una linea de caracteres
+#-- Parametros de entrada:
+#--   a0: Longitud de la linea, en caracteres	
+#-- Valores de retorno:
+#--   Ninguno
+#------------------------------------------------
+print_linea:
+
+	#-- t0: numero de caracteres a imprimir
+	mv t0, a0
+bucle:	
+	#-- Cuando el numero de caracteres sea 0 se termina
+	beq t0, zero, fin_print_linea
+	
+	#-- Imprimir un caracter
+	li a0, '#'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Queda un caracter menos
+	addi t0,t0,-1
+	b bucle
+
+fin_print_linea:
+
+	#-- Imprimmir un salto de linea
+	li a0, '\n'
+	li a7, 11
+	ecall   #-- PrintChar
+	
+	#-- Retorno de la subrutina
+	ret
+```
+Desde el **programa principal** se invoca a la subrutina **print2**, de nivel 1, pasándole como argumento el valor **10** para que imprima dos lineas de longitudes 10 y 20. El resultado es el siguiente:
+
+
+
+
 (Dibujo)
 
 TODO
