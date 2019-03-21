@@ -150,20 +150,6 @@ addi sp, sp, 32
 ret
 ```
 
-Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **8 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
-
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
-
-### Ejemplo 2: Solucionando el problema del ejemplo 1
-
-Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es crear una pila para la subrutina del nivel 1, para almacenar el registro ra.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
-
-TODO
-
-* Ej. impresión de una cadena (doble nivel)
-* Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
-* Ejercicios?? procesar las operaciones de tipo: "num+num", donde num es una cadena que representa un numero, que se debe convertir a entero usando atoi. El prog. principal pide la operacion al usuario
-
 ### Almacenamiento de la dirección de retorno
 
 Una vez creada la pila, lo primero que se hace es **almacenar el registro ra**, que contiene la **dirección de retorno** a la subrutina anterior. Este es el convenio empleado por el **compilador GCC**, del proyecto **GNU**, y es el que seguiremos nosotros. Antes de terminar la subrutina, se **recupera** este valor y se retorna. Así, el esquema de uso de la pila queda así:
@@ -181,6 +167,19 @@ addi sp, sp, 32
 ret
 ```
 
+Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **8 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
+
+### Ejemplo 2: Solucionando el problema del ejemplo 1
+
+Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es crear una pila para la subrutina del nivel 1, para almacenar el registro ra.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
+
+TODO
+
+* Ej. impresión de una cadena (doble nivel)
+* Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
+* Ejercicios?? procesar las operaciones de tipo: "num+num", donde num es una cadena que representa un numero, que se debe convertir a entero usando atoi. El prog. principal pide la operacion al usuario
 
 
 ## Actividades NO guiadas
