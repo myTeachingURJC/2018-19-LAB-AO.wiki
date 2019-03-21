@@ -448,7 +448,7 @@ fin_print_linea:
 	#-- Retorno de la subrutina
 	ret
 ```
-Desde el **programa principal** se invoca a la subrutina **print2**, de nivel 1, pasándole como argumento el valor **10** para que imprima dos lineas de longitudes 10 y 20. El **resultado** es el siguiente:
+Desde el **programa principal** se invoca a la subrutina **líneas**, de nivel 1, pasándole como argumento el valor **10** para que imprima dos lineas de longitudes 10 y 20. El **resultado** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-06.png)
 
