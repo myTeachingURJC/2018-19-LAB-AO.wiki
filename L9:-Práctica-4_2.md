@@ -150,6 +150,14 @@ addi sp, sp, 32
 ret
 ```
 
+Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **8 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
+
+### Ejemplo 2: Solucionando el problema del ejemplo 1
+
+Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es crear una pila para la subrutina del nivel 1, para almacenar el registro ra.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
+
 TODO
 
 * Ej. impresión de una cadena (doble nivel)
