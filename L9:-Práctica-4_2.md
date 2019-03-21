@@ -276,6 +276,26 @@ print2:
     #-- Retornar
 ```
 
+Al realizar la primera llamada a la subrutina print_linea, **perdemos** los valores de los registros **a0-a7** (y todos los temporales **t0-t6**). En realidad NO se pierde, pero el convenio nos obliga a darlos por perdidos. Si queremomos usarlos tras la llamada a subrutina, tenemos que inicializarlos
+
+Bien, podríamos pensar en solucionarlo guardando a0 en un **registro estático**, como por ejemplo s1:
+
+```asm
+print2:  
+
+    #-- Guardar a0 en el registro estático s1
+    mv s1, a0
+
+    #-- Llama a Print-linea para imprimir linea corta
+    jal print_linea
+
+   ...
+```
+
+Sin embargo... ¡El convenio lo prohibe! ¡El valor de los registros estáticos s0-s7 tiene que preservarse en las llamadas a subrutina!. Si modificamos s1, lo estamos violando
+
+**La solución es almacenar a0 en la pila**, llamar a print_línea, **recuperar a0 de la pila**, relializar las operaciones necesarias y llamar a print_linea otra vez
+
 ### Almacenando registros en la pila
 
 TODO
