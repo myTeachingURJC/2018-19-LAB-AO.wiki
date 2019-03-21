@@ -298,6 +298,12 @@ Sin embargo... **¡El convenio lo prohibe!** ¡El valor de los registros estáti
 
 ### Almacenando registros en la pila
 
+Para **guardar elementos** en la pila usamos otro registro, denominado **frame pointer**: fp. En realidad, el frame pointer es el **registro s0**. Salvo el almacenamiento de la dirección de retorno, siempre usaremos **s0 para acceder a la pila** (Y para cumplir con el convenio, el propio registro s0 lo tendremos que guardar en la pila también, para preservar su valor)
+
+Así, nuestras pilas siempre tendrán esta pinta:
+
+(Dibujo)
+
 TODO
 
 * Ej. impresión de una cadena (doble nivel)
