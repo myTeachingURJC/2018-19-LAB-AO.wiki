@@ -128,7 +128,7 @@ Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE 
 
 Cada vez que una **subrutina** necesita usar la pila, tiene que crearla. Esto lo hace **decrementando el registro sp** en el tamaño en bytes que se quiere para su pila. Típicamente el valor será de **32 bytes** (8 palabras). Es el que nosotros utilizaremos
 
-Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina. En este dibujo se muestra el crecimiento de la pila cuando se han encadenado N subrutinas
+Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina. En este dibujo se muestra el crecimiento de la pila cuando se han **encadenado N subrutinas**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
