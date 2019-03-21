@@ -132,6 +132,22 @@ Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
+El **esquema de creación** de la pila será siempre el mismo, aunque el **tamaño** se puede variar: Se decrementa el registro sp al comenzar, y se vuelve a su valor original antes de retornar
+
+```asm
+#-- Comienzo subruina
+addi sp, sp, -32
+.
+.
+. 
+#-- Instrucciones e la subrutina
+.
+.
+.
+#-- Fin de la subrutina
+addi sp, sp, 32
+ret
+```
 
 TODO
 
