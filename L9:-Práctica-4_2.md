@@ -173,7 +173,77 @@ Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio
 
 ### Ejemplo 2: Solucionando el problema del ejemplo 1
 
-Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es crear una pila para la subrutina del nivel 1, para almacenar el registro ra.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
+Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es **crear una pila** para la subrutina del **nivel 1**, para almacenar el **registro ra**.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
+
+```asm
+## Probando dos llamadas a subrutina encadenadas
+## El programa principal llama a la subrutina 1 (Nivel 1)
+## y esta a la subrutina 2 (Nivel 2) y luego se deberia
+## retornar a la subrutina 1 y finalmete a la 2
+## Esta version SÍ FUNCIONA
+
+	    .data
+	
+msg_main:   .asciz "Main(); Estamos en nivel 0\n"
+msg_sub1:   .asciz "Sub1(): Estamos en nivel 1\n"
+msg_sub2:   .asciz "Sub2(): Estamos en nivel 2\n"
+msg_fin:    .asciz "Fin: Estamos en nivel 0\n"
+		
+	    .text
+	    
+	    #-- Imprimir mensaje
+	    la a0, msg_main
+	    li a7, 4
+	    ecall  #-- PrintString
+	    
+	    #-- Llamar a la subrutina de NIVEL 1
+	    jal sub1
+	    
+	    
+	    #-- Imprimir mensaje fin
+	    la a0, msg_fin
+	    li a7, 4
+	    ecall  #-- PrintString
+	    
+	    #-- Terminar
+	    li a7, 10
+	    ecall
+
+	    
+  
+#-- Subrutina Nivel 1
+sub1:	
+	    #-- Crear la pila
+	    addi sp, sp, -32
+	    
+	    #-- Almacenar la direccion de retorno
+	    sw ra, 28(sp)
+	    
+	    
+	    la a0, msg_sub1
+	    li a7, 4
+	    ecall #-- PrintString
+	    
+	    #-- Llamar a la subrutina de Nivel 2
+	    jal sub2
+	    
+	    #-- Recuperar la direccion de retorno
+	    lw ra, 28(sp)
+	    
+	    #-- Recuperar la pila
+	    addi sp, sp, 32
+	    
+	    #-- Retornar al programa principal
+	    ret
+	    
+#-- Subrutina Nivel 2
+sub2:	    la a0, msg_sub2
+	    li a7, 4
+	    ecall #-- PrintString
+	    ret	    
+```
+
+**Ejecutamos** el programa. Ahora ya finaliza correctamente, e imprime los mensajes en la **consola**
 
 TODO
 
