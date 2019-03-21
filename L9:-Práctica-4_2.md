@@ -126,6 +126,12 @@ Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE 
 
 ### Creación y liberación de la pila en las subrutinas
 
+Cada vez que una **subrutina** necesita usar la pila, tiene que crearla. Esto lo hace **decrementando el registro sp** en el tamaño en bytes que se quiere para su pila. Típicamente el valor será de **32 bytes** (8 palabras). Es el que nosotros utilizaremos
+
+Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina
+
+(Dibujo)
+
 TODO
 
 * Cada subrutina su pila propia, intocable por otros
