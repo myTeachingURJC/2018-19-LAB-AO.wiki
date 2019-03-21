@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 22-Marzo-2019
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a crear programas con más de una subrutina encadenada
+  * Entender el funcionamiento de la pila, tanto para almacenar las direcciones de retorno como para guardar los registros y preservar sus valores
+  * Usar los registros sp y fp
 
 ## Contenido
 
