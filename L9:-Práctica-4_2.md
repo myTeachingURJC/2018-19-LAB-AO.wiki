@@ -249,7 +249,7 @@ sub2:	    la a0, msg_sub2
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-04.png)
 
-### Almacenando registros en la pila
+### Respetando el convenio del uso de registros
 
 La otra función de la pila es **almacenar valores de los registros** para NO perderlos al llamar a una subrutina, y cumpliar así con el **convenio** de uso de los registros
 
@@ -274,6 +274,8 @@ print2:
 
     #-- Retornar
 ```
+
+### Almacenando registros en la pila
 
 TODO
 
