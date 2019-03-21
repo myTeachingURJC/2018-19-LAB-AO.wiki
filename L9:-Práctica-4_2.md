@@ -251,6 +251,10 @@ sub2:	    la a0, msg_sub2
 
 ### Almacenando registros en la pila
 
+La otra función de la pila es **almacenar valores de los registros** para NO perderlos al llamar a una subrutina, y cumpliar así con el **convenio** de uso de los registros
+
+
+
 TODO
 
 * Ej. impresión de una cadena (doble nivel)
