@@ -100,10 +100,22 @@ sub2:	    la a0, msg_sub2
 
 Nos salen los **mensajes** de que se han alcanzado los **tres niveles**, pero **NO** aparece el mensaje final. Además, el programa no termina: se ha quedado en un bucle infinito. **¿Qué está pasando?**
 
+Al **ejecutar paso a paso** el programa vemos que se queda en **bucle infinito** en la instrucción **ret** de la dirección **0x00400040**:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/nivel2-test-2.png)
+
+En esta **animación** lo podemos ver
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/nivel2-test-3.gif)
+
+El valor del **registro ra** es también de **0x00400040**. La instrucción ret realiza un salto a la dirección indicada por ra, es decir, otra vez a la instrucción ret. Por eso se queda en un bucle infinito
+
+**¿Cuál es el problema?**. Lo que está ocurriendo es que necesitamos almacenar **2 direcciones de retorno**. Una se almacena en ra, pero para la otra necesitamos algo más. La solución es **La pila**
+
+
+
 TODO
-* Simular paso a paso para ver donde se queda
-* Animación de esta simulación...
-* El registro ra
+
 
 * Solución: Pila
 * Cada subrutina su pila propia, intocable por otros
