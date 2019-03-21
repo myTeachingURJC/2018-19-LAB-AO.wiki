@@ -111,9 +111,12 @@ En esta **animación** lo podemos ver
 
 El valor del **registro ra** es también de **0x00400040**. La instrucción ret realiza un salto a la dirección indicada por ra, es decir, otra vez a la instrucción ret. Por eso se queda en un bucle infinito
 
-**¿Cuál es el problema?**. Lo que está ocurriendo es que necesitamos almacenar **2 direcciones de retorno**. Una se almacena en ra, pero para la otra necesitamos algo más. La solución es **La pila**
+**¿Cuál es el problema?**. Al haber **2 subrutinas** encadenadas, necesitamos **recordar** la **dirección de retorno** de ambas. El procesador sólo nos soluciona el almacenamiento de una, en el **registro ra**. Necesitamos una **forma general** para **almacenar** las dirección de retorno: LA PILA (stack)
 
 ## La Pila
+
+La **pila** es una **zona de memoria** disponible para asignar a las **subrutinas**. Cada subrutina tiene **su propia zona de pila** en exclusividad: una zona de memoria sólo para ella, para **almacenar** la **dirección de retorno** así como el contenido de los **registros** que se quieren preservar
+
 
 
 
