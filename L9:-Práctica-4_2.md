@@ -19,7 +19,6 @@
   * [Ejemplo 2: Solucionando el problema del ejemplo 1](#ejemplo-2-solucionando-el-problema-del-ejemplo-1)
   * [Respetando el convenio del uso de registros](#respetando-el-convenio-del-uso-de-registros)
   * [Almacenando registros en la pila](#almacenando-registros-en-la-pila)
-
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
