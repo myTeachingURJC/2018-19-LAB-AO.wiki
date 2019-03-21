@@ -19,7 +19,6 @@
   * [Ejemplo 2: Solucionando el problema del ejemplo 1](#ejemplo-2-solucionando-el-problema-del-ejemplo-1)
   * [Respetando el convenio del uso de registros](#respetando-el-convenio-del-uso-de-registros)
   * [Almacenando registros en la pila](#almacenando-registros-en-la-pila)
-* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -451,19 +450,15 @@ Desde el **programa principal** se invoca a la subrutina **print2**, de nivel 1,
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-06.png)
 
-
-(Dibujo)
-
-TODO
-
-* Ej. impresión de una cadena (doble nivel)
-* Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
-* Ejercicios?? procesar las operaciones de tipo: "num+num", donde num es una cadena que representa un numero, que se debe convertir a entero usando atoi. El prog. principal pide la operacion al usuario
-
-
 ## Actividades NO guiadas
 
-* TODO
+Realizar los siguientes programas en ensamblador del RISC-V. 
+
+* **Programa 1**: El programa principal debe pedir al usuario una cadena de caracteres e invocar a la subrutina **calcular**. La cadena introducida por el usuario deberá ser de la forma <número>+<número>. Por ejemplo, el usuario tecleará "2+5". En esta primera versión, los números serán sólo de 1 dígito y su conversión a número entero se deberá realizar mediante otra subrutina que toma como parámetro el carácter y devuelve su número entero correspondiente.  La subrutina de calcular deberá obtener ambos números y sumarlos
+
+* **Programa 2**: Ampliar la calculadora anterior para realizar las operaciones de resta (-) y multiplicación (*)
+
+* **Programa 3**. Ampliar el programa anterior para que los números puedan ser de varios dígitos. Usar las funciona atoi desarrolladas en la práctica 4-1
 
 # Autores
 
