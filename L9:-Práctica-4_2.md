@@ -112,12 +112,12 @@ El valor del **registro ra** es también de **0x00400040**. La instrucción ret 
 
 **¿Cuál es el problema?**. Lo que está ocurriendo es que necesitamos almacenar **2 direcciones de retorno**. Una se almacena en ra, pero para la otra necesitamos algo más. La solución es **La pila**
 
+## La Pila
+
 
 
 TODO
 
-
-* Solución: Pila
 * Cada subrutina su pila propia, intocable por otros
 * Ej. impresión de una cadena (doble nivel)
 * Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
