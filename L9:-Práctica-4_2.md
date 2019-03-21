@@ -245,6 +245,10 @@ sub2:	    la a0, msg_sub2
 
 **Ejecutamos** el programa. Ahora ya finaliza correctamente, e imprime los mensajes en la **consola**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-04.png)
+
+### Almacenando registros en la pila
+
 TODO
 
 * Ej. impresión de una cadena (doble nivel)
