@@ -140,7 +140,7 @@ addi sp, sp, -32
 .
 .
 . 
-#-- Instrucciones e la subrutina
+#-- Instrucciones de la subrutina
 .
 .
 .
@@ -151,10 +151,28 @@ ret
 
 TODO
 
-* Cada subrutina su pila propia, intocable por otros
 * Ej. impresión de una cadena (doble nivel)
 * Ejemplo: funcion len(), y palindromo() que llama a len(). Desde main() se llama a palindromo
 * Ejercicios?? procesar las operaciones de tipo: "num+num", donde num es una cadena que representa un numero, que se debe convertir a entero usando atoi. El prog. principal pide la operacion al usuario
+
+### Almacenamiento de la dirección de retorno
+
+Una vez creada la pila, lo primero que se hace es **almacenar el registro ra**, que contiene la **dirección de retorno** a la subrutina anterior. Este es el convenio empleado por el **compilador GCC**, del proyecto **GNU**, y es el que seguiremos nosotros. Antes de terminar la subrutina, se **recupera** este valor y se retorna. Así, el esquema de uso de la pila queda así:
+
+```asm
+#-- Comienzo subruina
+addi sp, sp, -32
+sw ra, 28(sp) #-- Guardar registro ra en la pila
+.
+#-- Instrucciones de la subrutina
+.
+#-- Fin de la subrutina
+lw ra, 28(sp) #-- Recurperar el registro ra de la pila
+addi sp, sp, 32
+ret
+```
+
+
 
 ## Actividades NO guiadas
 
