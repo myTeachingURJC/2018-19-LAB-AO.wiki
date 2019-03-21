@@ -300,7 +300,28 @@ Sin embargo... **¡El convenio lo prohibe!** ¡El valor de los registros estáti
 
 Para **guardar elementos** en la pila usamos otro registro, denominado **frame pointer**: fp. En realidad, el frame pointer es el **registro s0**. Salvo el almacenamiento de la dirección de retorno, siempre usaremos **s0 para acceder a la pila** (Y para cumplir con el convenio, el propio registro s0 lo tendremos que guardar en la pila también, para preservar su valor)
 
-Así, nuestras pilas siempre tendrán esta pinta:
+Así, nuestras **pilas** siempre tendrán esta pinta:
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-05.png)
+
+En las dos primeras posiciones se guardan los **registros ra** y **s0**, para preservar sus valores. El **frame pointer** (s0) se inicializará para apuntar al primer elemento. Cualquier acceso que hagamos a la pila lo haremos usando s0. La **plantilla** para el uso de la pila será la siguiente:
+
+```asm
+#-- Crear pila
+addi sp, sp, -32
+sw ra, 28(sp)  #-- Guardar direccion de retorno
+sw s0, 24(sp)  #-- Guardar s0 (fp)
+addi s0, sp, 28 #-- Inicializar fp
+
+#-- Nuestra subrutina
+							
+	
+#-- Recuperar la pila
+lw ra, 28(sp) ##-- Recuperar ra
+lw s0, 24(sp) ##-- Recuperar s0
+addi sp,sp, 32
+ret
+```
 
 (Dibujo)
 
