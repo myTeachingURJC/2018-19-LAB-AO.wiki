@@ -123,6 +123,8 @@ La Pila es una zona de memoria **variable**, situada en las **zonas altas**, y c
 
 Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
 
+### Creación y liberación de la pila en las subrutinas
+
 TODO
 
 * Cada subrutina su pila propia, intocable por otros
