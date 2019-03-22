@@ -42,7 +42,7 @@ Supongamos que tenemos el **programa principal** (que está en el nivel de profu
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/src/subrutina-1.svg?sanitize=true)
 
-**Lo que queremos conseguir** es que se comporte como se ha indicado: que se llame a la subrutina de **nivel 1**, esta a la de **nivel 2** y cuando termina, retorno al **nivel 1**, y al finalizar la de nivel 1, de vuelve al **programa principal**. Esto es lo que queremos
+**Lo que queremos conseguir** es que se comporte como se ha indicado: que se llame a la subrutina de **nivel 1**, esta a la de **nivel 2** y cuando la termine que retorne de nuevo al **nivel 1**, y al finalizar la de nivel 1, que vuelva al **programa principal**
 
 ### Ejemplo 1: Probando la profundidad 2
 
