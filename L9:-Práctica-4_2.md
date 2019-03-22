@@ -31,7 +31,7 @@
 * Divide y vencerás. Subrutinas de varios niveles
 * Ejemplo 1: dos niveles de encadenamiento. ¡No funciona!
 * Ejecución paso a paso para comprender el problema
-* 
+* La pila
 
 ## Introducción
 
