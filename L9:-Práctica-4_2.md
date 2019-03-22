@@ -28,7 +28,7 @@
 
 ## Guión para el profesor
 
-* TODO
+* Divide y vencerás. Subrutinas de varios niveles
 
 ## Introducción
 
