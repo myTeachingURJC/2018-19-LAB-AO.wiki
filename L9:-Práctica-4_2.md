@@ -35,6 +35,9 @@
 * Creación de la pila
 * Almacenamiento de la dirección de retorno (ra). Offset 28
 * Solucionando el problema del ejemplo 1
+* Otro uso de la pila: Almacenamiento de registros
+* Problema: Respetar el convenio de registros
+
 
 ## Introducción
 
