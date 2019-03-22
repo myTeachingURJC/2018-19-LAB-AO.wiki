@@ -6,7 +6,7 @@
 
 ### Práctica 1: Simulador RARs
 [L1: Práctica 1-1](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L1:-Practica-1). Rars  
-[L2: Práctica 1-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L2:-Pr%C3%A1ctica-1)  
+[L2: Práctica 1-2](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L2:-Pr%C3%A1ctica-1).  Ensamblador. Código máquina
 [L3: Práctica 1-3](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L3:-Pr%C3%A1ctica-1)  
 
 ### Práctica 2: Llamadas al sistema
