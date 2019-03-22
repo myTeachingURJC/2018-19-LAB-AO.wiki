@@ -11,6 +11,7 @@
 
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introducción](#introducci%C3%B3n)
+* [Factorial de 3 con subrutinas encadenadas](#factorial-de-3-con-subrutinas-encadenadas)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
