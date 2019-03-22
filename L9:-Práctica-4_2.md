@@ -32,6 +32,7 @@
 * Ejemplo 1: dos niveles de encadenamiento. ¡No funciona!
 * Ejecución paso a paso para comprender el problema
 * La pila. Mapa de memoria
+* Creación de la pila
 
 ## Introducción
 
