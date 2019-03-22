@@ -33,7 +33,8 @@
 * Ejecución paso a paso para comprender el problema
 * La pila. Mapa de memoria
 * Creación de la pila
-* Almacenamiento de la dirección de retorno. Offset 28
+* Almacenamiento de la dirección de retorno (ra). Offset 28
+* Solucionando el problema del ejemplo 1
 
 ## Introducción
 
