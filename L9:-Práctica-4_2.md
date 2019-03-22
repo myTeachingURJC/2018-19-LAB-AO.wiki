@@ -32,7 +32,7 @@
 
 ## Introducción
 
-Ya sabemos **dividir** nuestros programas en **dos partes**: el **programa principal** y una **subrutina**, que podemos llamar tantas veces como queramos, y que nos **devolverá el contro**l al punto siguiente desde donde fue invocada
+Ya sabemos **dividir** nuestros programas en **dos partes**: el **programa principal** y una **subrutina**, que podemos llamar tantas veces como queramos, y que nos **devolverá el control** al punto siguiente desde donde fue invocada
 
 Para abordar **problemas más complejos**, nos gustaría poder **dividir la subrutina**, a su vez, en **más subrutinas**. Así, tenemos una serie de subrutinas encadenadas. Las subrutinas que se llaman desde el programa principal, son de **nivel 1**. Las que se llaman desde el nivel 1, son de nivel 2, y así sucecivamente
 
