@@ -183,7 +183,7 @@ Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio
 
 ### Ejemplo 2: Solucionando el problema del ejemplo 1
 
-Ahora ya podemos **solucionar el problema** que nos encontramos en el ejemplo 2, y podemos encadenar 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es **crear una pila** para la subrutina del **nivel 1**, para almacenar el **registro ra**.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
+Ahora ya podemos **solucionar el problema** que nos encontramos en el **ejemplo 1**, y encadenar así 2 subrutinas, aunque la solución es válida para N subrutinas. Lo que tenemos que hacer es **crear una pila** para la subrutina del **nivel 1**, para almacenar el **registro ra**.  NO es necesario crearla para la subritina de nivel 2, porque la dirección de retorno se guarda en ra (y al ho haber más llamadas, no se modifica este registro)
 
 ```asm
 ## Probando dos llamadas a subrutina encadenadas
