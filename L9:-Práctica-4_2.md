@@ -37,6 +37,7 @@
 * Solucionando el problema del ejemplo 1
 * Otro uso de la pila: Almacenamiento de registros
 * Problema: Respetar el convenio de registros
+* Almacenamiento en la pila. Registro fp
 
 
 ## Introducción
