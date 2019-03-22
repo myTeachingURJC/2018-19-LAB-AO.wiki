@@ -31,8 +31,12 @@ fact(n) = n * fact(n-1), con n<=0 y fact(0) = 1
 
 Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un caso particular de las **subrutinas encadenadas** que vimos en la sesión anterior, por lo que tendremos que usar la **pila** para guardar las **direcciones de retorno** y los **registros** que se pasan como argumentos
 
-## Calculando el factorial de 3
+## Factorial de 3 con subrutinas encadenadas
 
+
+* Usar subrutinas encadenadas:  fact3, fact2, fact1, fact0  
+* Dibujo de la pila
+* Generalizar mediante recursión  
 
 TODO
 
