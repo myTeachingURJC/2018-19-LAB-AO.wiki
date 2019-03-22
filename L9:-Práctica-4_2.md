@@ -29,6 +29,7 @@
 ## Guión para el profesor
 
 * Divide y vencerás. Subrutinas de varios niveles
+* Ejemplo 1: dos niveles de encademiento. ¡No funciona!
 
 ## Introducción
 
