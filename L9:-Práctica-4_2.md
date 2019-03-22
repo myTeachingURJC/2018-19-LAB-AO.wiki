@@ -264,9 +264,9 @@ sub2:	    la a0, msg_sub2
 
 La otra función de la pila es **almacenar valores de los registros** para NO perderlos al llamar a una subrutina, y cumpliar así con el **convenio** de uso de los registros
 
-Vamos a ver primero **cuál es el problema**, y luego mostramos la solución. Como ejemplo usaremos la subrutina **print_linea** que hicimos en la sesión pasada, que imprime en la consola una línea de caracteres (#) de longitud determinada por el parámetro pasado por a0
+Vamos a ver primero **cuál es el problema**, y luego mostramos la solución. Como ejemplo usaremos la subrutina **print_linea** que hicimos en la sesión pasada, que imprime en la consola **una línea de caracteres (#)** de longitud determinada por el **parámetro a0**
 
-Queremos hacer una **subrutina** que imprima **dos líneas**, una del doble de longitud que la otra. La longitud de la corta se recibe como parámetro por **a0**, y se deberá llamar a **print_línea** para imprimir cada línea. El **esquema de esta subrutina** sería el siguiennte:
+Queremos hacer una **subrutina** que imprima **dos líneas**, una del **doble** de longitud que la otra. La longitud de la corta se recibe como parámetro por **a0**, y se deberá llamar a **print_línea** para imprimir cada línea. El **esquema de esta subrutina** sería el siguiennte:
 
 ```asm
 #--------------------------------------------------------
@@ -274,7 +274,7 @@ Queremos hacer una **subrutina** que imprima **dos líneas**, una del doble de l
 #-- Entradada:
 #--   a0: Longitud de la linea corta
 #--------------------------------------------------------
-print2:  
+linea2:  
 
     #-- Llama a Print-linea para imprimir linea corta
     jal print_linea
@@ -291,7 +291,7 @@ Al realizar la primera llamada a la subrutina print_linea, **perdemos** los valo
 Bien, podríamos pensar en solucionarlo guardando a0 en un **registro estático**, como por ejemplo s1:
 
 ```asm
-print2:  
+linea2:  
 
     #-- Guardar a0 en el registro estático s1
     mv s1, a0
@@ -345,7 +345,7 @@ Ahora ya podemos hacer el **programa** propuesto en los apartados anteriores. La
 #-- Valores de retorno:
 #--   Ninguno
 #-----------------------------------------------------
-lineas:
+linea2:
 	#-- Crear pila
 	addi sp, sp, -32
 	sw ra, 28(sp)  #-- Guardar direccion de retorno
@@ -383,7 +383,7 @@ El valor de **a0** se puede guardar en cualquiera de las **posiciones libres** d
 	.text
 
 	li a0, 10
-	jal lineas
+	jal linea2
 
 	#-- Terminar
 	li a7, 10
@@ -397,7 +397,7 @@ El valor de **a0** se puede guardar en cualquiera de las **posiciones libres** d
 #-- Valores de retorno:
 #--   Ninguno
 #-----------------------------------------------------
-lineas:
+linea2:
 	#-- Crear pila
 	addi sp, sp, -32
 	sw ra, 28(sp)  #-- Guardar direccion de retorno
