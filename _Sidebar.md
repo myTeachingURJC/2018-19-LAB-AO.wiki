@@ -23,7 +23,7 @@
 [L10: Práctica 4-3](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L10:-Pr%C3%A1ctica-4_3). Recursividad
 
 ### Práctica 5: Memoria dinámica
-[L11: Práctica 5]()
+[L11: Práctica 5](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5)
 
 ## Material de apoyo
 
