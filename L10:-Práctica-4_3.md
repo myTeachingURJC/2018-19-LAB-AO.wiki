@@ -396,10 +396,11 @@ factorial_rec:
         ret	
 ```
 
-El aspecto de la **pila**, cuando se alcanza el **nivel de profundidad 4**, es el siguiente:
+El aspecto de la **pila**, cuando se alcanza el **nivel de profundidad 4** se muestra en este dibujo:
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/src/recur-2.svg?sanitize=true)
 
+Con esta rutina ya podemos calcular el **factorial de cualquier número** pasado como parámetro
 
 TODO
 
