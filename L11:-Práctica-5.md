@@ -25,6 +25,10 @@
 
 TODO
 
+## El montículo (Heap)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/mapa-memoria.svg?sanitize=true)
+
 ## Actividades NO guiadas
 
 * TODO
