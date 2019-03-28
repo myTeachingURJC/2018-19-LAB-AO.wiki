@@ -304,15 +304,15 @@ fact0:  li a0, 1
 	ret
 ```
 
-(TODO)
-
-* Usar subrutinas encadenadas:  fact3, fact2, fact1, fact0  
-* Dibujo de la pila
-* Generalizar mediante recursión  
+Para calcular el factorial de 3 tenemos **4 subrutinas encadenadas** (4 niveles de profundidad): fact3, fact2, fact1 y fact0. Su representación en memoria sería la siguiente: 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/src/recur-1.svg?sanitize=true)
 
+Al **ejecutar** el programa se imprime el resultado correcto: **6**
+
 TODO
+
+* Generalizar mediante recursión  
 
 ## Actividades NO guiadas
 
