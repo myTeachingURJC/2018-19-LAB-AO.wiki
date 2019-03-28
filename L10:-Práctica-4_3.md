@@ -39,6 +39,8 @@ Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un cas
 * Dibujo de la pila
 * Generalizar mediante recursión  
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/src/recur-1.svg?sanitize=true)
+
 TODO
 
 ## Actividades NO guiadas
