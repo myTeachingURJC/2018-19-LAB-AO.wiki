@@ -400,9 +400,9 @@ El aspecto de la **pila**, cuando se alcanza el **nivel de profundidad 4** se mu
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/src/recur-2.svg?sanitize=true)
 
-Con esta rutina ya podemos calcular el **factorial de cualquier número** pasado como parámetro
+Aunque es una única subrutina y el código se comparte, cada vez que se realiza una llamada a sí misma es equivalente a la llamada a otra subrutina. Cada nivel tiene la información guardada en su **propia pila**, que nadie modifica
 
-TODO
+Con esta rutina ya podemos calcular el **factorial de cualquier número** pasado como parámetro
 
 ## Actividades NO guiadas
 
