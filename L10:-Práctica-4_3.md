@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 05-Abril-2019
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a hacer subrutinas recursivas en ensamblador
+  * Terminar los ejercicios pendientes de la práctica 4
 
 ## Contenido
 
