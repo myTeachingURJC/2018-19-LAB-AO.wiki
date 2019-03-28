@@ -121,6 +121,8 @@ fact0:  li a0, 1
 	ret
 ```
 
+Esto lo repetimos. Para calcular el **factorial de 2** definimos la subrutina **fact2** que realiza la operación **2 * fact1**
+
 * Usar subrutinas encadenadas:  fact3, fact2, fact1, fact0  
 * Dibujo de la pila
 * Generalizar mediante recursión  
