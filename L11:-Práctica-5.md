@@ -27,6 +27,8 @@ TODO
 
 ## El montículo (Heap)
 
+El **montículo** es la zona de la memoria destinada a la **reserva dinámica**. Es una zona que **crece hacia arriba** (hacia direcciones altas) y al igual que la pila, va variando su tamaño. El **mapa de memoria** que incluye todas las zonas que ya conocemos es este 
+
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/mapa-memoria.svg?sanitize=true)
 
 ## Actividades NO guiadas
