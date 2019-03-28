@@ -36,6 +36,11 @@ El montículo, en el simulador RARs, se encuentra situado a partir de la direcci
 
 ### Reserva dinámica de memoria
 
+La **reserva de memoria** la realizamos invocando el **servio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0
+
+(Ejemplo: Reserva de un entero)   
+(Ejemplo: Almacenamiento de una lista de números)  
+
 TODO
 
 ## Actividades NO guiadas
