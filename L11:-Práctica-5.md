@@ -32,6 +32,12 @@ El **montículo** es la zona de la memoria destinada a la **reserva dinámica**.
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/mapa-memoria.svg?sanitize=true)
 
+El montículo, en el simulador RARs, se encuentra situado a partir de la dirección 0x1004000. Es una zona de memoria que **controla el sistema operativo**, y por tanto tenemos que usar una **llamada al sistema** para reservar la memoria dinámica que queramos usar
+
+### Reserva dinámica de memoria
+
+TODO
+
 ## Actividades NO guiadas
 
 * TODO
