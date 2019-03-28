@@ -68,7 +68,8 @@ fact0:  li a0, 1
 Ahora, a partir de fact0, ya podemos calcular el **factorial de 1** como: 1 * fact0. La subrutina para hacer este cálculo la llamamos **fact1**. Ahora, como hay que realizar un salto a la subrutina fact0, es necesario **crear la pila** para almacenar la **dirección de retorno**. El frame pointer (s0) no lo estamos usando y no sería necesario guardarlo en la pila, sin embargo lo haremos porque más adelante lo necesitaremos
 
 ```asm
-# Subrutina para calcular el factorial de 1
+# Programa para calcular el factorial de 1,
+# llamando a la subrutina fact0
 
 	.text
 	
