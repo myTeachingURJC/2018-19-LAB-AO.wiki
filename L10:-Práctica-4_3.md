@@ -36,7 +36,34 @@ Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un cas
 
 Antes de aprender a hacer **subrutinas recursivas** en ensamblador vamor a hacer un ejemplo del **cálculo del factorial de 3** usando **subrutinas encadenadas**. Para calcular el **factorial de 3**, necesitamos una subrutina que calcule el **factorial de 2**. Para calcular el factorial de 2, necesitamos otra que calcule el **factorial de 1**. Por último, para calcular el factorial de 1 necesitamos una que calcule el **factorial de 0**
 
-Vamos a empezar por la que calcula el factorial 0. La llamamos **fact0**. Y es muy sencilla. Es una subrutina que sólo tiene que devolver el **valor 1**, porque el **factorial de 0 es 1**.
+Vamos a empezar por la que calcula el factorial 0. La llamamos **fact0**. Y es muy sencilla. Es una subrutina que sólo tiene que devolver el **valor 1**, porque el **factorial de 0 es 1**
+
+```asm
+# Subrutina para calcular el factorial de 0
+
+	.text
+	
+	#-- Llamar a la subrutina de calculo
+	#-- del factorial de 0
+	jal fact0
+	
+	#-- El resultado se devuelve por a0
+	#-- Lo imprimimos por la consola
+	li a7, 1
+	ecall   # PrintInt
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+	
+#----------------------------------------------
+#-- Subrutina para calcular el factorial de 0
+#-- Entradas: NINGUNA
+#-- Devuelve: 1
+#---------------------------------------------
+fact0:  li a0, 1
+	ret
+```
 
 * Usar subrutinas encadenadas:  fact3, fact2, fact1, fact0  
 * Dibujo de la pila
