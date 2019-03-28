@@ -312,6 +312,8 @@ Al **ejecutar** el programa se imprime el resultado correcto: **6**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/recur-01.png)
 
+## Factorial de 3 con subrutina recursiva
+
 TODO
 
 * Generalizar mediante recursión  
