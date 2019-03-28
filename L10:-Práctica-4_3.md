@@ -310,6 +310,8 @@ Para calcular el factorial de 3 tenemos **4 subrutinas encadenadas** (4 niveles 
 
 Al **ejecutar** el programa se imprime el resultado correcto: **6**
 
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/recur-01.png)
+
 TODO
 
 * Generalizar mediante recursión  
