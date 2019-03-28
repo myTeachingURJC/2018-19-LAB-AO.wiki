@@ -123,6 +123,41 @@ fact0:  li a0, 1
 
 Esto lo repetimos. Para calcular el **factorial de 2** definimos la subrutina **fact2** que realiza la operación **2 * fact1**
 
+```asm
+#---------------------------------------------
+#-- Subrutina para calcular el factorial de 2
+#-- Entradas: NINGUNA
+#-- Devuelve: a0 = 2 * fact1
+#----------------------------------------------
+fact2:  #-- Como vamos a llamar a una subrutina, 
+        #-- hay que almacenar la direccion de retorno
+        #-- en la pila
+        addi sp, sp, -32
+        sw ra, 28(sp)
+        sw s0, 24(sp)
+        addi s0, s0, 28
+        
+        #----- Calcular el factorial: 2 * fact1
+        
+        #-- Calcular el factorial de 0
+        jal fact1
+        
+        #----- Multiplcar por 2
+        #- a0 = a0 * 2
+        li t0, 2
+        mul a0, a0, t0
+      
+        #-- Recuparar pila y retornar  
+        lw ra, 28(sp)
+        lw s0, 24(sp)
+        addi sp, sp, 32
+        ret	
+```
+
+Y por último, para calcular el **factorial de 3**, definimos la **subrutina fact3** que hace el cálculo **3 * fact2**
+
+(TODO)
+
 * Usar subrutinas encadenadas:  fact3, fact2, fact1, fact0  
 * Dibujo de la pila
 * Generalizar mediante recursión  
