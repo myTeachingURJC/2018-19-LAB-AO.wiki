@@ -398,11 +398,10 @@ factorial_rec:
 
 El aspecto de la **pila**, cuando se alcanza el **nivel de profundidad 4**, es el siguiente:
 
-(dibujo)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L10/src/recur-2.svg?sanitize=true)
+
 
 TODO
-
-* Generalizar mediante recursión  
 
 ## Actividades NO guiadas
 
