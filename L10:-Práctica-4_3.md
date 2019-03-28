@@ -3,7 +3,7 @@
 # Sesión Laboratorio 10: Práctica 4-3
 
 * **Tiempo**: 2h
-* **Fecha**: Viernes, 29-Marzo-2019
+* **Fecha**: Viernes, 05-Abril-2019
 * **Objetivos de la sesión**:
   * TODO
 
