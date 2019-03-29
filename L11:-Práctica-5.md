@@ -42,7 +42,7 @@ La **reserva de memoria** la realizamos invocando el **servio 9** del **sistema 
 
 ### Ejemplo 1: Reserva de una palabra
 
-En nuetro primer **ejemplo** reservaremos una **palabra** (4 bytes) y almacenaremos el valor **0xCACABACA**. El programa es el siguiente:
+En nuestro primer **ejemplo** reservaremos una **palabra** (4 bytes) y almacenaremos el valor **0xCACABACA**. El programa es el siguiente:
 
 ```asm
 #-- Ejemplo de memoria dinamica
