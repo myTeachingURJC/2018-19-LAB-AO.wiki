@@ -124,6 +124,7 @@ Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **a
 
 (TODO)
 
+(Lista para los ejemplos: Nodos de 2 palabras: next y value. Almacenamiento de números de 32 bits)  
 (Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
