@@ -331,11 +331,47 @@ En este dibujo se muestra el **Heap**, y cómo la lista creada está mapeada en 
 
 ### Recorriendo la lista
 
-Una vez que la lista está creada, la siguiete operación es recorrerla, por ejemplo para imprimir los valores en la consola. Veremos ejemplos de cómo imprimir la lista de dos formas: iterativa y recursiva
+Una vez que la lista está creada, la siguiete operación es **recorrerla**, por ejemplo para imprimir los valores en la consola. Veremos ejemplos de cómo imprimir la lista de dos formas: iterativa y recursiva
+
+Implementaremos la subrutina **print_list**, que recibe como parámetro por **a0** la dirección de la **lista a imprimir**, y **NO** devuelve ningún valor de retorno. 
 
 #### Recorriendo la lista de manera iterativa
 
-(Listas: Recorrer la lista de forma recursiva)  
+Para recorrer la lista de forma **iterativa**, hacemos un bucle que vaya actualizando el valor de a0, para ir apuntando a los siguientes nodos. Sólo hay que dar el valor del campo **next a a0** en cada iteración. Esta subrutina **no necesita pila**, ya que no se realiza ninguna llamada a otras subrutinas, ni tampoco es preciso preservar ningún valor de registros en ella
+
+```asm
+print_list:
+
+	#-- Si la lista es null, se termina
+	beq a0, zero, fin_print
+	
+	#-- Preservar a0 en t0
+	mv t0, a0
+	
+	#-- Imprimir el valor del nodo actual
+	lw a0, 4(a0) #-- a0 = value
+	li a7, 1
+	ecall    #-- PrintInt
+	
+	#-- Imprimir un espacio para separar los valores
+	li a0, ' '
+	li a7, 11
+	ecall  #-- PrintChar
+	
+	
+	#-- Apuntar al siguiente nodo
+	mv a0, t0
+	lw a0, 0(a0)  #-- a0 = next
+	b print_list
+	
+fin_print:
+	ret
+```
+
+#### Recorriendo la lista de manera recursiva
+
+
+
 
 TODO
 
