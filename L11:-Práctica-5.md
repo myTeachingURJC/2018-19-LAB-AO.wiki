@@ -132,7 +132,7 @@ Como ejemplo vamos a trabajar con una lista en la que sus nodos ocupan **8 bytes
 
 Empezamos creando la **subrutina node_create** para crear un nodo e inicializar su **campo value** con un valor inicial. Por defecto haremos que el puntero **next** valga 0 (último elemento). La subrutina recibe el **valor inicial **por **a0** y reserva **8 bytes** de memoria para almacenar sus dos campos: next y value.  El campo next lo inciializa a 0 y el campo value con el parámetro pasado por a0. Se devuelve por a0 la dirección del nodo
 
-En la subrutina se ha creado una **pila** para almacenar el valor a0 y no perderlo al realizar la llamada al sistema de reserva de memoria. Aunque sólo necesitamos la pila para almacenar ese valor, es común crear una pila completa: guardando ra y s0, aunque no es necesario
+En la subrutina se ha creado una **pila** para almacenar el **valor de a0** y no perderlo al realizar la llamada al sistema de reserva de memoria. Aunque sólo necesitamos la pila para almacenar ese valor, es común crear una pila completa: guardando ra y s0, aunque no es necesario
 
 ```asm
 #-- Ejemplo de creacion de un nodo de la lista
