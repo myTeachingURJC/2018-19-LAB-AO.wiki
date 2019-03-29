@@ -82,7 +82,6 @@ Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **
 	sw t1, 4(a0)
 	
 	#-- Reservar el segundo bloque de 10 bytes
-	#-- Reservar el primer bloque de 10 bytes
 	li a0, 10
 	li a7, 9   #-- Sbrk
 	ecall
@@ -99,6 +98,11 @@ Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **
 	ecall
 ```
 
+Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/dinamica-02.png)
+
+Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección múltiplo de 4
 
 (Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
