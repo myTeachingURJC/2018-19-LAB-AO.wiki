@@ -323,7 +323,11 @@ Lo **ejecutamos**. Introducimos los valores de prueba 1, 2 y 3, y un 0 al final 
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/list-02.png)
 
-(Dibujo heap)
+En este dibujo se muestra el **Heap**, y cómo la lista creada está mapeada en él
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-04.svg)
+
+### Recorriendo la lista
 
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
