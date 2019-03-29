@@ -207,13 +207,12 @@ node_create:
 
 En el **programa principal** creamos un nodo con el valor **0xCACABACA**. Lo **ejecutamos** y echamos un vistazo al **Heap**. Efectivamente ahí vemos los datos almacenados en el nodo
 
-(screenshot)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/list-01.png)
 
+### Creando la lista
 
 (TODO)
 
-(Lista para los ejemplos: Nodos de 2 palabras: next y value. Almacenamiento de números de 32 bits)  
-(Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
 
