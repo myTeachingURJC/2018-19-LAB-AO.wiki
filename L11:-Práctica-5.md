@@ -38,8 +38,13 @@ El montículo, en el simulador RARs, se encuentra situado a partir de la direcci
 
 La **reserva de memoria** la realizamos invocando el **servio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0
 
-(Ejemplo: Reserva de un entero)   
-(Ejemplo: Almacenamiento de una lista de números)  
+(Ejemplo: Reserva de un entero: para comprobar la dirección asignada)
+
+(Ejemplo: Reserva de dos bloques de 10 bytes, con almacenamiento de 2 palabras)
+
+(Listas: creacion de una lista de numeros)  
+(Listas: Recorrer la lista de forma recursiva)  
+(Listas: Recorrer la lista de manera iterativa)  
 
 TODO
 
