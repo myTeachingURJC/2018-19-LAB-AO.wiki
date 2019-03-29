@@ -111,6 +111,8 @@ Así es como queda el **HEAP** al ejecutar el programa
 
 ## Listas enlazadas
 
+La **memoria dinámica** la usamos para construir **estructuras de datos**, cuyo **tamaño es variable** con la ejecución del programa. Ejemplo de estructuras de datos son las listas, colas, pilas, árboles, etc.
+
 (Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
