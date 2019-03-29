@@ -20,6 +20,7 @@
   * [Creando un nodo](#creando-un-nodo)
   * [Creando la lista](#creando-la-lista)
   * [Recorriendo la lista](#recorriendo-la-lista)
+    * [Recorriendo la lista de manera iterativa](#recorriendo-la-lista-de-manera-iterativa)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
