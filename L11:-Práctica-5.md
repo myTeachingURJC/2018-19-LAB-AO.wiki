@@ -104,6 +104,8 @@ Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
 
 Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección **múltiplo de 4**
 
+(Dibujo)
+
 ## Listas enlazadas
 
 (Listas: creacion de una lista de numeros)  
