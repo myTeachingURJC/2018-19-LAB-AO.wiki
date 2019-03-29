@@ -19,6 +19,7 @@
   * [Lista de ejemplo](#lista-de-ejemplo)
   * [Creando un nodo](#creando-un-nodo)
   * [Creando la lista](#creando-la-lista)
+  * [Recorriendo la lista](#recorriendo-la-lista)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
