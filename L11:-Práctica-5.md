@@ -126,9 +126,7 @@ En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es
 
 Como ejemplo vamos a trabajar con una lista en la que sus nodos ocupan **8 bytes**: dos palabras. Una es el **puntero** al siguiente elemento (next) y la otra contiene un **número entero** (value)
 
-
-
-(dibujo estructura)
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-02.svg?sanitize=true)
 
 (TODO)
 
