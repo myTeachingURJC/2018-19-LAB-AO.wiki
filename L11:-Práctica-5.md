@@ -5,11 +5,11 @@
 * **Tiempo**: 2h
 * **Fecha**: Viernes, 12-Abril-2019
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a manejar la memoria dinámica
+  * Comprender el funcionamiento de las listas enlazadas
 
 ## Contenido
 
-* [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introducción](#introducci%C3%B3n)
 * [El montículo (heap)](#el-mont%C3%ADculo-heap)
 * [Reserva dinámica de memoria](#reserva-din%C3%A1mica-de-memoria)
@@ -22,15 +22,10 @@
   * [Recorriendo la lista](#recorriendo-la-lista)
     * [Recorriendo la lista de manera iterativa](#recorriendo-la-lista-de-manera-iterativa)
     * [Recorriendo la lista de manera recursiva](#recorriendo-la-lista-de-manera-recursiva)
-* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
-
-## Guión para el profesor
-
-* TODO
 
 ## Introducción
 
