@@ -68,6 +68,7 @@ Lo **ejecutamos** y observamos los **registros**. La dirección asignada la vemo
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/dinamica-01.png)
 
+### Ejemplo 2: Reserva de dos bloques de 10 bytes
 
 (Ejemplo: Reserva de dos bloques de 10 bytes, con almacenamiento de 2 palabras)
 
