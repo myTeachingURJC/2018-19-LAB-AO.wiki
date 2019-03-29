@@ -16,7 +16,7 @@
   * [Ejemplo 1: reserva de una palabra](#ejemplo-1-reserva-de-una-palabra)
   * [Ejemplo 2: Reserva de un bloque de 10 bytes](#ejemplo-2-reserva-de-dos-bloques-de-10-bytes)
 * [Listas enlazadas](#listas-enlazadas)
-  
+  * [Lista de ejemplo](#lista-de-ejemplo)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
