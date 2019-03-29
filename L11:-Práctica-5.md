@@ -102,7 +102,9 @@ Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/dinamica-02.png)
 
-Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección múltiplo de 4
+Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección **múltiplo de 4**
+
+## Listas enlazadas
 
 (Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
