@@ -104,7 +104,9 @@ Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
 
 Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección **múltiplo de 4**
 
-(Dibujo)
+Así es como queda el **HEAP** al ejecutar el programa
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/heap-01.svg)
 
 ## Listas enlazadas
 
