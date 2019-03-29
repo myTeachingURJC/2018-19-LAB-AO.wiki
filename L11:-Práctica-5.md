@@ -128,6 +128,88 @@ Como ejemplo vamos a trabajar con una lista en la que sus nodos ocupan **8 bytes
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-02.svg?sanitize=true)
 
+### Creando un nodo
+
+Empezamos creando la **subrutina node_create** para crear un nodo e inicializar su **campo value** con un valor inicial. Por defecto haremos que el puntero **next** valga 0 (último elemento). La subrutina recibe el **valor inicial **por **a0** y reserva **8 bytes** de memoria para almacenar sus dos campos: next y value.  El campo next lo inciializa a 0 y el campo value con el parámetro pasado por a0. Se devuelve por a0 la dirección del nodo
+
+En la subrutina se ha creado una **pila** para almacenar el valor a0 y no perderlo al realizar la llamada al sistema de reserva de memoria. Aunque sólo necesitamos la pila para almacenar ese valor, es común crear una pila completa: guardando ra y s0, aunque no es necesario
+
+```asm
+#-- Ejemplo de creacion de un nodo de la lista
+	
+	.text
+	
+#----------------------------
+#-- Programa principal
+#----------------------------	
+main:	
+	
+	# -- Crear el primer nodo de la lista
+	li a0, 0xCACABACA
+	jal node_create 
+	
+	#-- En s0 almacenamos la cabeza de la lista
+	mv s0, a0
+	
+	#-- Terminar
+	li a7, 10
+	ecall  #-- Exit
+	
+
+#--------------------------------------------------
+#-- Crear un nodo de la lista
+#-- e inicializarlo con un valor 
+#-- ENTRADAS:
+#--   a0: Numero entero a almacenar en el nodo
+#-- DEVUELVE:
+#--   a0: Direccion del nodo creado
+#--------------------------------------------------
+#-- Estructura del nodo
+#--  offset 0:  Next
+#--  offset 4:  Valor
+#---------------------------------------------------
+node_create:
+	
+	#-- Crear la pila para almacenar a0
+	#-- Aunque no es necesario, creamos la pila con la
+	#-- estructura habitual: guardando ra y s0
+	addi sp, sp, -32
+	sw ra, 28(sp)
+	sw s0, 24(sp)
+	addi s0, sp, 28
+	
+	#-- Almacenar a0 en la pila
+	sw a0, -20(s0)
+	
+	#-- Reservar 8 bytes de memoria dinamica (2 bytes)
+	li a0, 8  #-- Bytes a reservar
+	li a7, 9
+	ecall
+	
+	#-- a0 contiene la direccion del nuevo nodo creado
+	
+	#-- Recuperar valor de inicializacion de la pila
+	lw t0, -20(s0)
+	
+	#-- a0 contiene la direccion del nodo reservado
+	#-- Por defecto el next esta a 0:
+	sw zero, 0(a0)
+	
+	#-- Almacenar el valor en el nodo creado
+	sw t0, 4(a0)
+	
+	#-- Recperar la pila
+	lw ra,28(sp)
+	lw s0,24(sp)
+	addi sp, sp, 32
+	ret
+```
+
+En el **programa principal** creamos un nodo con el valor **0xCACABACA**. Lo **ejecutamos** y echamos un vistazo al **Heap**. Efectivamente ahí vemos los datos almacenados en el nodo
+
+(screenshot)
+
+
 (TODO)
 
 (Lista para los ejemplos: Nodos de 2 palabras: next y value. Almacenamiento de números de 32 bits)  
