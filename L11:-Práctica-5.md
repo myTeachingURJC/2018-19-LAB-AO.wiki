@@ -16,6 +16,7 @@
   * [Ejemplo 1: reserva de una palabra](#ejemplo-1-reserva-de-una-palabra)
   * [Ejemplo 2: Reserva de un bloque de 10 bytes](#ejemplo-2-reserva-de-dos-bloques-de-10-bytes)
 * [Listas enlazadas](#listas-enlazadas)
+  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
@@ -118,6 +119,8 @@ Una de las **estructuras básicas** es la [lista enlazada](https://es.wikipedia.
 Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **apunta** hacia otro nodo. Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-01.svg?sanitize=true)
+
+### Lista de ejemplo
 
 (TODO)
 
