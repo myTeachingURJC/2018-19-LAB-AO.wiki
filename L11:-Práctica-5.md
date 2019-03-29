@@ -369,11 +369,15 @@ fin_print:
 	ret
 ```
 
-(Pantallazo ejecución)
+El **programa completo** está aquí: [list-03.s](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/examples/list-03.s)
+
+Lo **ejecutamos**. Esta es la salida cuando introducimos los valores 1,2,3 desde la consola (y 0 al final). Por la manera en que se ha creado la lista, y cómo se recorre, los números se imprimen en **orden inverso** a como han sido introducidos
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/list-03.png)
 
 #### Recorriendo la lista de manera recursiva
 
-Para recorrer la lista de forma recursiva sí necesitamos la pila, para ir almacenando los valores de la dirección de retorno. El código es el siguiente:
+Para **recorrer** la lista de forma **recursiva** sí necesitamos **la pila**, para ir almacenando los valores de la dirección de retorno. El **código** es el siguiente:
 
 ```asm
 #--------------------------------------------
@@ -426,12 +430,13 @@ print_list_recur:
 	ret
 ```
 
+El **programa completo** está aquí: [list-04.s](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/examples/list-04.s)
 
-TODO
+La salida es la misma que en el caso anterior
 
 ## Actividades NO guiadas
 
-* TODO
+* Se propone como **ejercicio** modificar la subrutina que recorre la lista de manera **recursiva** para que los valores de los números se impriman en el **mismo orden** en el que se ha creado la lista. Es decir, que si introducimos los valores 1,2,3,0, en la consola debe aparecer: 1 2 3
 
 # Autores
 
