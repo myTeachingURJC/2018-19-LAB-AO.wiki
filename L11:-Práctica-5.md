@@ -215,7 +215,11 @@ En el **programa principal** creamos un nodo con el valor **0xCACABACA**. Lo **e
 
 ### Creando la lista
 
+(Explicacion creacion de lista, por la cabeza)
+
 (TODO)
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/list-02.png)
 
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
