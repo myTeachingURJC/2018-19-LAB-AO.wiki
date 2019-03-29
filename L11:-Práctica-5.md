@@ -115,6 +115,12 @@ La **memoria dinámica** la usamos para construir **estructuras de datos**, cuyo
 
 Una de las **estructuras básicas** es la [lista enlazada](https://es.wikipedia.org/wiki/Lista_enlazada). Usaremos una **lista simplemente enlazada** para aprender cómo implementarla en el ensamblador del RISC-V. 
 
+Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **apunta** hacia otro nodo. Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
+
+![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-01.svg?sanitize=true)
+
+(TODO)
+
 (Listas: creacion de una lista de numeros)  
 (Listas: Recorrer la lista de forma recursiva)  
 (Listas: Recorrer la lista de manera iterativa)  
