@@ -215,7 +215,11 @@ En el **programa principal** creamos un nodo con el valor **0xCACABACA**. Lo **e
 
 ### Creando la lista
 
-(Explicacion creacion de lista, por la cabeza)
+Para **crear la lista** pediremos números al usuario por la consola y se irán añadiendo por la **cabeza** de la lista. Cuando el usuario introduzca el **número 0** se terminará. Usaremos el registro **s0**, en el programa princpal, para **apuntar** a la **cabeza de la lista**, que contiene el último elemento introducido
+
+Para **añadir un número a la lista** hsólo hay que **crear un nodo nuevo**, pasando como argumentos el **número** introducido por el usuario y el puntero a la **cabeza de la lista**. De esta forma, el campo next apuntará al siguiente nodo. La dirección del nodo creado será la **nueva cabeza** de la lista, y la guardaremos en **s0**
+
+(Dibujo)
 
 (TODO)
 
