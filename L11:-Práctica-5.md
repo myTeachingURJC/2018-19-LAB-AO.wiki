@@ -120,7 +120,15 @@ Los elementos de la lista se denominan **nodos** y en ellos hay un campo que **a
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/Lista-01.svg?sanitize=true)
 
+En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es un **puntero**. Contiene la dirección de memoria en donde se encuentra almacenado el siguiente nodo. Un **valor de 0** (null) indica que es **el último**
+
 ### Lista de ejemplo
+
+Como ejemplo vamos a trabajar con una lista en la que sus nodos ocupan **8 bytes**: dos palabras. Una es el **puntero** al siguiente elemento (next) y la otra contiene un **número entero** (value)
+
+
+
+(dibujo estructura)
 
 (TODO)
 
