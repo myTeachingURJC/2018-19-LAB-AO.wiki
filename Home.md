@@ -11,8 +11,11 @@
 
 # Contenidos
 
-TODO
-
+* **Práctica 1**: El simulador RARS. Ensamblador. Formato de instrucciones
+* **Práctica 2**: Llamadas al sistema. Segmento de código. Segmento de datos
+* **Práctica 3**: Bucles. Saltos condicionales
+* **Práctica 4**: Llamada a subrutinas. Pila. Recursividad
+* **Práctica 5**: Memoria dinámica. Listas
 
 # Profesores
 
