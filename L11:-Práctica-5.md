@@ -369,9 +369,62 @@ fin_print:
 	ret
 ```
 
+(Pantallazo ejecución)
+
 #### Recorriendo la lista de manera recursiva
 
+Para recorrer la lista de forma recursiva sí necesitamos la pila, para ir almacenando los valores de la dirección de retorno. El código es el siguiente:
 
+```asm
+#--------------------------------------------
+#-- Impriimir la lista
+#-- La lista se recorre de manera RECURSIVA
+#-- ENTRADAS:
+#--   a0: Puntero a la cabeza de la lista
+#-- DEVUELVE:
+#--   nada
+#--------------------------------------------
+print_list:
+
+	#-- Si la lista No es Null procesarla
+	bne a0, zero, print_list_recur
+	
+	#-- La lista es null: terminar
+	ret
+
+print_list_recur:
+	#-- Crear la pila
+	addi sp, sp, -32
+	sw ra, 28(sp)
+	sw s0, 24(sp)
+	addi s0, sp, 28
+				
+	#-- Preservar a0 en t0
+	mv t0, a0
+	
+	#-- Imprimir el valor del nodo actual
+	lw a0, 4(a0) #-- a0 = value
+	li a7, 1
+	ecall    #-- PrintInt
+	
+	#-- Imprimir un espacio para separar los valores
+	li a0, ' '
+	li a7, 11
+	ecall  #-- PrintChar
+	
+	#-- Meter en a0 la direccion del siguiente nodo
+	mv a0, t0
+	lw a0, 0(a0)  #-- a0 = next
+	
+	#-- Imprimir esa lista
+	jal print_list
+	
+	#-- Recuperar la pila
+	lw ra, 28(sp)
+	lw s0, 24(sp)
+	addi sp, sp, 32
+	ret
+```
 
 
 TODO
