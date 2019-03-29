@@ -330,8 +330,11 @@ En este dibujo se muestra el **Heap**, y cómo la lista creada está mapeada en 
 
 ### Recorriendo la lista
 
+Una vez que la lista está creada, la siguiete operación es recorrerla, por ejemplo para imprimir los valores en la consola. Veremos ejemplos de cómo imprimir la lista de dos formas: iterativa y recursiva
+
+#### Recorriendo la lista de manera iterativa
+
 (Listas: Recorrer la lista de forma recursiva)  
-(Listas: Recorrer la lista de manera iterativa)  
 
 TODO
 
