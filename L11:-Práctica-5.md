@@ -12,6 +12,7 @@
 * [Guión para el profesor](#gui%C3%B3n-para-el-profesor)
 * [Introducción](#introducci%C3%B3n)
 * [El montículo (heap)](#el-mont%C3%ADculo-heap)
+* [Reserva dinámica de memoria](#reserva-din%C3%A1mica-de-memoria)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
