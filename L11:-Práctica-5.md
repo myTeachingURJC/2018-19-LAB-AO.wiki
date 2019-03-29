@@ -148,6 +148,7 @@ main:
 	
 	# -- Crear el primer nodo de la lista
 	li a0, 0xCACABACA
+	mv a1, zero  #-- Next = 0
 	jal node_create 
 	
 	#-- En s0 almacenamos la cabeza de la lista
@@ -163,6 +164,7 @@ main:
 #-- e inicializarlo con un valor 
 #-- ENTRADAS:
 #--   a0: Numero entero a almacenar en el nodo
+#--   a1: Puntero al siguiente elemento
 #-- DEVUELVE:
 #--   a0: Direccion del nodo creado
 #--------------------------------------------------
@@ -194,8 +196,8 @@ node_create:
 	lw t0, -20(s0)
 	
 	#-- a0 contiene la direccion del nodo reservado
-	#-- Por defecto el next esta a 0:
-	sw zero, 0(a0)
+	#-- Inicializar next
+	sw a1, 0(a0)
 	
 	#-- Almacenar el valor en el nodo creado
 	sw t0, 4(a0)
