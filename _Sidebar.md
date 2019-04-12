@@ -25,6 +25,10 @@
 ### Práctica 5: Memoria dinámica
 [L11: Práctica 5](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/L11:-Pr%C3%A1ctica-5)
 
+### Ejercicios
+
+[Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)
+
 ## Material de apoyo
 
 [Simulador RARS](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
