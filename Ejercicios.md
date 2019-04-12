@@ -10,7 +10,6 @@
 ## Contenido
 
 * [Prueba 1](#prueba-1)
-* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
