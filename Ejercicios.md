@@ -9,7 +9,7 @@
  
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)
+* [Prueba 1](#prueba-1)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
