@@ -27,15 +27,15 @@ Programar una función para el RISC-V para realizar la **suma** de una **lista d
 
 El **programa principal** deberá llamar a la función de suma, imprimir el resutlado en la consola y terminar
 
-Se pide:
+**Se pide**:
 
 ### Programa suma_i.s: algoritmo iterativo
 
-Implementar la función suma usando un algoritmo iterativo. El programa completo (programa principal + subrutina) debe estar almacenado en el fichero suma_i.s
+Implementar la función suma usando un **algoritmo iterativo**. El programa completo (programa principal + subrutina) debe estar almacenado en el fichero **suma_i.s**
 
 ### Programa suma_r.s: Algoritmo recursivo
 
-Implementar la función de suma usando un algoritmo recursivo. El programa completo (programa principal + subrutina) debe estar almacenado en el fichero suma_r.s
+Implementar la función de suma usando un **algoritmo recursivo**. El programa completo (programa principal + subrutina) debe estar almacenado en el fichero **suma_r.s**
 
 
 # Autores
