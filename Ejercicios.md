@@ -11,7 +11,7 @@
 
 * [Prueba 1](#prueba-1)
   * [Enunciado](#enunciado)
-  * [Soluciones]()
+  * [Soluciones](#soluciones)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
