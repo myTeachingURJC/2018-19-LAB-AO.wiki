@@ -14,6 +14,7 @@
   * [Soluciones](#soluciones)
 * [Secuencia de Fibonnacci](#secuencia-de-fibonacci)
   * [Enunciado](#enunciado-1)
+  * [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
