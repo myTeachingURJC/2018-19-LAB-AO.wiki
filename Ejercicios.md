@@ -216,7 +216,7 @@ Realizar un programa para calcular el **término n-ésimo** de la **secuencia de
   * Si n >=2, F(n) = F(n-1) + F(n-2)
 
 Así, por ejemplo, F(0) = 1,  F(1) = 1, F(2) = 2, F(3) = 3, F(4) = 5, ..., F(16) = 1597, ...
-La subrutina que implementa esta función debe llamar **fibo**
+La subrutina que implementa esta función se debe llamar **fibo**
 
 ### Solución
 
