@@ -202,6 +202,22 @@ suma_recursiva:
         ret
 ```
 
+## Secuencia de Fibonacci
+
+### Enunciado
+
+Realizar un programa para calcular el **término n-ésimo** de la **secuencia de fibonacci**, de forma **recursiva**. El programa principal deberá pedir al usuario el número (n) con el que se llamará a la subrutina de cálculo del valor de ese término, se imprimirá su valor en la consola y se terminará
+
+* **Función de fibonacci**: F(n). Su comportamiento se define recursivamente de esta manera:
+  * Si n < 2, F(n) = 1
+  * Si n >=2, F(n) = F(n-1) + F(n-2)
+
+Así, por ejemplo, F(0) = 1,  F(1) = 1, F(2) = 2, F(3) = 3, F(4) = 5, ..., F(16) = 1597, ...
+
+### Solución
+
+(TODO)
+
 # Autores
 
 * Katia Leal Algara
