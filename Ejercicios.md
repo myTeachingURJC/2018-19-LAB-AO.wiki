@@ -18,6 +18,8 @@
 
 ### Enunciado
 
+* [2019-04-12-enunciado-1.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios/download/2019-04-12-enunciado-1.pdf)
+
 Programar una función para el RISC-V para realizar la **suma** de una **lista de números** (palabras) almacenadas en memoria. Esta función recibe **dos parámetros** de entrada: el **puntero** a la lista de números y la cantidad de números a sumar (N). Devolverá la suma total
 
 * Función para sumar:  sumar(lista, N)
