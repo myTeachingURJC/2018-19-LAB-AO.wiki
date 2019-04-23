@@ -310,7 +310,7 @@ fibo_r:
 	lw ra, 28(sp)
 	lw s0, 24(sp)
 	addi sp, sp, 32
-ret
+        ret
 ```
 
 # Autores
