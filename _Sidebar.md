@@ -29,6 +29,9 @@
 
 [Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)
 
+## Exámenes
+* Ordinario: 6-Mayo-2019. L3.210. Hora: 9h - 12h  
+
 ## Material de apoyo
 
 [Simulador RARS](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Simulador-RARS,-para-procesadores-RISC-V)
