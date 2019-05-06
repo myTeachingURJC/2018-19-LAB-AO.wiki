@@ -30,7 +30,8 @@
 [Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)
 
 ## Exámenes
-* Ordinario: 6-Mayo-2019. L3.210. Hora: 9h - 12h  
+* Ordinario (Lab): 26-Abril-2019. 11-13h  
+* Ordinario (Teoría): 6-Mayo-2019. L3.210. Hora: 9h - 12h  
 
 ## Material de apoyo
 
