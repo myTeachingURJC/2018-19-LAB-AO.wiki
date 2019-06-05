@@ -28,7 +28,7 @@ El **programa principal** llama a la función reverse pasándole la dirección d
 
 2. (Obligatorio) Crear el fichero **reverse.asm** con la implementación de la función reverse, usando un algoritmo iterativo, y el programa principal de prueba indicado en el enunciado. Recuerda que la función reverse debe llamar a swap (cópiala del fichero swap.asm a reverse.asm) (6 Puntos)
 
-3. (Opcional) Modificar el programa principal de reverse.asm para que llame a la funciónn reverse pasándole como argumento la dirección de una cadena que itnroduce el usuario en tiempo de ejecutación (1 punto)
+3. (Opcional) Modificar el programa principal de reverse.asm para que llame a la función reverse pasándole como argumento la dirección de una cadena que introduce el usuario en tiempo de ejecución (1 punto)
 
 (TODO)
 
