@@ -16,9 +16,9 @@ cumple alguno de ellos la **nota máxima** de tu examen será de **2 puntos**
 * **Respetar el convenio**. Resuelve las preguntas **sin violar** el convenio del uso de registros
 * **Sin errores en tiempo de ejecución** (*Runtime errors*). Tus programas no deben generar excepciones al ejecutarse
 
-Programar una función para el RISC-V para poner del revés una cadena de texto almacenada en memoria: void **reverse**(char *pstr). Esta función tiene un único parámetro de entrada: la dirección de memoria donde comienza la cadena. Así, si la cadena es "*Winter is Coming...*", tras invocar a esta función su contenido quedará sustituido por "...gnimoC si retniW".
+Programar una función para el RISC-V para poner del revés una cadena de texto almacenada en memoria: void **reverse**(char *pstr). Esta función tiene un único parámetro de entrada: la dirección de memoria donde comienza la cadena. Así, si la cadena es "*Winter is Coming...*", tras invocar a esta función su contenido quedará sustituido por "*...gnimoC si retniW*"
 
-
+La función **reverse** debe llamar en algún momento a la función *void* **swap**(char *pa, char *pb)
 
 (TODO)
 
