@@ -266,6 +266,8 @@ swap:
 
 ### Apartado 2: reverse.asm
 
+En este apartado nos piden que implementemos la función **reverse**. Como siempre, lo primero que hacemos es **leer las especificaciones**. RECUERDA lo que ocurre si NO cumples las especificaciones. Es algo muy grave en ingeniería
+
 
 
 (TODO)
