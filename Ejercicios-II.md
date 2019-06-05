@@ -266,8 +266,71 @@ swap:
 
 ### Apartado 2: reverse.asm
 
-En este apartado nos piden que implementemos la función **reverse**. Como siempre, lo primero que hacemos es **leer las especificaciones**. RECUERDA lo que ocurre si NO cumples las especificaciones. Es algo muy grave en ingeniería
+En este apartado nos piden que implementemos la función **reverse**. Como siempre, lo primero que hacemos es **leer las especificaciones**. RECUERDA lo que ocurre si NO cumples las especificaciones. Es algo **muy grave** en ingeniería
 
+La **especficación** de la función reverse es:
+
+* *void reverse*(char *pstr)
+
+Le dedicamos unos minutos a **pensar** sobre ella. Es una función que tiene **sólo 1 argumento de entrada**: la **dirección** de comienzo de la **cadena de caracteres**. NO devuelve ningún argumento. El objetivo de esta función es **dar la vuelta** a la cadena cuya dirección hemos pasado como argumento
+
+Es una función: por tanto la implementamos como una **subrutina**. Como sólo tiene **1 argumento**, se lo tenemos que pasar obligatoriamente por **a0** (el convenio me lo impone). Así, el primer **borrador** de la función sería:
+
+```asm
+#------------------------------------------------------------
+#-- Subrutina Reverse
+#-- Dar la vuelta a la cadena indicada
+#-- Entradas:
+#--  a0: Puntero al comienzo de la cadena a dar la vuelta
+#-- Devuelve: nada
+#------------------------------------------------------------  	
+reverse:
+
+      #-- Implementar (por hacer)
+
+      #-- Retornar de la subrutina
+      ret
+```
+
+Seguimos leyendo el enunciado. Nos indican explícitamente que la subrutinan reverse **debe llamar a swap** en algún momento. Esto no es opcional. **Es una especificación**. **Es obligatorio**. Por eso, en algún lugar de la implementación del código, habrá que usar la instrucción **jal swap**
+
+
+```asm
+reverse:
+
+      #-- Implementar (por hacer)
+
+      #-- En algun momento se invoca a swap
+      jal swap
+
+      #-- Retornar de la subrutina
+      ret
+```
+
+¿Y qué implicaciones tiene esto? Bueno, todavía no hemos implementado la función reverse, pero como hay que llamar a una subrutina extern (swap), será necesario **usar la pila**. En cuanto hay más de 2 niveles, será necesario usar la pila para almacenar la dirección de retorno. Si no lo hacemos, nuestro programa NO funcionará
+
+En el **esqueleto** de nuestra subrutina reverse sabemos que habrá que **crear la pila** al empezar, y **recuperarla al terminar**, usando el código estándar:
+
+```asm
+reverse:
+        addi sp, sp, -32
+	sw ra, 28(sp)
+	sw s0, 24(sp)
+	addi s0,sp,28
+	
+	#-- Implementar (por hacer)
+
+        #-- En algun momento se invoca a swap
+        jal swap
+
+	#-- Recuperar la pila, la direccion de retorno y el frame pointer
+	lw ra, 28(sp)
+	lw s0, 24(sp)
+	addi sp,sp,32
+
+        #-- Retornar
+        ret
+```
 
 
 (TODO)
