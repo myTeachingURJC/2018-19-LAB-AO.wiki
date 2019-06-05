@@ -10,6 +10,7 @@ El examen de prácticas fue el 26-Abril-2019. Aquí está disponible el enunciad
   * [Enunciado en PDF](#enunciado-en-pdf)
   * [Enunciado en la wiki](#enunciado-en-la-wiki)
 * [Solución](#soluci%C3%B3n)
+* [Solución (con explicaciones)](#soluci%C3%B3n-con-explicaciones)
 * TODO
 
 ## Enunciado
