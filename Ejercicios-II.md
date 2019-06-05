@@ -42,7 +42,7 @@ Dedicamos tiempo a estudiar la **especificación** de esta función, para entend
 
 ¿Cómo implementamos funciones en el RISC-V? Las funciones las implementamos como **subrutinas**. Tenemos que hacer la **subrutina swap**, que intercambia el contenido de dos posiciones de memoria que se pasan como argumentos. **El convenio** nos impone cómo se debe realizar el **paso de parámetros**: el **primer** argumento siempre por **a0** y el **segundo** por **a1**. ¡Y ya está!. Si usamos otros registros estamos violando el convenio
 
-Con esta información ya podemos escribir el borrador de la subrutina de swap. Usamos **comentarios** para describir todo lo que sabemos sobre swap, y así no violar ni el convenio ni incumplir especificaciones
+Con esta información ya podemos escribir **el borrador** de la subrutina de swap. Usamos **comentarios** para describir todo lo que sabemos sobre swap, y así no violar ni el convenio ni incumplir especificaciones
 
 ```asm
 #-----------------------
@@ -63,11 +63,97 @@ swap:
 
 ```
 
+Pero antes de implementarla... vamos a dejar hecho el **programa principal** para probarla. Vamos a suponer que ya tenemos la función implementada, y que funciona. ¿Cómo la probamos?. Este proceso nos ayudará a entender qué es lo que hace
 
+El enunciado **NO** nos dice cómo debe ser este programa principal, así que podemos hacerlo como queramos. Elegimos la opción más sencilla: Vamos a almacenar una **cadena de 2 caracteres**, y pasaremos a la función de swap las direcciones de sus dos caracteres. Después de llamar a swap, podemos comprobar si han cambiado sus posiciones simplemente imprimiendo la cadena resultante en la consola
 
+La cadena la definimos dentro del **segmento de datos**, usando la directiva **asciz**. Hay que usar una etiqueta para identificarla. Por ejemplo *test*
 
+```asm
+      .data
+test  .asciz "AB"
+```
 
+Nuestro programa está en el **segmento de código**. Una cosa tenemos clara de nuestro programa principal: siempre debe terminar pasándole el control al sistema operativo (servicio exit). Así, la plantilla queda:
 
+```asm
+      .data
+test  .asciz "AB"
+   
+      .text
+
+      #-- Código del programa principal 
+      #-- (por hacer)
+
+      #-- Terminar
+      li a7, 10  #-- EXIT
+      ecall  
+```
+
+Para probar la función de swap tenemos que cargar en el primer argumento (a0) la dirección de uno de los caracteres. Por ejemplo del primero. Eso lo hacemos con instrucción la (load address)
+
+```asm
+     la a0, test
+```
+
+La dirección del otro carácter la introducimos en a1. Como este es un ejemplo sencillo de prueba, la dirección del siguiente carácter es la de test más un byte (pero podría ser otra, esto dependen de la cadena de ejemplo que hayamos usado)
+
+```asm
+    addi a1, a0, 1
+```
+
+Ahora ya llamamos a la subrutina de swap:
+
+```asm
+    jal swap
+```
+
+**¡¡CUIDADO!!**. **¡¡PELIGRO!!**. Estamos invocando a una subrutina... el convenio nos obliga a hacer determinadas **acciones**. Una de ellas es que debemos **dar por perdidos** el contenido de **todos los registros temporales** (a0 - a7, t0 - t7). Esto significa que para usarlos tenemos que volver a inicializarlos
+
+Así, para **imprimir la cadena**, hay que **volver a cargar en a0** la dirección de test. Si no se hace, se está violando el convenio
+
+```asm
+        la a0, test
+	li a7, 4
+	ecall
+```
+
+Así, nuestro **programa principal** queda de la siguiente forma:
+
+```asm
+	.data
+
+#-- Para probar la funcion de SWAP se puede hacer de muchas formas
+#-- En el enunciado no se especifica, por lo que se puede hacer como
+#-- se quiera
+#-- Una forma podría ser colocando dos caracteres, llamar a swap 
+#-- y comprobar que se han intercambiado
+test:   .asciz "AB"
+
+	.text
+	
+	
+	#-- En a0 ponemos la direccion de "A"
+	la a0, test
+
+	#-- En a1 ponemos la direccion de "B": es la de "A" + 1
+	addi a1, a0, 1
+
+	#-- Llamamos a swap
+	jal swap
+	
+	#-- Si imprimimos la cadena vemos que se han intercambiado
+	#-- los dos caracteres
+	#-- tambien se puede comprobar sin imprimir, simplemente
+        #-- mirando la memoria al simular paso a paso
+	la a0, test
+	li a7, 4
+	ecall
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
 
 (TODO)
 
