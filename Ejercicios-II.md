@@ -51,6 +51,7 @@ El **programa principal** llama a la función reverse pasándole la dirección d
 ## Solución
 
 * **Apartado 1**: [swap.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios-II/soluciones/swap.asm)
+* **Apartado 2**: [reverse.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios-II/soluciones/reverse.asm)
 
 ## Solución (con explicaciones)
 
