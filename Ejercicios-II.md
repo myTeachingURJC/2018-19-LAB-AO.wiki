@@ -516,7 +516,43 @@ fin_reverse:
 
 ### Apartado 3
 
-(TODO)
+El apartado 3 es muy fácil de hacer si ya se tiene el anterior. Únicamente hay que usar la cadena que introduce el usuario, en vez de usar una fija. Debemos reservar espacio en el segmento de datos. Como el enunciado NO indica el tamaño, podemos elegir el que queramos, por ejemplo 200 caracteres. La función reverse sería exactamente igual, sólo cambia el programa principal:
+
+```asm
+#-- Programa reverse (opcional)
+
+	.data
+	
+	#-- Reservamos espacio en la memoria
+	#-- para la cadena introducida por el usuario
+	#-- (Por ejemplo 200 bytes)
+cad1:   .space 200
+
+	.text
+	
+	#-- Cargar en s0 la direccion de la cadena
+	la s0, cad1
+	
+	#-- Pedir cadena al usuario
+	mv a0, s0
+	li a1, 200
+	li a7, 8
+	ecall
+	
+	#-- Llamar a reverse
+	jal reverse
+	
+	#-- Imprimir la nueva cadena para comprobar que se ha intercambiado
+	mv a0, s0
+	li a7, 4
+	ecall
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Como el enunciado NO nos indica nada sobre cómo llamar a este fichero, podemos elegir el nombre que queramos, por ejemplo **reverse2.asm**. O bien podemos modificar directamente el reverse.asm del apartado anterior
 
 # Autores
 
