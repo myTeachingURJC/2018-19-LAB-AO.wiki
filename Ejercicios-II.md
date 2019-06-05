@@ -10,6 +10,14 @@ El examen de prácticas fue el 26-Abril-2019. Aquí está disponible el enunciad
  
 * [Examen-abril-2019.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios-II/enunciados/Enunciado-abril-2019-v3.pdf)
 
+**AVISO: Asegúrate que tus programas **cumplen** con los siguientes criterios. Si no se
+cumple alguno de ellos la **nota máxima** de tu examen será de **2 puntos**
+* **Cumplimiento de especificaciones**: Se deben cumplir las especificaciones indicadas en el enunciado: nombre de funcioens, nombres de archivos, funcionalidad, etc. Comprúebalo antes de entregar el examen
+* **Respetar el convenio**. Resuelve las preguntas **sin violar** el convenio del uso de registros
+* **Sin errores en tiempo de ejecuciónn (*Runtime errors*). Tus programas no deben generar excepciones al ejecutarse
+
+Programar ...
+
 (TODO)
 
 # Autores
