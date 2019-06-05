@@ -332,7 +332,7 @@ reverse:
         ret
 ```
 
-Igual que hicimos en el apartado 1, antes de implementar la función reverse, vamos a implementar el **programa principal**, para asegurarnos que sabemos bien cómo invocar a reverse. En este caso, el e**nunciado **nos dice lo que debe hacer el programa principal (no podemos hacer lo que queramos). Debemos llamar a la función reverse pasándole la direcciónn de la cadena "Winter is Coming...", imprimir la cadena al revés y terminar. Nos lo escribirmos en el esqueleto:
+Igual que hicimos en el apartado 1, antes de implementar la función reverse, vamos a implementar el **programa principal**, para asegurarnos que sabemos bien cómo invocar a reverse. En este caso, el **enunciado** nos dice lo que debe hacer el programa principal (no podemos hacer lo que queramos). Debemos llamar a la función reverse pasándole la direcciónn de la cadena "Winter is Coming...", imprimir la cadena al revés y terminar. Nos lo escribirmos en el esqueleto:
 
 ```asm
 	.data
@@ -349,7 +349,7 @@ cad1:   .asciz "Winter is Coming..."
 	ecall
 ```
 
-Para llamar a la función reverse sólo hay que cargar en a0 la dirección de la cadena:
+Para llamar a la función reverse sólo hay que cargar en **a0** la **dirección de la cadena**:
 
 ```
   la a0, cad1
