@@ -30,6 +30,10 @@ El **programa principal** llama a la función reverse pasándole la dirección d
 
 3. (Opcional) Modificar el programa principal de reverse.asm para que llame a la función reverse pasándole como argumento la dirección de una cadena que introduce el usuario en tiempo de ejecución (1 punto)
 
+## Solución
+
+* **Apartado 1**: [swap.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios-II/soluciones/swap.asm)
+
 ## Solución (con explicaciones)
 
 Lo primero que hacemos siempre, antes de escribir código, es **pensar**. Hay que leer bien el enunciado, y asegurarnos de que entendemos perfectamente lo que me están pidiendo. Hay que decicarle tiempo a esta tarea
@@ -239,6 +243,10 @@ swap:
 	
 	ret
 ```
+
+### Apartado 2: reverse.asm
+
+
 
 (TODO)
 
