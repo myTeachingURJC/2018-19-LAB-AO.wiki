@@ -30,6 +30,8 @@ El **programa principal** llama a la función reverse pasándole la dirección d
 
 3. (Opcional) Modificar el programa principal de reverse.asm para que llame a la función reverse pasándole como argumento la dirección de una cadena que introduce el usuario en tiempo de ejecución (1 punto)
 
+## Solución
+
 (TODO)
 
 # Autores
