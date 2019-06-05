@@ -27,11 +27,13 @@
 
 ### Ejercicios
 
-[Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)
+[Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)  
+[Solución examen Abril-2019](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios-II)
 
 ## Exámenes
 * Ordinario (Lab): 26-Abril-2019. L3.202/3. 11-13h  
 * Ordinario (Teoría): 6-Mayo-2019. L3.210. 9h - 12h  
+* Final (Lab): xxx
 
 ## Material de apoyo
 
