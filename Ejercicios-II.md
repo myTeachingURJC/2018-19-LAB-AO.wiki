@@ -4,9 +4,12 @@
 
 El examen de prácticas fue el 26-Abril-2019. Aquí está disponible el enunciado y las soluciones
 
-* **IMPORTANTE**: El enunciado de un examen se consideran las **especificaciones** de un mini-proyecto a realizar. En ingeniería partimos siempre de unas especificaciones, y a partir de ellas tenemos que solucionar un problema. Si se implementa otra cosa diferente a lo indicado en estas especificaciones, **tu solución NO es válida**. Por eso siempre es muy importante dedicar tiempo a entender bien el enunciado, y asegurarse de que cumplimos con las restricciones impuestas en él
+## Contenido
+* dd
 
 ## Enunciado
+
+* **IMPORTANTE**: El enunciado de un examen se consideran las **especificaciones** de un mini-proyecto a realizar. En ingeniería partimos siempre de unas especificaciones, y a partir de ellas tenemos que solucionar un problema. Si se implementa otra cosa diferente a lo indicado en estas especificaciones, **tu solución NO es válida**. Por eso siempre es muy importante dedicar tiempo a entender bien el enunciado, y asegurarse de que cumplimos con las restricciones impuestas en él
  
 * [Examen-abril-2019.pdf](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/Ejercicios-II/enunciados/Enunciado-abril-2019-v3.pdf)
 
