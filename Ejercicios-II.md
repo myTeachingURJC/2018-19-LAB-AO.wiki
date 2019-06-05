@@ -14,9 +14,11 @@ El examen de prácticas fue el 26-Abril-2019. Aquí está disponible el enunciad
 cumple alguno de ellos la **nota máxima** de tu examen será de **2 puntos**
 * **Cumplimiento de especificaciones**: Se deben cumplir las especificaciones indicadas en el enunciado: nombre de funcioens, nombres de archivos, funcionalidad, etc. Comprúebalo antes de entregar el examen
 * **Respetar el convenio**. Resuelve las preguntas **sin violar** el convenio del uso de registros
-* **Sin errores en tiempo de ejecuciónn (*Runtime errors*). Tus programas no deben generar excepciones al ejecutarse
+* **Sin errores en tiempo de ejecución** (*Runtime errors*). Tus programas no deben generar excepciones al ejecutarse
 
-Programar ...
+Programar una función para el RISC-V para poner del revés una cadena de texto almacenada en memoria: void **reverse**(char *pstr). Esta función tiene un único parámetro de entrada: la dirección de memoria donde comienza la cadena. Así, si la cadena es "*Winter is Coming...*", tras invocar a esta función su contenido quedará sustituido por "...gnimoC si retniW".
+
+
 
 (TODO)
 
