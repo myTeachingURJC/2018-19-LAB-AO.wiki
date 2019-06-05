@@ -332,6 +332,71 @@ reverse:
         ret
 ```
 
+Igual que hicimos en el apartado 1, antes de implementar la función reverse, vamos a implementar el **programa principal**, para asegurarnos que sabemos bien cómo invocar a reverse. En este caso, el e**nunciado **nos dice lo que debe hacer el programa principal (no podemos hacer lo que queramos). Debemos llamar a la función reverse pasándole la direcciónn de la cadena "Winter is Coming...", imprimir la cadena al revés y terminar. Nos lo escribirmos en el esqueleto:
+
+```asm
+	.data
+cad1:   .asciz "Winter is Coming..."
+
+	.text
+	
+	#-- Llamar a reverse (por hacer)
+      
+        #-- Imprimir la nueva cadena (por hacer)
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
+Para llamar a la función reverse sólo hay que cargar en a0 la dirección de la cadena:
+
+```
+  la a0, cad1
+  jal reverse
+```
+
+**¡¡Cuidado!!**. Ahora tenemos que imprimir la nueva cadena. El convenio nos obliga a volver a inicializar todos los registros temporales que vayamos a usar, por haber llamado a una subrutina. Así que para imprimir la nueva cadena tenemos que colocar la dirección de la cadena de nuevo en a0:
+
+```
+   #-- Imprimir la cadena
+   la a0, cad1
+   li a7, 4  #-- Servicio: PrintString
+   ecall
+```
+
+Otra posibilidad es guardar la dirección de la cadena en el registro estático **s0**, que no pierde su valor al llamar a la subrutina. El **programa principal** nos queda así:
+
+```asm
+#-- Programa reverse
+
+	.data
+	
+	#-- La especificacion nos indica que la cadena esta definida
+	#-- en tiempo de compilacion
+cad1:   .asciz "Winter is Coming..."
+
+	.text
+	
+	#-- Cargar en s0 la direccion de la cadena
+	la s0, cad1
+	
+	#-- Ponemos la direccion en a0 para llamar a reverse
+	mv a0, s0
+	
+	#-- Llamar a reverse
+	jal reverse
+	
+	#-- Imprimir la nueva cadena para comprobar que se ha intercambiado
+	mv a0, s0
+	li a7, 4
+	ecall
+	
+	#-- Terminar
+	li a7, 10
+	ecall
+```
+
 
 (TODO)
 
