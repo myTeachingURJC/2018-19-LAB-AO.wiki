@@ -200,6 +200,8 @@ Finalmente guardamos los caracteres, pero en las nuevas posiciones:
     sb t0, 0(a1)
 ```
 
+Nos podría surgir la duda de si necesitamos **usar la pila** o no. **NO es necesario**. La función de swap **NO** llama a ninguna otra subrutina, por lo que la dirección de retorno se guardará en el registro ra (y no hace falta guardarlo en la pila). También, dado que hemos usado **registros temporales**, no hay que preservar su valor, por lo que no hay que guardarlos en la pila. Conclusión: **No es necesario usar la pila** en la función de swap. ¿Y qué pasa si en tu código estás usando una pila? Daño no hace. Simplemente tu código será menos óptimo porque estás usando unos recursos que en realidad no son necesarios.
+
 La **solución completa** es este programa, almacenado en el fichero swap.asm:
 
 ```asm
