@@ -183,7 +183,7 @@ Lo que nos queda es implementar la función de swap. Para ello leemos el primer 
 
 ```asm
      #-- Leer el contenido de la direccion indicada en a0 
-     la t0, 0(a0)
+     lb t0, 0(a0)
 ```
 
 Leemos el segundo carácter, de la misma forma, pero almacenándolo en el registro temporal t1 (por ejemplo)
