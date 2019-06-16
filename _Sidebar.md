@@ -33,7 +33,7 @@
 ## Exámenes
 * Ordinario (Lab): 26-Abril-2019. L3.202/3. 11-13h  
 * Ordinario (Teoría): 6-Mayo-2019. L3.210. 9h - 12h  
-* Final (Lab): xxx
+* Final (Teoría y Lab): 18-Junio-2019. L3.210. 9h-11h Teoría. 11-13h Práctica
 
 ## Material de apoyo
 
