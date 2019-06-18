@@ -89,9 +89,9 @@ tiempo de ejecución)
 
 * **Apartados 1 y 2**: [upper_char.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/examenes/Junio-Laboratorio/soluciones/upper_char.asm)
 
-* **Apartado 2**: [upper.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/examenes/Junio-Laboratorio/soluciones/upper.asm)
+* **Apartado 3 y 4**: [upper.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/examenes/Junio-Laboratorio/soluciones/upper.asm)
 
-* **Apartado 3**: [upper2.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/examenes/Junio-Laboratorio/soluciones/upper2.asm)
+* **Apartado 5**: [upper2.asm](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/examenes/Junio-Laboratorio/soluciones/upper2.asm)
 
 ## Solución (con explicaciones)
 
