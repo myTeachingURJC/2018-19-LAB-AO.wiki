@@ -44,8 +44,8 @@ Necesitamos crear la función *void* **upper**(char *pstr) que recibe como argum
 caracteres que ya estuviesen en mayúsculas se quedan igual, así como el resto de
 caracteres que NO son letras. Por tanto, sólo hay que convertir los caracteres desde la
 **‘a’** a la **‘z’** en mayúsculas, dejando el resto como estuviesen
-Por ejemplo, la cadena “Summer is coming**-2019\n” se convertirá a “**SUMMER IS
-COMING**-2019\n” al aplicar esta función (Recuerda que el carácter ‘\n’ es el salto de
+Por ejemplo, la cadena “..Summer is coming..-2019\n” se convertirá a “..SUMMER IS
+COMING..-2019\n” al aplicar esta función (Recuerda que el carácter ‘\n’ es el salto de
 línea)
 
 Para su implementación, el jefe de proyecto ha determinado que se debe llamar a la
@@ -74,7 +74,7 @@ llamando a la función **upper_char**. Se debe implementar en el **fichero upper
 4. **Programa principal** de prueba de upper (1 pto). Dentro del fichero **upper.asm** se
 debe incluir un programa principal que compruebe que la función upper funciona
 correctamente. Deberá definirse la siguiente cadena en tiempo de
-compilación :“Summer is coming**-2019\n”, imprimirla en la consola, convertirla a
+compilación :“..Summer is coming..-2019\n”, imprimirla en la consola, convertirla a
 mayúsculas llamando a upper, imprimirla en la consola y terminar
 
 5. **Fichero upper2.asm** (2 ptos). Ampliar el programa anterior para que además de la
