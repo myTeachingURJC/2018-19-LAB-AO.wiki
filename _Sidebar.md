@@ -29,7 +29,7 @@
 
 [Ejercicios I](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios)  
 [Solución examen Abril-2019](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios-II)  
-[Solución examen Junio-2019](Ejercicios III)  
+[Solución examen Junio-2019](https://github.com/myTeachingURJC/2018-19-LAB-AO/wiki/Ejercicios-III)  
 
 ## Exámenes
 * Ordinario (Lab): 26-Abril-2019. L3.202/3. 11-13h  
