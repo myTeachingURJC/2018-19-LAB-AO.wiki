@@ -104,17 +104,17 @@ Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que l
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
 
-El **funcionamiento** de la instrucción b se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
+El **funcionamiento** de la **instrucción b** se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
 
 ![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-03.png)
 
 El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
 
-Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atras** (offset negativo). En el ejemplo 1, el micro **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Sin embargo, en la **instrucción jal** (que es la que hace realmente el salto), se ha utilizado el offset con valor 0x08. En realidad, la cuenta del offset en el RISC-V se hace en medias-palabras (16 bits). De esta forma, el salto de **4 palabras hacia adelante**, es el mismo que un **salto de 8 medias-palabras**
+Las instrucciones de salto realizan un **salto relativo**, en el que tienen un campo **offset** que indica **cuánto** moverse **hacia adelante**, o **hacia atras** (offset negativo). En el ejemplo 1, el procesador **ha saltado 4 instrucciones** hacia adelante. Como cada instrucción es una **palabra**, se ha hecho un salto hacia adelante de **4 palabras**. Sin embargo, en la **instrucción jal** (que es la que hace realmente el salto), se ha utilizado el offset con valor 0x08. En realidad, la cuenta del offset en el RISC-V se hace en medias-palabras (16 bits). De esta forma, el salto de **4 palabras hacia adelante**, es el mismo que un **salto de 8 medias-palabras**
 
 ### Juego de instrucciones comprimido
 
-La razón por la que el **offset** de los saltos se mide en **medias palabras** es debido al hecho de que el RISC-V permite la implementación de un **juego de instrucciones comprimido**, para poder implementar versiones del **RISC-V de 16 bits** (donde las instrucciones tiene 16 bits de anchura). Esto no lo veremos en la asigtura, pero se puede encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
+La razón por la que el **offset** de los saltos se mide en **medias palabras** es por el RISC-V tiene una **extensión**, conocida como **RV32C**, que implementa un **juego de instrucciones comprimido**, para poder fabricar versiones del **RISC-V de 16 bits** (donde las instrucciones tiene 16 bits de anchura). Esto no lo veremos en la asigtura, pero se puede encontrar **más información** en este documento: [riscv-compressed-spec-v1.7.pdf](https://riscv.org/wp-content/uploads/2015/05/riscv-compressed-spec-v1.7.pdf)
 
 ### Ejemplo 2: Salto hacia atrás
 
